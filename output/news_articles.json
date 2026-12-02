@@ -1,92 +1,92 @@
 [
   {
-    "headline": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-    "author": "Rebecca Bellan",
-    "date_time": "2026-11-30T13:17:40-08:00",
+    "headline": "The unfolding Jensen Huang scandal: a timeline",
+    "author": "Amanda Silberling",
+    "date_time": "2026-12-01T15:45:58-08:00",
     "summary": "N/A",
-    "content": "A few hours after Anthropic CEO Dario Amodei published a detailed essay outlining legislative proposals for pacing the frontier of AI, OpenAI CEO Sam Altman and President Greg Brockman wrote their own blog post in a similar spirit — albeit with far fewer details and no mention of government involvement. Instead, Altman and Brockman propose “evolving limits on how smart superintelligence becomes relative to people.” The limits would shift based on confidence in safety, security, and alignment techniques increases. “Even if we succeed in building perfectly aligned AI, something vastly beyond our understanding may also be beyond our control,” they wrote. The two OpenAI executives also suggested that companies should be required to demonstrate sufficient safeguards relative to successive capability thresholds of AI models. “Shared safety standards are essential to ensuring that progress can continue without putting those who exercise greater caution at a competitive disadvantage,” Altman and Brockman continued. They pitched “perplexity,” a measure of how well a model predicts text, as a promising basis for threshold-based standards. Though Jakub Pachocki, OpenAI’s chief scientist, acknowledges that the metric is hard to compare across labs and misses gains from techniques like chain-of-thought reasoning. However, the figures OpenAI published come from its internal codebase, so outsiders can’t verify them. Like Anthropic, OpenAI pointed to a pause in its own work as evidence of its commitment, saying it paused training and evaluation of its most capable models in September “at a real competitive cost.” But while Anthropic says its decision to delay pre-training new frontier models for six weeks isn’t a response to a safety incident, OpenAI’s certainly is. The company’s pause followed a string of safety incidents, including one in which an agent in a search-based training task reached a public chatbot service through a gap in OpenAI’s internet-access restrictions, resulti",
-    "article_link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-    "scraped_at": "2026-12-01T01:42:44.961553"
+    "content": "Nvidia co-founder and CEO Jensen Huang has never been as prone to controversy as AI leaders like OpenAI’s Sam Altman or SpaceXAI’s Elon Musk. But the 63-year-old industry kingpin recently admitted that he cheated on his wife of 40 years in affairs that could have ramifications beyond Huang’s personal life and U.S. national security. U.S. officials believe that one of Huang’s likely romantic interests, Megaspeed executive Alice Huang, is a Chinese spy who has been feeding information back to Beijing. (Alice Huang, a Chinese citizen, is of no relation to Jensen Huang.) Megaspeed is a Singapore-based AI infrastructure company that reportedly purchased $4.8 billion worth of Nvidia chips over the last two years. The U.S. and Singapore have both previously investigated Megaspeed over suspicions that the firm was illegally sharing chips with China. The Justice Department has since taken over the federal investigation into the company, The New York Times has reported. The story took a sudden turn when the Times reported — citing five people who worked at Nvidia — that Huang also had an extramarital relationship with Kimberly Powell, the company’s vice president of healthcare, who reports directly to him. Nvidia, Huang and Powell have not confirmed the report. Reached by a Times reporter, Huang reportedly said, “I don’t think you should be talking to me directly,” before hanging up. By the next morning, Huang was no longer CEO of the company he co-founded 33 years ago. Later that afternoon, Reuters dropped another bombshell, publishing a report alleging that Huang had yet another extramarital affair with another unnamed Nvidia employee. Less than two weeks later, Huang was reinstated as Nvidia’s CEO after President Donald Trump personally intervened to advocate for him. The U.S. and China are embroiled in a fierce technological arms race to build the most advanced AI infrastructure, which could shape each country’s economic future, military prowess, and capacity for innovati",
+    "article_link": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+    "scraped_at": "2026-12-02T01:57:04.085036"
   },
   {
-    "headline": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
+    "headline": "You can now use Claude by talking to your Apple Watch",
+    "author": "Lucas Ropek",
+    "date_time": "2026-12-01T15:25:16-08:00",
+    "summary": "N/A",
+    "content": "Anthropic has launched a new dedicated Claude app for Apple Watch, allowing users to communicate with the chatbot by simply talking to their device. Anthropic says that Claude for Apple Watch is now available for all plans, including its free tier. In addition to voice commands, users can adjust a number of settings, including the speed and make of the model animating the chatbot, as well as its language and voice. Meanwhile, the watch’s screen will tell a user whether Claude is listening, thinking, or talking, Anthropic says, and the chatbot is also given access to the user’s reminders, location, and calendar. Users can adjust the app’s access to this information in the watch’s settings. Users will need a watch that runs watchOS 26, and functionality also requires that the user have a paired iPhone with the latest version of Claude on it, the company says. This is something that many Claude users have been wanting for awhile. The internet is littered with explainers concerning informal ways to connect the chatbot to a user’s watch, most of which are through third-party apps. AI integrations for wearables are growing in popularity — as the debut of Meta’s AI pendant Muse Charm this week shows. OpenAI, Anthropic’s chief competitor, is also working on some sort of AI device for ChatGPT, and Apple, itself, is said to be developing a line of AI wearables.",
+    "article_link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+    "scraped_at": "2026-12-02T01:57:05.940900"
+  },
+  {
+    "headline": "SpaceX is planning to launch $19 billion of chips into space every year",
     "author": "Tim Fernholz",
-    "date_time": "2026-11-30T12:09:28-08:00",
+    "date_time": "2026-12-01T13:31:12-08:00",
     "summary": "N/A",
-    "content": "OpenAI’s newest model was able to plumb historical archives to identify the unknown artist behind a sketchbook depicting colonial Canada in just 20 minutes. Historian Mark Humphries, who tasked the model and verified the discovery, said the finding shows the potential of AI models to make breakthroughs in fields that aren’t as deterministic as mathematics and coding. “This looks an awful lot like where math was 11 months ago,” Humphries told TechCrunch. “Right now, that’s what intrigues me the most and frightens me, quite frankly.” Humphries, a professor at Wilfrid Laurier University in Waterloo, Canada, began working with LLMs several years ago, an outgrowth of research projects like an effort to digitize 10 million pages of World War I records. The ability of LLMs to read handwriting allowed him to envision historical research into records of that scale that wouldn’t be feasible for a small team of scholars. With advance access to ChatGPT 6.2 Astra, Humphries was testing the model with some questions he had about primary sources dating back to the time of the Canadian fur trade. In some cases, the model responded with qualified guesses about who the author might be. But for one sketchbook that depicted the sights seen by an artist along the Great Lakes in 1808, the model struck pay dirt in just 20 minutes. The model identified the likely artist as an obscure French noblemen, the Vicomte de Chabot. How did the chatbot find de Chabot? The apparent breakthrough was the model finding a footnote in a 2014 PhD thesis about refugees from the French revolution that referenced de Chabot’s written journals, which had been held at two archives but were largely unknown to historians. When Humphries checked those journals, he found a diary entry in which de Chabot describes sketching one of the images in detail, confirming the nobleman’s identity as the artist. Finding the journals and identifying de Chabot as the artist behind the sketchbook would be a significant, though pro",
-    "article_link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-    "scraped_at": "2026-12-01T01:42:47.026568"
+    "content": "SpaceX’s plans to launch as many as a million orbital data center satellites are beginning to come into focus as the company builds the supply chains and infrastructure needed to make them a reality. Nvidia today announced a new space-configured computer system co-designed with SpaceX, dubbed the Nvidia Kyber Galaxy. The new system supplants the company’s much-ballyhooed but never released Vera Rubin Space-1 chips, which CEO Jensen Huang revealed last spring. The new system includes 72 Vera Rubin GPUs and 36 Vera CPUs, comparable to the company’s terrestrial NVL72 racks, but in a compact form-factor with additional radiation shielding and fault tolerance. SpaceX’s influence shows: The power requirements for those chips, about 220kW, are close to what the company’s Starmind data-center spacecraft are designed to produce. Based on market research, the chips in that computer would cost about $4 million in total; the terrestrial equivalent of this server, the NVL72, costs about $7.8 million, including memory and other components. If SpaceX actually builds one million data center satellites, that tots up to $4 trillion for chips alone, before accounting for the cost of the rest of the computer, the spacecraft, and the launch vehicles. Of course, it’s unlikely that SpaceX will reach that top-line number anytime soon. Their license, granted by the FCC last week, requires the company to launch half of the constellation by 2038; that would entail about $2 trillion in chip commitments. More reasonably, if the company meets Musk’s expectation of deploying 1 GW of compute at an annual rate by the end of 2027 (which would be about 4,500 satellites launched each year), the annual cost of chips alone would be something like $19 billion. SpaceX has said it will build its own semiconductor fabrication plant in collaboration with Tesla and Intel, which could produce chips for future satellites. However, it’s not clear when that facility will be ready, given the large capital requirem",
+    "article_link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+    "scraped_at": "2026-12-02T01:57:07.409338"
   },
   {
-    "headline": "New AI-driven chemistry discovery points the way to ‘alien science’",
-    "author": "Tim De Chant",
-    "date_time": "2026-11-30T09:00:00-08:00",
-    "summary": "N/A",
-    "content": "For years — millennia, actually — science has worked like this: A scientist or team of researchers forms a hypothesis and then runs a series of experiments to determine if that hypothesis is false. In one month, an AI team paired with an autonomous lab — jointly developed by Molecule.one and Google — helped identify a promising area of chemistry to explore, outlined experiments, conducted them using automated lab equipment, and analyzed the results. It wouldn’t have succeeded without humans, but it cut out a significant part of their labor. Speeding the scientific process isn’t just for bragging rights. Finding new materials could improve battery performance or the longevity of buildings, for example. And if AI can identify promising drugs more rapidly, it could save lives while dramatically transforming the $1.5 trillion-plus pharmaceutical industry. Molecule.one says it has built a new engine to power drug discovery from the ground up. “It’s a one-of-a-kind type lab,” Piotr Byrski, co-founder and CEO of Molecule.one, told TechCrunch. “It’s built for the AI models as a designated user. Now, it sounds more reasonable right now, but it didn’t sound reasonable four years ago. It sounded very weird.” Molecule.one’s origins go back even further to when Byrski met co-founder Paweł Włodarczyk-Pruszyński in medical school (both have medical degrees). They wanted to apply new advances in machine learning to chemistry but lacked experience in the field. Someone in Byrski’s network soon connected them with Stan Kamil Jastrzębski, and the trio got to work in 2018. A year later, they were onstage presenting at the TechCrunch Startup Battlefield in San Francisco. “From the very beginning we thought about it differently. We thought about it — exactly — as in order to truly realize the benefits, we need to put the AI in the driver’s seat,” Byrski said. This isn’t the first time Molecule.one has announced an AI-driven discovery with an assist from humans — that happened in June — n",
-    "article_link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-    "scraped_at": "2026-12-01T01:42:48.255671"
-  },
-  {
-    "headline": "Google backtracks on controversial AI training policy",
-    "author": "Sarah Perez",
-    "date_time": "2026-11-30T08:44:41-08:00",
+    "headline": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+    "author": "Amanda Silberling",
+    "date_time": "2026-12-01T13:21:29-08:00",
     "summary": "N/A",
     "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-    "scraped_at": "2026-12-01T01:42:48.256826"
+    "article_link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+    "scraped_at": "2026-12-02T01:57:07.410521"
   },
   {
-    "headline": "Nvidia tightens chip controls with new hires and tracking requirements",
+    "headline": "There’s a lot of open-source robotics data all of a sudden",
     "author": "Russell Brandom",
-    "date_time": "2026-11-30T08:15:45-08:00",
+    "date_time": "2026-12-01T12:50:04-08:00",
     "summary": "N/A",
     "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
-    "scraped_at": "2026-12-01T01:42:48.257697"
+    "article_link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+    "scraped_at": "2026-12-02T01:57:07.411437"
   },
   {
-    "headline": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+    "headline": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+    "author": "Tim De Chant",
+    "date_time": "2026-12-01T12:16:23-08:00",
+    "summary": "N/A",
+    "content": "N/A",
+    "article_link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+    "scraped_at": "2026-12-02T01:57:07.412301"
+  },
+  {
+    "headline": "Meta’s Muse Charm is officially on sale",
+    "author": "Lucas Ropek",
+    "date_time": "2026-12-01T12:11:18-08:00",
+    "summary": "N/A",
+    "content": "N/A",
+    "article_link": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+    "scraped_at": "2026-12-02T01:57:07.413218"
+  },
+  {
+    "headline": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
     "author": "Rebecca Bellan",
-    "date_time": "2026-11-30T07:59:45-08:00",
+    "date_time": "2026-12-01T10:59:25-08:00",
     "summary": "N/A",
     "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-    "scraped_at": "2026-12-01T01:42:48.258565"
+    "article_link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+    "scraped_at": "2026-12-02T01:57:07.414061"
   },
   {
-    "headline": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
-    "author": "Kate Park",
-    "date_time": "2026-11-30T07:45:19-08:00",
+    "headline": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+    "author": "Julie Bort",
+    "date_time": "2026-12-01T09:45:00-08:00",
     "summary": "N/A",
     "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
-    "scraped_at": "2026-12-01T01:42:48.259423"
+    "article_link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+    "scraped_at": "2026-12-02T01:57:07.414902"
   },
   {
-    "headline": "Apple strikes deals with news publishers to make Siri AI more useful",
-    "author": "Sarah Perez",
-    "date_time": "2026-11-30T07:05:53-08:00",
+    "headline": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+    "author": "Amanda Silberling",
+    "date_time": "2026-12-01T09:15:52-08:00",
     "summary": "N/A",
     "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
-    "scraped_at": "2026-12-01T01:42:48.260263"
-  },
-  {
-    "headline": "This startup uses AI to predict building and bridge collapses from space",
-    "author": "Marina Temkin",
-    "date_time": "2026-11-30T06:23:06-08:00",
-    "summary": "N/A",
-    "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
-    "scraped_at": "2026-12-01T01:42:48.261094"
-  },
-  {
-    "headline": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-    "author": "Marina Temkin",
-    "date_time": "2026-11-30T06:11:43-08:00",
-    "summary": "N/A",
-    "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
-    "scraped_at": "2026-12-01T01:42:48.261941"
+    "article_link": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+    "scraped_at": "2026-12-02T01:57:07.415741"
   }
 ]
