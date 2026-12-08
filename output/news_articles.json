@@ -1,92 +1,92 @@
 [
   {
+    "headline": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+    "author": "Russell Brandom",
+    "date_time": "2026-12-08T09:00:38-08:00",
+    "summary": "N/A",
+    "content": "Federal prosecutors in New York have unsealed a new indictment against three men charged with diverting Nvidia GPUs to Megaspeed for use in China, bringing the most aggressive charges made so far in connection with the scandal that has consumed Nvidia for the past month. According to the indictment, the three men — Shuwei “Sam” Shao, Yih-Shyan “Wally” Liaw, and Ruei-Tsang “Steven” Chang — purchased roughly $2.5 billion worth of server equipment, including B200 and H200 GPUs, with the intention of reselling the equipment to Megaspeed in violation of U.S. export controls. The scheme allegedly began after Nvidia placed Megaspeed on a supplier hold in February 2025 and continued throughout the year. The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States. Notably, the alleged scheme was still in progress when The New York Times published an investigation into Megaspeed and its suppliers in October 2025, which both Nvidia CEO Jensen Huang and the company’s general counsel Tim Teter have cited as alerting them to the severity of the issue. According to the indictment, Liaw texted the article to Shao shortly after it was published, and Shao “responded with a sobbing emoji.” “The superseding indictment unsealed today reveals Shuwei Shao’s alleged involvement in a multibillion-dollar conspiracy to procure servers equipped with Nvidia technology for Megaspeed and other customers in China, in clear violation of U.S. export control laws,” said Assistant Director Roman Rozhavsky of the FBI’s Counterintelligence and Espionage Division in a statement to the press. “This case demonstrates the lengths to which the Chinese government will go in its pursuit of cutting-edge American technology.” While the indictment alleges that Nvidia chips were being smuggled to Megaspeed, it does not charge anyone at either company with participating in the scheme, limiting its charges to the intermediaries. Still, th",
+    "article_link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+    "scraped_at": "2026-12-08T18:01:20.766130"
+  },
+  {
+    "headline": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+    "author": "Ivan Mehta",
+    "date_time": "2026-12-08T09:00:00-08:00",
+    "summary": "N/A",
+    "content": "Google on Tuesday released its latest image generation model, Nano Banana 3, which takes aim at the professional image editing market with the ability to break images down into layers. The company says the model is better than its predecessors at differentiating between objects and can also add transparent backgrounds and handle edits over multiple turns. The search, AI, and cloud giant said Nano Banana 3 is especially good at differentiating between objects in an image, which means you can pick and edit any object in pictures by tapping, sketching, or prompting. The model also lets users change the color of objects and font styles without affecting other parts of an image. Google said the model is also able to separate an image into multiple layers, make images with transparent backgrounds, or separate a subject into icons and stickers. Using Nano Banana 3, users can export SVG files to edit or rewrite text in various styles. Shadows in a picture can also be dynamically shaped according to changes in an object’s shape or position. The model is also supposed to have better knowledge of real-world objects and is more able to adhere to style guidelines. All images generated using Nano Banana 3 will have a Synth ID watermark. Nano Banana 3 is available via the Gemini app, Google Search, Google Antigravity, and Gemini Notebook. The company also said it is creating a redesigned editor within the Gemini app that will let users fully tap Nano Banana 3’s capabilities. Users can create multiple versions of an image at once to compare them and can even create custom styles and reference them later by mentioning them. Subscribers to the company’s Ultra and Pro plans can use the new model in Google Pics, Docs, and Slides. The model will also be available in the company’s creative tool, Flow, as well as through the Gemini API in Google AI Studio and in other tools such as Adobe, Figma, Comfy, and Unreal Engine.",
+    "article_link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+    "scraped_at": "2026-12-08T18:01:22.134863"
+  },
+  {
+    "headline": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
+    "author": "Ivan Mehta",
+    "date_time": "2026-12-08T08:00:00-08:00",
+    "summary": "N/A",
+    "content": "The smartphone market has slowed down worldwide due to rising prices of memory and other components. This has forced handset makers to raise their prices and lower their sales targets. Against this backdrop, hardware maker Nothing is diversifying its lineup with the launch of its first AI device: a $199 pair of earbuds that can record and transcribe meetings. There’s no shortage of note-taking devices on the market, with Plaud and Pocket among the most notable players. Like its competitors, Nothing relies on the fact that AI needs more context about users’ lives, including their in-person meetings and calls, which its new earbuds will help capture. The company’s CEO Carl Pei said in a briefing that Nothing wanted to build a contextual product for prosumers. He said that the company already has established supply chain contacts, and it is nimble enough to explore new hardware markets apart from audio and smartphones. “I think one of the insights we had was: let’s not educate users on a brand new thing that they have to wear every day, and they have to charge every day. Our lives are pretty complicated as they are, so why don’t we tap into an existing form factor that people already use, already carry in their bags, and we know make that better somehow,” Pei said of the decision to use earbuds as the form factor for meeting note-taking as compared to a pendant or credit-card-sized gadget that could stick on the back of your phone. Nothing has made interesting design choices with its gadgets to help them stand out, and the Ear (note) is no different. The aluminum case looks like a boxy, retro tape recorder with a Talk and a Record button on the side. Users can record in-person conversations through its Super Mics, which can pick up audio from up to 5 meters (16 feet) away. Plus, they can use the case as an external mic for clear audio on calls and when recording video. Given that this is a work device, the company has had to develop software platforms beyond its own sm",
+    "article_link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+    "scraped_at": "2026-12-08T18:01:23.494698"
+  },
+  {
+    "headline": "Nori launches an AI agent to help families manage their everyday lives",
+    "author": "Sarah Perez",
+    "date_time": "2026-12-08T08:00:00-08:00",
+    "summary": "N/A",
+    "content": "N/A",
+    "article_link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+    "scraped_at": "2026-12-08T18:01:23.496608"
+  },
+  {
+    "headline": "Nvidia keeps finding out about chip diversion from journalists",
+    "author": "Russell Brandom",
+    "date_time": "2026-12-08T07:47:40-08:00",
+    "summary": "N/A",
+    "content": "N/A",
+    "article_link": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+    "scraped_at": "2026-12-08T18:01:23.497911"
+  },
+  {
+    "headline": "Roblox brings its AI game creation tool Build to the US",
+    "author": "Aisha Malik",
+    "date_time": "2026-12-08T07:41:08-08:00",
+    "summary": "N/A",
+    "content": "N/A",
+    "article_link": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+    "scraped_at": "2026-12-08T18:01:23.499121"
+  },
+  {
+    "headline": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+    "author": "Amanda Silberling",
+    "date_time": "2026-12-08T07:01:22-08:00",
+    "summary": "N/A",
+    "content": "N/A",
+    "article_link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+    "scraped_at": "2026-12-08T18:01:23.500398"
+  },
+  {
+    "headline": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+    "author": "Aisha Malik",
+    "date_time": "2026-12-08T06:00:00-08:00",
+    "summary": "N/A",
+    "content": "N/A",
+    "article_link": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+    "scraped_at": "2026-12-08T18:01:23.501612"
+  },
+  {
+    "headline": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+    "author": "Ram Iyer",
+    "date_time": "2026-12-08T03:00:00-08:00",
+    "summary": "N/A",
+    "content": "N/A",
+    "article_link": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+    "scraped_at": "2026-12-08T18:01:23.502837"
+  },
+  {
     "headline": "Instinct and DoorDash team up for agent-led deliveries",
     "author": "Lucas Ropek",
     "date_time": "2026-12-07T15:21:34-08:00",
     "summary": "N/A",
-    "content": "DoorDash and Instinct, a buzzy startup that makes an AI agent, have teamed up to bring a new layer of automation to deliveries. Instinct CEO Noah Shinn announced the partnership online on Monday. “We’re partnering with @DoorDash, so your Instinct can order from restaurants, grocery stores, and retail shops, delivered to your door,” Shinn wrote. “Connect your DoorDash account once and text it what you need.” The apparent upside is that users won’t even have to open the DoorDash app — they can just text their agent, presumably saving them a few extra seconds of tapping and scrolling. Shinn also highlighted some other benefits.  When ordering, for example, the app can pull relevant details from the rest of your digital life and integrate those details into the order. “Ask it to send a bottle of wine to your friend’s holiday party and it’ll pull the date and address from the invite,” Shinn wrote. He also said users will be able to text the agent a screenshot of a grocery list or recipe, and the agent will fill their cart based on the image. DoorDash has increasingly pushed for more automation in its business. On Monday, the company also announced a bigger partnership with Google-owned Wing that will expand its drone-delivery business. The positive news comes in the wake of another, less glamorous development: the disclosure that DoorDash suffered a data breach last month that exposed customers’ names, email addresses, phone numbers, and even physical addresses. More than 273 million customers were affected, according to Have I Been Pwned, a breach notification site that obtained the stolen data. DoorDash said hackers used “AI tools to gain access” to information about its users. Instinct launched its product as invite-only in August and has since ridden the wave of AI enthusiasm to a multibillion-dollar valuation, but it’s still trying to find its footing with consumers. It’s well-positioned to expand its audience as agents have become more popular over the past year wi",
+    "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-    "scraped_at": "2026-12-08T01:45:41.444112"
-  },
-  {
-    "headline": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-    "author": "Tim Fernholz",
-    "date_time": "2026-12-07T13:23:35-08:00",
-    "summary": "N/A",
-    "content": "While being grilled by lawmakers last week, Nvidia CEO Jensen Huang memorably explained that a hidden deal between his firm and the Chinese government wasn’t “a secret — it’s a non-public agreement.” Now, that nonpublic agreement is attracting new scrutiny because of its connection to possible export-control violations by the U.S. chip designer. In 2019, Nvidia wanted to buy Mellanox, an Israeli firm that built ultrafast networking equipment to connect GPU servers under a standard called InfiniBand. After integrating the gear into Nvidia products for years, the company moved to acquire Mellanox in a $6.9 billion deal. Chinese antitrust regulators wouldn’t approve the deal unless Nvidia agreed to several nonpublic provisions designed to ensure that Chinese companies could still access the tech; one notably said that Mellanox’s critical technology wouldn’t be moved to the United States, where U.S. regulators might be able to prevent the export of its networking tech abroad. That agreement mattered, at least to DeepSeek, a Chinese AI lab working to build a rival to ChatGPT in 2024. When their V3 model dropped, it was a major moment in the evolution of open weight models, with Andrej Karpathy calling it a “frontier-grade LLM trained on a joke of a budget.” The capabilities created by the lab at a training cost of just under $6 million required them to get creative when using hardware seen as outmoded by American labs, which at the time were mainly using H100 accelerators. DeepSeek was using Nvidia H800 chips to train its model, an export-approved version of the H100 chips with slower communication links. Even those less-capable chips had been restricted from export to China in 2023. In a report outlining how it built DeepSeek V3, researchers described how they configured the InfiniBand network systems to make up for shortcomings in GPU-to-GPU bandwidth in the H800 chips. “To compensate, each node is equipped with eight 400G InfiniBand (IB) CX7 NICs, enhancing scale-out ",
-    "article_link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-    "scraped_at": "2026-12-08T01:45:43.247803"
-  },
-  {
-    "headline": "Suno wants to redefine what counts as AI-generated music with new label",
-    "author": "Ivan Mehta",
-    "date_time": "2026-12-07T12:00:00-08:00",
-    "summary": "N/A",
-    "content": "As music-streaming platforms take a hard stance against AI-generated music, creation platform Suno is pushing for a distinction between songs generated entirely by AI and those created with some human involvement. The startup said on Monday it plans to introduce a new label that shows some level of human involvement in a track made using multiple tools. In a blog post, the company’s co-founder and CEO, Mikey Shulman, said that Suno agrees with YouTube’s recent decision to demonetize fully AI-generated tracks. He said that songs created using a single prompt should be labeled as such. “We believe there are often very good reasons for platforms and fans to know when a song was made with very little human input — such as when a single low-effort prompt creates an entire song — and think a simple disclosure should be required in those cases. As we make that information more available, it’s also critical to protect artists’ privacy and choice. Artists should be able to decide if and how much they want to reveal about their creative processes,” he said. Any track created using multiple prompts would be considered to have some element of human involvement, even if the music itself was generated entirely by AI. Suno’s approach might raise questions about what exactly constitutes a low effort. Is one long prompt describing a track considered low effort compared with two shorter prompts? The company said that more than 80% of the tracks on the platform are made using custom mode, which allows users to define lyrics, style, and title through different fields, along with some advanced options like vocal traits definition. Besides the new label, Suno is also planning to debut a feature called “Linear Notes,” which provides reader-only links users can share with platforms, labels, or other collaborators. However, there is no guarantee that platforms will accept those links or the upcoming label as evidence that songs made using Suno are not fully AI-generated. After a string of l",
-    "article_link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-    "scraped_at": "2026-12-08T01:45:44.995812"
-  },
-  {
-    "headline": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-    "author": "Anthony Ha\nRebecca Bellan",
-    "date_time": "2026-12-07T07:47:33-08:00",
-    "summary": "N/A",
-    "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-    "scraped_at": "2026-12-08T01:45:44.997142"
-  },
-  {
-    "headline": "Tesla, SpaceX call off merger over disagreements on valuation",
-    "author": "Ivan Mehta",
-    "date_time": "2026-12-07T06:09:15-08:00",
-    "summary": "N/A",
-    "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
-    "scraped_at": "2026-12-08T01:45:44.998019"
-  },
-  {
-    "headline": "Cohere updates its open source transcription model, launches a nano version",
-    "author": "Ivan Mehta",
-    "date_time": "2026-12-07T06:00:00-08:00",
-    "summary": "N/A",
-    "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
-    "scraped_at": "2026-12-08T01:45:44.998892"
-  },
-  {
-    "headline": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
-    "author": "Lucas Ropek",
-    "date_time": "2026-12-07T05:00:00-08:00",
-    "summary": "N/A",
-    "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
-    "scraped_at": "2026-12-08T01:45:44.999730"
-  },
-  {
-    "headline": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-    "author": "Jagmeet Singh",
-    "date_time": "2026-12-06T13:42:49-08:00",
-    "summary": "N/A",
-    "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-    "scraped_at": "2026-12-08T01:45:45.000554"
-  },
-  {
-    "headline": "‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing",
-    "author": "Anthony Ha",
-    "date_time": "2026-12-06T13:03:40-08:00",
-    "summary": "N/A",
-    "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
-    "scraped_at": "2026-12-08T01:45:45.001445"
-  },
-  {
-    "headline": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-    "author": "Anthony Ha",
-    "date_time": "2026-12-06T12:29:22-08:00",
-    "summary": "N/A",
-    "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-    "scraped_at": "2026-12-08T01:45:45.002350"
+    "scraped_at": "2026-12-08T18:01:23.504038"
   }
 ]
