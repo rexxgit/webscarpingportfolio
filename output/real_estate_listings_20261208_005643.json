@@ -1,0 +1,202 @@
+[
+  {
+    "address": "4524 34th Avenue S, Minneapolis, MN 55406",
+    "price_aud": "AUD $910,460",
+    "price_usd": "AUD $910,460",
+    "bedrooms": "4",
+    "bathrooms": "3",
+    "timestamp": "2026-12-08T00:56:43.962280"
+  },
+  {
+    "address": "6783 County Road 31 SE, Alexandria, MN 56308",
+    "price_aud": "AUD $599,386",
+    "price_usd": "AUD $599,386",
+    "bedrooms": "3",
+    "bathrooms": "2",
+    "timestamp": "2026-12-08T00:56:43.962375"
+  },
+  {
+    "address": "163 2nd Street, Excelsior, MN 55331",
+    "price_aud": "AUD $2,579,484",
+    "price_usd": "AUD $2,579,484",
+    "bedrooms": "4",
+    "bathrooms": "4",
+    "timestamp": "2026-12-08T00:56:43.962458"
+  },
+  {
+    "address": "9921 Fillmore Street NE, Blaine, MN 55434",
+    "price_aud": "AUD $332,318",
+    "price_usd": "AUD $332,318",
+    "bedrooms": "2",
+    "bathrooms": "1",
+    "timestamp": "2026-12-08T00:56:43.962540"
+  },
+  {
+    "address": "1238 Grotto Street N, Saint Paul, MN 55117",
+    "price_aud": "AUD $561,298",
+    "price_usd": "AUD $561,298",
+    "bedrooms": "3",
+    "bathrooms": "2",
+    "timestamp": "2026-12-08T00:56:43.962622"
+  },
+  {
+    "address": "108 N 1st Street, Milan, MN 56262",
+    "price_aud": "AUD $75,113",
+    "price_usd": "AUD $75,113",
+    "bedrooms": "1",
+    "bathrooms": "1",
+    "timestamp": "2026-12-08T00:56:43.962712"
+  },
+  {
+    "address": "14633 Packard Street NE, Ham Lake, MN 55304",
+    "price_aud": "AUD $1,289,666",
+    "price_usd": "AUD $1,289,666",
+    "bedrooms": "4",
+    "bathrooms": "3",
+    "timestamp": "2026-12-08T00:56:43.962796"
+  },
+  {
+    "address": "3772 Hoffman Road, White Bear Lake, MN 55110",
+    "price_aud": "AUD $1,206,359",
+    "price_usd": "AUD $1,206,359",
+    "bedrooms": "4",
+    "bathrooms": "4",
+    "timestamp": "2026-12-08T00:56:43.962881"
+  },
+  {
+    "address": "11832 Texas Avenue N, Champlin, MN 55316",
+    "price_aud": "AUD $588,764",
+    "price_usd": "AUD $588,764",
+    "bedrooms": "4",
+    "bathrooms": "2",
+    "timestamp": "2026-12-08T00:56:43.962964"
+  },
+  {
+    "address": "1011 41st Avenue NE, Columbia Heights, MN 55421",
+    "price_aud": "AUD $201,060",
+    "price_usd": "AUD $201,060",
+    "bedrooms": "2",
+    "bathrooms": "1",
+    "timestamp": "2026-12-08T00:56:43.963047"
+  },
+  {
+    "address": "150 E Burnsville Parkway, Burnsville, MN 55337",
+    "price_aud": "AUD $348,858",
+    "price_usd": "AUD $348,858",
+    "bedrooms": "2",
+    "bathrooms": "3",
+    "timestamp": "2026-12-08T00:56:43.963128"
+  },
+  {
+    "address": "3761 Brookside Drive, Chaska, MN 55318",
+    "price_aud": "AUD $2,493,499",
+    "price_usd": "AUD $2,493,499",
+    "bedrooms": "6",
+    "bathrooms": "6",
+    "timestamp": "2026-12-08T00:56:43.963210"
+  },
+  {
+    "address": "2809 Mckenzie Point Road, Minnetonka, MN 55391",
+    "price_aud": "AUD $6,517,375",
+    "price_usd": "AUD $6,517,375",
+    "bedrooms": "3",
+    "bathrooms": "3",
+    "timestamp": "2026-12-08T00:56:43.963291"
+  },
+  {
+    "address": "5433 Newton Avenue S, Minneapolis, MN 55419",
+    "price_aud": "AUD $1,001,506",
+    "price_usd": "AUD $1,001,506",
+    "bedrooms": "3",
+    "bathrooms": "2",
+    "timestamp": "2026-12-08T00:56:43.963373"
+  },
+  {
+    "address": "1020 Marie Avenue, South Saint Paul, MN 55075",
+    "price_aud": "AUD $341,422",
+    "price_usd": "AUD $341,422",
+    "bedrooms": "N/A",
+    "bathrooms": "N/A",
+    "timestamp": "2026-12-08T00:56:43.963458"
+  },
+  {
+    "address": "610 10th Street, Clearwater, MN 55320",
+    "price_aud": "AUD $432,317",
+    "price_usd": "AUD $432,317",
+    "bedrooms": "2",
+    "bathrooms": "2",
+    "timestamp": "2026-12-08T00:56:43.963542"
+  },
+  {
+    "address": "16510 Sanctuary Lane, Brainerd, MN 56401",
+    "price_aud": "AUD $1,289,666",
+    "price_usd": "AUD $1,289,666",
+    "bedrooms": "5",
+    "bathrooms": "3",
+    "timestamp": "2026-12-08T00:56:43.963629"
+  },
+  {
+    "address": "Osprey Avenue, Swatara, MN 55785",
+    "price_aud": "AUD $182,016",
+    "price_usd": "AUD $182,016",
+    "bedrooms": "N/A",
+    "bathrooms": "N/A",
+    "timestamp": "2026-12-08T00:56:43.963723"
+  },
+  {
+    "address": "Kite Street, Isle, MN 56342",
+    "price_aud": "AUD $303,487",
+    "price_usd": "AUD $303,487",
+    "bedrooms": "N/A",
+    "bathrooms": "N/A",
+    "timestamp": "2026-12-08T00:56:43.963808"
+  },
+  {
+    "address": "25732 Goldfinch Avenue, Wyoming, MN 55092",
+    "price_aud": "AUD $576,473",
+    "price_usd": "AUD $576,473",
+    "bedrooms": "3",
+    "bathrooms": "2",
+    "timestamp": "2026-12-08T00:56:43.963891"
+  },
+  {
+    "address": "7600 Bass Lake Road, New Hope, MN 55428",
+    "price_aud": "AUD $2,276,150",
+    "price_usd": "AUD $2,276,150",
+    "bedrooms": "N/A",
+    "bathrooms": "N/A",
+    "timestamp": "2026-12-08T00:56:43.963982"
+  },
+  {
+    "address": "3425 Golfview Drive, Eagan, MN 55123",
+    "price_aud": "AUD $182,092",
+    "price_usd": "AUD $182,092",
+    "bedrooms": "2",
+    "bathrooms": "2",
+    "timestamp": "2026-12-08T00:56:43.964067"
+  },
+  {
+    "address": "4504 Douglas Drive N, Crystal, MN 55422",
+    "price_aud": "AUD $417,294",
+    "price_usd": "AUD $417,294",
+    "bedrooms": "3",
+    "bathrooms": "2",
+    "timestamp": "2026-12-08T00:56:43.964150"
+  },
+  {
+    "address": "385 Clinton Avenue, Saint Paul, MN 55107",
+    "price_aud": "AUD $948,396",
+    "price_usd": "AUD $948,396",
+    "bedrooms": "8",
+    "bathrooms": "4",
+    "timestamp": "2026-12-08T00:56:43.964233"
+  },
+  {
+    "address": "3512 Woodbine Lane N, Brooklyn Center, MN 55429",
+    "price_aud": "AUD $477,991",
+    "price_usd": "AUD $477,991",
+    "bedrooms": "4",
+    "bathrooms": "2",
+    "timestamp": "2026-12-08T00:56:43.964315"
+  }
+]
