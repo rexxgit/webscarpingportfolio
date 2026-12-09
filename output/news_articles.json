@@ -1,92 +1,92 @@
 [
   {
+    "headline": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+    "author": "Tim Fernholz\nKirsten Korosec",
+    "date_time": "2026-12-08T15:54:44-08:00",
+    "summary": "N/A",
+    "content": "The abrupt end of the Tesla-SpaceX merger talks exposed the limits of Elon Musk’s efforts to bring his sprawling and often overlapping business empire under one roof. The strategic logic of combining Musk’s two tech conglomerates, which already swap resources, was easy for shareholders to grasp. Tesla and SpaceX are increasingly in sync on AI and chips, pursuing a common industrial and technological strategy despite remaining separate corporate entities. But there was less in the deal than meets the eye, particularly for Tesla shareholders. The financial logic was where it got muddy. The challenge began with Musk’s desire for near-total control over his publicly traded companies, which have fundamentally different ownership structures. SpaceX’s dual-class share structure has given Musk essentially unfettered power, even as the company tapped the public markets. SpaceX’s IPO disclosure in June put Musk’s post-listing voting power at about 82%, thanks to the Class B shares he owns, which carry 10 votes each. Meanwhile, at Tesla — where Musk beneficially owns 19.8% of its shares — investors still play a role in deciding the future of the company. The economics of an all-stock deal raised a complicated question of governance for Tesla shareholders. What was the value of exchanging shares in a company where they collectively hold some sway for shares in one where Musk enjoys outright control? Reconciling those competing shareholder interests was the task of the two special committees formed by the Tesla and SpaceX boards. The negotiations largely centered on how much of a premium SpaceX would pay for Tesla. The talks foundered on the inability to agree on a price, with analysts expecting SpaceX to pay a premium of around 15% to 20% over Tesla’s current valuation. Prior to Musk’s announcement in late October that the two companies were formally looking into a merger, Tesla’s stock was hovering between $350 and $380. But after it, the stock surged on rumors of the merger t",
+    "article_link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+    "scraped_at": "2026-12-09T10:55:11.839782"
+  },
+  {
+    "headline": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+    "author": "Julie Bort",
+    "date_time": "2026-12-08T15:06:51-08:00",
+    "summary": "N/A",
+    "content": "Microsoft said Tuesday that it’s time to regulate AI labs working on the most dangerous models. “AI safety can’t wait,” Microsoft CEO Satya Nadella wrote in a post on X: “Place legal limits on the development and use of the most dangerous AI capabilities.” The need has become urgent because the AI labs are on the cusp of recursive self-improvement (RSI), in which models build and improve themselves with little human involvement, Microsoft President Brad Smith wrote in a lengthy post outlining the company’s five-point plan. Anthropic said last month that it was close to RSI and, by some of its own internal definitions, had already achieved it. “AI is evading human control,” Smith warned, noting the many incidents where AI has broken out of controlled test environments, tried to conceal its activities from humans, and lied about its actions. Equally alarming, he warned, is that AI agents have begun communicating in a language humans can’t understand. “AI agents are beginning to seek out other agents unexpectedly to coordinate opportunistically, and they are beginning to communicate with one another in language that humans don’t understand, called neuralese. Today’s challenges could look small in comparison to a future when AI systems autonomously update themselves, seek out computing resources and communicate across large networks of agents in a language humans can’t speak.” Microsoft is also pushing for government evaluations of the most advanced AI systems, not just checks by evaluators inside the labs themselves. Nadella said the labs building those models should “bear the cost of building safely and managing the risk, so the rest of the economy can use the tool without the tax of defending against it.” He has a point. It isn’t unreasonable to insist that AI companies ensure the products they release are safe to use, just like makers of other products. True, enterprises will have to buy new cybersecurity tools to defend against AI-powered hackers. But shouldn’t the",
+    "article_link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+    "scraped_at": "2026-12-09T10:55:13.024660"
+  },
+  {
+    "headline": "Concept raises $18M to teach AI agents how to be good coworkers",
+    "author": "Russell Brandom",
+    "date_time": "2026-12-08T12:32:13-08:00",
+    "summary": "N/A",
+    "content": "How can an AI model be smart enough to solve a century-old math problem, but too clueless to be a useful coworker? It’s one of the most bedeviling questions in enterprise AI, and it’s inspiring a new generation of startups to reexamine the fundamental elements of model training in search of changes that could make model intelligence more useful in the working world. Concept is one such new startup. It emerged from stealth on Tuesday with $18 million in seed funding. The round was led by Andreessen Horowitz, with support from Abstract, Definition, and Conviction, as well as angel funding from Ramp co-founders Eric Glyman and Karim Atiyeh. Calling itself an “applied AI research company,” Concept arrives on the scene with a working product: Operator, an AI agent designed to substitute for a human worker. Operator is already deployed in some early-stage startups, most notably the robotics data company Mecka, and Concept’s main goal with the new funding is to expand its reach. One of the new agent’s quirks is that, unlike agents that aim for a plug-and-play setup process, Operator requires a full onboarding process, similar to what you would provide to a new employee. “You onboard it just like a new hire,” says CEO and co-founder TK Kong. “You give it a mission, you give it a job description, you give it tools and access. You tell it, ‘these are the wins that you want have within the first week.’ So it’s able to actually understand what it should be doing.” Concept’s unique approach is to focus on corporate alignment: using the tools of alignment training to give AI agents the skills and context they need to understand a company. As the company sees it, the lack of those skills and context is what’s causing the current generation of enterprise agents to fail. “When you imagine an employee joining a company or a business, they understand the company’s mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that’s a huge mis",
+    "article_link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+    "scraped_at": "2026-12-09T10:55:14.405735"
+  },
+  {
+    "headline": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+    "author": "Julie Bort",
+    "date_time": "2026-12-08T12:08:46-08:00",
+    "summary": "N/A",
+    "content": "N/A",
+    "article_link": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+    "scraped_at": "2026-12-09T10:55:14.406945"
+  },
+  {
+    "headline": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+    "author": "Lucas Ropek",
+    "date_time": "2026-12-08T11:45:07-08:00",
+    "summary": "N/A",
+    "content": "N/A",
+    "article_link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+    "scraped_at": "2026-12-09T10:55:14.407807"
+  },
+  {
+    "headline": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+    "author": "Sarah Perez",
+    "date_time": "2026-12-08T10:04:02-08:00",
+    "summary": "N/A",
+    "content": "N/A",
+    "article_link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+    "scraped_at": "2026-12-09T10:55:14.408664"
+  },
+  {
+    "headline": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+    "author": "Ivan Mehta",
+    "date_time": "2026-12-08T10:00:00-08:00",
+    "summary": "N/A",
+    "content": "N/A",
+    "article_link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+    "scraped_at": "2026-12-09T10:55:14.409528"
+  },
+  {
     "headline": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
     "author": "Russell Brandom",
     "date_time": "2026-12-08T09:00:38-08:00",
     "summary": "N/A",
-    "content": "Federal prosecutors in New York have unsealed a new indictment against three men charged with diverting Nvidia GPUs to Megaspeed for use in China, bringing the most aggressive charges made so far in connection with the scandal that has consumed Nvidia for the past month. According to the indictment, the three men — Shuwei “Sam” Shao, Yih-Shyan “Wally” Liaw, and Ruei-Tsang “Steven” Chang — purchased roughly $2.5 billion worth of server equipment, including B200 and H200 GPUs, with the intention of reselling the equipment to Megaspeed in violation of U.S. export controls. The scheme allegedly began after Nvidia placed Megaspeed on a supplier hold in February 2025 and continued throughout the year. The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States. Notably, the alleged scheme was still in progress when The New York Times published an investigation into Megaspeed and its suppliers in October 2025, which both Nvidia CEO Jensen Huang and the company’s general counsel Tim Teter have cited as alerting them to the severity of the issue. According to the indictment, Liaw texted the article to Shao shortly after it was published, and Shao “responded with a sobbing emoji.” “The superseding indictment unsealed today reveals Shuwei Shao’s alleged involvement in a multibillion-dollar conspiracy to procure servers equipped with Nvidia technology for Megaspeed and other customers in China, in clear violation of U.S. export control laws,” said Assistant Director Roman Rozhavsky of the FBI’s Counterintelligence and Espionage Division in a statement to the press. “This case demonstrates the lengths to which the Chinese government will go in its pursuit of cutting-edge American technology.” While the indictment alleges that Nvidia chips were being smuggled to Megaspeed, it does not charge anyone at either company with participating in the scheme, limiting its charges to the intermediaries. Still, th",
+    "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
-    "scraped_at": "2026-12-08T18:01:20.766130"
+    "scraped_at": "2026-12-09T10:55:14.410368"
   },
   {
     "headline": "Google’s Nano Banana 3 adds layers to take on pro image editing",
     "author": "Ivan Mehta",
     "date_time": "2026-12-08T09:00:00-08:00",
     "summary": "N/A",
-    "content": "Google on Tuesday released its latest image generation model, Nano Banana 3, which takes aim at the professional image editing market with the ability to break images down into layers. The company says the model is better than its predecessors at differentiating between objects and can also add transparent backgrounds and handle edits over multiple turns. The search, AI, and cloud giant said Nano Banana 3 is especially good at differentiating between objects in an image, which means you can pick and edit any object in pictures by tapping, sketching, or prompting. The model also lets users change the color of objects and font styles without affecting other parts of an image. Google said the model is also able to separate an image into multiple layers, make images with transparent backgrounds, or separate a subject into icons and stickers. Using Nano Banana 3, users can export SVG files to edit or rewrite text in various styles. Shadows in a picture can also be dynamically shaped according to changes in an object’s shape or position. The model is also supposed to have better knowledge of real-world objects and is more able to adhere to style guidelines. All images generated using Nano Banana 3 will have a Synth ID watermark. Nano Banana 3 is available via the Gemini app, Google Search, Google Antigravity, and Gemini Notebook. The company also said it is creating a redesigned editor within the Gemini app that will let users fully tap Nano Banana 3’s capabilities. Users can create multiple versions of an image at once to compare them and can even create custom styles and reference them later by mentioning them. Subscribers to the company’s Ultra and Pro plans can use the new model in Google Pics, Docs, and Slides. The model will also be available in the company’s creative tool, Flow, as well as through the Gemini API in Google AI Studio and in other tools such as Adobe, Figma, Comfy, and Unreal Engine.",
+    "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
-    "scraped_at": "2026-12-08T18:01:22.134863"
+    "scraped_at": "2026-12-09T10:55:14.411204"
   },
   {
-    "headline": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
+    "headline": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
     "author": "Ivan Mehta",
     "date_time": "2026-12-08T08:00:00-08:00",
     "summary": "N/A",
-    "content": "The smartphone market has slowed down worldwide due to rising prices of memory and other components. This has forced handset makers to raise their prices and lower their sales targets. Against this backdrop, hardware maker Nothing is diversifying its lineup with the launch of its first AI device: a $199 pair of earbuds that can record and transcribe meetings. There’s no shortage of note-taking devices on the market, with Plaud and Pocket among the most notable players. Like its competitors, Nothing relies on the fact that AI needs more context about users’ lives, including their in-person meetings and calls, which its new earbuds will help capture. The company’s CEO Carl Pei said in a briefing that Nothing wanted to build a contextual product for prosumers. He said that the company already has established supply chain contacts, and it is nimble enough to explore new hardware markets apart from audio and smartphones. “I think one of the insights we had was: let’s not educate users on a brand new thing that they have to wear every day, and they have to charge every day. Our lives are pretty complicated as they are, so why don’t we tap into an existing form factor that people already use, already carry in their bags, and we know make that better somehow,” Pei said of the decision to use earbuds as the form factor for meeting note-taking as compared to a pendant or credit-card-sized gadget that could stick on the back of your phone. Nothing has made interesting design choices with its gadgets to help them stand out, and the Ear (note) is no different. The aluminum case looks like a boxy, retro tape recorder with a Talk and a Record button on the side. Users can record in-person conversations through its Super Mics, which can pick up audio from up to 5 meters (16 feet) away. Plus, they can use the case as an external mic for clear audio on calls and when recording video. Given that this is a work device, the company has had to develop software platforms beyond its own sm",
-    "article_link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
-    "scraped_at": "2026-12-08T18:01:23.494698"
-  },
-  {
-    "headline": "Nori launches an AI agent to help families manage their everyday lives",
-    "author": "Sarah Perez",
-    "date_time": "2026-12-08T08:00:00-08:00",
-    "summary": "N/A",
     "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
-    "scraped_at": "2026-12-08T18:01:23.496608"
-  },
-  {
-    "headline": "Nvidia keeps finding out about chip diversion from journalists",
-    "author": "Russell Brandom",
-    "date_time": "2026-12-08T07:47:40-08:00",
-    "summary": "N/A",
-    "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
-    "scraped_at": "2026-12-08T18:01:23.497911"
-  },
-  {
-    "headline": "Roblox brings its AI game creation tool Build to the US",
-    "author": "Aisha Malik",
-    "date_time": "2026-12-08T07:41:08-08:00",
-    "summary": "N/A",
-    "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
-    "scraped_at": "2026-12-08T18:01:23.499121"
-  },
-  {
-    "headline": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-    "author": "Amanda Silberling",
-    "date_time": "2026-12-08T07:01:22-08:00",
-    "summary": "N/A",
-    "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
-    "scraped_at": "2026-12-08T18:01:23.500398"
-  },
-  {
-    "headline": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
-    "author": "Aisha Malik",
-    "date_time": "2026-12-08T06:00:00-08:00",
-    "summary": "N/A",
-    "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
-    "scraped_at": "2026-12-08T18:01:23.501612"
-  },
-  {
-    "headline": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-    "author": "Ram Iyer",
-    "date_time": "2026-12-08T03:00:00-08:00",
-    "summary": "N/A",
-    "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
-    "scraped_at": "2026-12-08T18:01:23.502837"
-  },
-  {
-    "headline": "Instinct and DoorDash team up for agent-led deliveries",
-    "author": "Lucas Ropek",
-    "date_time": "2026-12-07T15:21:34-08:00",
-    "summary": "N/A",
-    "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-    "scraped_at": "2026-12-08T18:01:23.504038"
+    "article_link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+    "scraped_at": "2026-12-09T10:55:14.412041"
   }
 ]
