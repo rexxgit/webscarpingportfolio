@@ -1,92 +1,92 @@
 [
   {
+    "headline": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+    "author": "Amanda Silberling",
+    "date_time": "2026-12-10T13:20:03-08:00",
+    "summary": "N/A",
+    "content": "In his third appearance before Congress this month, Jensen Huang shared a change Nvidia is making to its business that he thinks will better protect U.S. national security. In his opening statement for a closed-door briefing with the House Intelligence Committee, Huang said that the company will adopt an “end-to-end compliance business model when delivering Nvidia AI infrastructure.” This means that the company will supply complete computer systems, rather than individual parts, to its cloud providers. Nvidia will retain ownership of these computer systems throughout their use and require cloud providers to disclose all end-users to Nvidia. Before providing access to those users, the cloud providers will have to obtain licensing from the U.S. Department of Commerce in cases when it’s required. Huang says these changes will “[give Nvidia] visibility into where every system is and who is using it.” Nvidia will also conduct physical inspections of these computers to verify that its cloud customers are complying with its security standards. As Nvidia previously stated, the company will also now require all non-U.S. neocloud customers to use its Fleet intelligence software, which is an open-source monitoring program that tracks GPU activity after deployment. Huang said that if these measures had been in place before, then Nvidia would have been able to prevent potential chip diversion from the neocloud Megaspeed, the company where his affair partner and alleged Chinese spy Alice Huang was an executive. “A cloud provider cannot resell systems it does not own,” Huang said. Though Megaspeed is a Singaporean company, the U.S. government suspects that the business was involved in diverting advanced Nvidia chips to China and evading U.S. export controls. According to a report from Bloomberg, Nvidia’s Blackwell semiconductors — which were not allowed to be exported to China — were installed in a Shanghai data center linked to Alice Huang. Despite his romantic entanglement with ",
+    "article_link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+    "scraped_at": "2026-12-10T22:19:48.343679"
+  },
+  {
+    "headline": "Google engineer resigns over ‘reckless pace of AI development’",
+    "author": "Rebecca Bellan",
+    "date_time": "2026-12-10T13:14:59-08:00",
+    "summary": "N/A",
+    "content": "Jeff Klinger, a Google engineer for 14 years, publicly resigned on Thursday over AI safety concerns. Specifically, Klinger said his resignation was “because the company broke its promise not to develop AI for autonomous weapons” and because he is “alarmed at the reckless pace of AI development at Google and other frontier labs.” “When AI is used to improve AI, things move faster than we can handle,” Klinger wrote in his public resignation letter, noting that he has been increasingly worried about “AI’s ability to enable the creation of engineered pandemics, and its general economic and social impact.” Klinger joins a growing list of AI lab workers who have departed this year over concerns that companies are pushing the boundaries of safe behavior and racing towards a world where humans are no longer in control of AI. Earlier this week, former Anthropic researcher Gavin Weinberg shared that he left the company in September for similar reasons, and has gone on to fight for AI regulation at nonprofit Encode. In September, another Anthropic researcher Jacob Coxon famously left the company after warning that frontier AI labs were “gambling with our lives” as they chase recursive self-improvement (RSI), or AI systems that can improve themselves and build their next iterations. Klinger said he is quitting in solidarity with Coxon, Alex Turner, Sofia Liguori and others who have heeded the call of AI pioneer Yoshua Bengio and left frontier labs to prioritize AI safety. He encouraged others to do the same. “Inside Google this year, I have seen an enormous amount of resources invested into models and tooling for AI-assisted and agentic coding,” Klinger continued. “These were deployed across the whole company, but the most tokens and the best models always seemed to be allocated to the Gemini research teams. Google is participating in the crazy race to create self-improving AIs.” Klinger said that while he was no longer working close to AI research inside Google, he had hoped t",
+    "article_link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+    "scraped_at": "2026-12-10T22:19:50.293075"
+  },
+  {
+    "headline": "Gemini in Chrome can now automatically apply saved AI skills",
+    "author": "Aisha Malik",
+    "date_time": "2026-12-10T10:49:39-08:00",
+    "summary": "N/A",
+    "content": "Google announced on Thursday that it’s making it easier to create and use skills in Chrome. Skills are essentially reusable sets of instructions that teach Gemini to perform specific tasks consistently. You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions. Gemini in Chrome can now automatically apply saved skills when they’re relevant to the web page and the task at hand. By allowing Gemini to recognize when a saved skill is relevant and apply it automatically, Google is giving Gemini more autonomy and moving it beyond a traditional chatbot toward a sort of real-time assistant that can better understand and adapt to users’ everyday workflows. “Say you’ve made a skill to draft content that’s based on your writing samples,” Hafsah Ismail, a Chrome product manager at Google, explained in a blog post. “The next time you ask Gemini in Chrome to draft an email, it will use that skill to make the draft sound like you without you needing to ask. Or if you’ve saved a skill with your family’s food restrictions, Gemini can automatically flag if a recipe won’t work while you’re planning dinners.” You can turn automatic use on or off for each skill, and you can still run any skill yourself by typing, the tech giant says. As for creating skills by chatting directly with Gemini in Chrome, Google says you just have to describe what you want them to do. Gemini will then ask clarifying questions along the way to make sure everything works as you intended, Google says. Additionally, you can now add reference files to a skill alongside your instructions, so Gemini can draw on that context without a long prompt. For example, you could create a skill for checking drafts and project specs against your checklist or style guide. Or, you could build a skill to turn a set of open tabs into a structured brief using your own template. These new updates are rolling out to Chrome desktop users across all region",
+    "article_link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+    "scraped_at": "2026-12-10T22:19:51.878573"
+  },
+  {
+    "headline": "Instinct brings its AI agent to Google Messages with RCS support",
+    "author": "Sarah Perez",
+    "date_time": "2026-12-10T08:39:55-08:00",
+    "summary": "N/A",
+    "content": "N/A",
+    "article_link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+    "scraped_at": "2026-12-10T22:19:51.880161"
+  },
+  {
+    "headline": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+    "author": "Aisha Malik",
+    "date_time": "2026-12-10T08:00:00-08:00",
+    "summary": "N/A",
+    "content": "N/A",
+    "article_link": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+    "scraped_at": "2026-12-10T22:19:51.881331"
+  },
+  {
+    "headline": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+    "author": "Sarah Perez",
+    "date_time": "2026-12-10T07:20:13-08:00",
+    "summary": "N/A",
+    "content": "N/A",
+    "article_link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+    "scraped_at": "2026-12-10T22:19:51.882487"
+  },
+  {
+    "headline": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+    "author": "Tim De Chant",
+    "date_time": "2026-12-10T06:58:02-08:00",
+    "summary": "N/A",
+    "content": "N/A",
+    "article_link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+    "scraped_at": "2026-12-10T22:19:51.883679"
+  },
+  {
+    "headline": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+    "author": "Jagmeet Singh",
+    "date_time": "2026-12-10T05:00:00-08:00",
+    "summary": "N/A",
+    "content": "N/A",
+    "article_link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+    "scraped_at": "2026-12-10T22:19:51.884840"
+  },
+  {
     "headline": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
     "author": "Ivan Mehta",
     "date_time": "2026-12-09T18:00:00-08:00",
     "summary": "N/A",
-    "content": "London-based hardware startup Nothing has been around for more than five years. In that time, it has released multiple smartphones, spun off a budget brand, and raised more than $450 million, reaching a $1.3 billion valuation. Now, with smartphone sales down and memory prices skyrocketing, the company is making its first bet on AI wearables through Ear (note), $199 earbuds that take notes. In a conversation with TechCrunch, Nothing CEO Carl Pei, who previously co-founded smartphone maker OnePlus, talked about pitching the Ear (note) to so-called prosumers, using meeting notes to give AI useful background, and not being satisfied with how quickly his own company is adopting AI. As for why a phone maker is getting into notetaking, Pei said Nothing is nimble enough to experiment with new categories while having infrastructure that can support mass production. However, it can’t just settle for being a small player in the category. “I think this time around, the game is actually quite different than the smartphone industry, where we’re not even a 1% global market share but we’re still at quite significant revenue numbers,” said Pei. “Whereas here in this notetaking space — I haven’t sized the total market, and it’s pretty much still developing right now; it should still be in the single-digit billions of dollars — like, the total market size this time around in this category, it’s not a place where we can be sub-1 % market share and call it a day,” he said. Notetaking hardware is a competitive space with players like Plaud, Pocket, Notta, and Vibe, plus countless others churning out devices at a very rapid pace. There’s also a contest over what form factor these gadgets should take: earbuds, pins, pendants, rings, pens, or credit-card-styled pucks that stick to the back of your phone. Pei said the company chose earbuds because it already had experience building them and didn’t want users to carry another device that they have to charge, it picked earbuds as the form fact",
+    "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-    "scraped_at": "2026-12-10T02:47:40.151020"
+    "scraped_at": "2026-12-10T22:19:51.885980"
   },
   {
     "headline": "Nvidia just issued a slew of new warnings about problems with its business",
     "author": "Julie Bort",
     "date_time": "2026-12-09T16:38:14-08:00",
     "summary": "N/A",
-    "content": "Nvidia on Wednesday filed its official, delayed quarterly 10-Q report with the SEC and, as expected, its Risk Factors section was substantial. Nvidia issued 11 beefy risk factor warnings in this report, compared to the three it had from the previous quarter. Even more importantly, the tone of some of these risks, as well as the details supplied, changed from outlining potential problems to acknowledging existing problems. Here are some of the top issues the 10-Q warns investors about: Damage from CEO Jensen’s Huang’s scandals. Huang’s sex life scandals, congressional hearings, public opinion, and so on could hurt Nvidia’s stock price, employee morale, and its ability to hire and keep employees. Weak financial controls: Nvidia once again repeated that its internal financial controls “should no longer be relied upon.” While it didn’t restate any of its historical financial results (even for this quarter), it warns it might have to do that in the future. Restating financials, should this occur, would be bad news indeed. Export compliance fines. Exports were mentioned over 80 times, and the company warned that its sales to Taiwan could be particularly problematic. It is still reviewing them. “We believe potential fines and penalties related to this export control compliance matter are reasonably possible and could be material.” Nvidia is now also subject to new export control rules that require licenses for Brazil, Indonesia, Malaysia, Singapore and Thailand, it says. Difficulty in matching manufacturing supply with demand. Nvidia’s products take a long time to manufacture. Volatility with demand could leave it with too much product and not enough customers. Trouble with neocloud partners/customers.  Relatedly, Nvidia says its neocloud partners have already experienced fundraising difficulties, which could leave it on the hook for guarantees. “Our neocloud partners have experienced, and may continue to experience, delays or changes in planned capital raising and challen",
+    "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-    "scraped_at": "2026-12-10T02:47:41.667205"
-  },
-  {
-    "headline": "Former product chief at X launches trust infrastructure startup called Foil",
-    "author": "Lucas Ropek",
-    "date_time": "2026-12-09T14:26:39-08:00",
-    "summary": "N/A",
-    "content": "Much of the activity on the internet is increasingly being carried out by bots — some of it good but a lot of it bad. As bots take over the web, companies are struggling to tell the difference between inauthentic activity that is harmful to their interests (i.e. fraud) and the kind that is merely a byproduct of an increasingly automated web, like agents that carry out tasks for humans. A new startup called Foil wants to help sort one from the other. The company’s goal is to create an environment in which enterprises can comfortably integrate new forms of automation into how they buy and sell while still weeding out harm. So far, Foil has highlighted two major offerings: Foil Detection, a fraud detection software designed for businesses, and Foil Agent Browser, a new tool designed to let agents navigate the internet “reliably and without interruption” by routing their traffic through specialized network connections. The company was co-founded by Nikita Bier, the former head of product at Elon Musk’s X, where his duties partially involved battling the site’s ocean of inauthentic content. The other co-founder, Alan Meier, (who is also serving as Foil’s CEO) spent over four years at the fintech company Plaid, where he served as its head of fraud and identity division. Meier also co-founded Cognito, an identity verification startup that was subsequently acquired by Plaid, thus leading to his employment with the fintech firm. In short: the combined web safety bona fides of Foil’s founders are quite strong. The company’s other co-founders bring other relevant talents into the mix, including Christopher Park, another former X staffer; former stealth browser engineer Nick Gara; and Anton Samwell, a former Plaid exec, the company shared Tuesday. “At X, I was on the front lines of the Bot War,” Bier wrote Tuesday on X. “AI broke every assumption the old defenses relied on. They were built for a world where intelligence was scarce. That world is gone now. Foil is built for the ",
-    "article_link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-    "scraped_at": "2026-12-10T02:47:42.859903"
-  },
-  {
-    "headline": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-    "author": "Julie Bort",
-    "date_time": "2026-12-09T14:19:32-08:00",
-    "summary": "N/A",
-    "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-    "scraped_at": "2026-12-10T02:47:42.861157"
-  },
-  {
-    "headline": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-    "author": "Russell Brandom",
-    "date_time": "2026-12-09T13:48:56-08:00",
-    "summary": "N/A",
-    "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-    "scraped_at": "2026-12-10T02:47:42.862115"
-  },
-  {
-    "headline": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-    "author": "Tim Fernholz",
-    "date_time": "2026-12-09T13:17:22-08:00",
-    "summary": "N/A",
-    "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-    "scraped_at": "2026-12-10T02:47:42.862990"
-  },
-  {
-    "headline": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-    "author": "Amanda Silberling",
-    "date_time": "2026-12-09T12:53:13-08:00",
-    "summary": "N/A",
-    "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
-    "scraped_at": "2026-12-10T02:47:42.863845"
-  },
-  {
-    "headline": "AI’s Jevons paradox may be losing steam",
-    "author": "Rebecca Bellan",
-    "date_time": "2026-12-09T12:04:30-08:00",
-    "summary": "N/A",
-    "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
-    "scraped_at": "2026-12-10T02:47:42.864672"
-  },
-  {
-    "headline": "Claude’s new explore page will let you find artifacts created by your colleagues",
-    "author": "Ivan Mehta",
-    "date_time": "2026-12-09T11:00:00-08:00",
-    "summary": "N/A",
-    "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-    "scraped_at": "2026-12-10T02:47:42.865507"
-  },
-  {
-    "headline": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-    "author": "Sarah Perez",
-    "date_time": "2026-12-09T09:50:19-08:00",
-    "summary": "N/A",
-    "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-    "scraped_at": "2026-12-10T02:47:42.866401"
+    "scraped_at": "2026-12-10T22:19:51.887120"
   }
 ]
