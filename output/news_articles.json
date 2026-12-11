@@ -1,30 +1,48 @@
 [
   {
+    "headline": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+    "author": "Ivan Mehta",
+    "date_time": "2026-12-10T23:41:20-08:00",
+    "summary": "N/A",
+    "content": "WhatsApp, the messaging app owned by Facebook parent company Meta, has placed restrictions on general-purpose AI chatbots in the past, and now it’s cracking down again, this time on agents. Noah Shinn, CEO of the AI startup Instinct, said the company’s personal agent will be removed from WhatsApp on December 14, except in some places like Europe, Brazil, and Turkey, where regulators have acted to stop Meta from shutting rival AI assistants out of the app. Users will still have other ways to reach the agent. Shinn said the company launched on RCS in the U.S. this week and will expand the feature to other countries. (RCS, or Rich Communication Services, is an upgraded form of text messaging.) He added that the startup has released an Android app and is offering early access to a test version of an iOS (iPhone) app. The agent is also already available on other messaging platforms, such as Telegram and Signal. On December 14, Meta is restricting how personal assistants can use WhatsApp. Instinct will remain available on WhatsApp in Europe, Brazil, and Turkey.Yesterday we launched Instinct on RCS in the United States, with more countries coming soon. That puts Instinct in the… Instinct isn’t alone in this plight. Twin, another AI agent company, which has raised over $9 million from investors like Betaworks and Mozilla Ventures, has also been told to remove its agent from the chat platform, CEO Hugo Mercier posted on X. Last year, Poke, an AI assistant that is now part of the AI company Cognition, faced similar problems. Meta just gave us 30 days to shut down Twin on WhatsApp across most of the world.Instead of building a better AI assistant, Meta is trying to kill competitors. And we're the first one.Thiel defended creative monopolies: companies that dominate by building superior products.… pic.twitter.com/B7dl6UfeRK Meanwhile Meta wants to expand its own agent, Muse, which has launched in markets including the European Union, Brazil, Australia, South Korea, Taiwan, and ",
+    "article_link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+    "scraped_at": "2026-12-11T14:43:44.019918"
+  },
+  {
+    "headline": "Nvidia’s stock gives back its Huang bump entirely",
+    "author": "Connie Loizos",
+    "date_time": "2026-12-10T16:55:42-08:00",
+    "summary": "N/A",
+    "content": "So much for Jensen Huang’s comeback. Nvidia’s stock closed Thursday at $125.57, down 5.5% and just 4 cents above where it sat before Huang returned as CEO on Nov. 23. The rally that added nearly $1 trillion in value upon his reinstatement has all but vanished. The company, unfortunately for its employees and investors, isn’t back to where it started but is arguably worse off. A filing on Wednesday laid out fresh risks, including possible fines tied to export rules that could be material. Also, its “neocloud” partners, newer companies that rent out AI computing power, have already had trouble raising money. One, Nscale, said this week it will pause work on a major West Virginia data center while it figures out its financing situation. And Congress is really just starting to dig in. A comedown was probably inevitable either way. Investors were already getting nervous about AI, and Nvidia would have faced hard questions with or without him at the helm. But the quick fix didn’t fix much. President Trump pushed Nvidia to restore Huang to power and readily claimed credit for the market’s celebration. It lasted less than three weeks.",
+    "article_link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+    "scraped_at": "2026-12-11T14:43:45.994846"
+  },
+  {
     "headline": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
     "author": "Amanda Silberling",
     "date_time": "2026-12-10T13:20:03-08:00",
     "summary": "N/A",
-    "content": "In his third appearance before Congress this month, Jensen Huang shared a change Nvidia is making to its business that he thinks will better protect U.S. national security. In his opening statement for a closed-door briefing with the House Intelligence Committee, Huang said that the company will adopt an “end-to-end compliance business model when delivering Nvidia AI infrastructure.” This means that the company will supply complete computer systems, rather than individual parts, to its cloud providers. Nvidia will retain ownership of these computer systems throughout their use and require cloud providers to disclose all end-users to Nvidia. Before providing access to those users, the cloud providers will have to obtain licensing from the U.S. Department of Commerce in cases when it’s required. Huang says these changes will “[give Nvidia] visibility into where every system is and who is using it.” Nvidia will also conduct physical inspections of these computers to verify that its cloud customers are complying with its security standards. As Nvidia previously stated, the company will also now require all non-U.S. neocloud customers to use its Fleet intelligence software, which is an open-source monitoring program that tracks GPU activity after deployment. Huang said that if these measures had been in place before, then Nvidia would have been able to prevent potential chip diversion from the neocloud Megaspeed, the company where his affair partner and alleged Chinese spy Alice Huang was an executive. “A cloud provider cannot resell systems it does not own,” Huang said. Though Megaspeed is a Singaporean company, the U.S. government suspects that the business was involved in diverting advanced Nvidia chips to China and evading U.S. export controls. According to a report from Bloomberg, Nvidia’s Blackwell semiconductors — which were not allowed to be exported to China — were installed in a Shanghai data center linked to Alice Huang. Despite his romantic entanglement with ",
+    "content": "In his third appearance before Congress this month, Jensen Huang shared a change Nvidia is making to its business that he thinks will better protect U.S. national security. In his opening statement for a closed-door briefing with the House Intelligence Committee, Huang said that the company will adopt an “end-to-end compliance business model when delivering Nvidia AI infrastructure.” This means that the company will supply complete computer systems, rather than individual parts, to its cloud providers. Nvidia will retain ownership of these computer systems throughout their use and require cloud providers to disclose all end users to Nvidia. Before providing access to those users, the cloud providers will have to obtain licensing from the U.S. Department of Commerce in cases when it’s required. Huang says these changes will “[give Nvidia] visibility into where every system is and who is using it.” Nvidia will also conduct physical inspections of these computers to verify that its cloud customers are complying with its security standards. As Nvidia previously stated, the company will also now require all non-U.S. neocloud customers to use its Fleet intelligence software, which is an open source monitoring program that tracks GPU activity after deployment. Huang said that if these measures had been in place before, then Nvidia would have been able to prevent potential chip diversion from the neocloud Megaspeed, the company where his affair partner and alleged Chinese spy Alice Huang was an executive. “A cloud provider cannot resell systems it does not own,” Huang said. Though Megaspeed is a Singaporean company, the U.S. government suspects that the business was involved in diverting advanced Nvidia chips to China and evading U.S. export controls. According to a report from Bloomberg, Nvidia’s Blackwell semiconductors — which were not allowed to be exported to China — were installed in a Shanghai data center linked to Alice Huang. Despite his romantic entanglement with ",
     "article_link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-    "scraped_at": "2026-12-10T22:19:48.343679"
+    "scraped_at": "2026-12-11T14:43:47.501575"
   },
   {
     "headline": "Google engineer resigns over ‘reckless pace of AI development’",
     "author": "Rebecca Bellan",
     "date_time": "2026-12-10T13:14:59-08:00",
     "summary": "N/A",
-    "content": "Jeff Klinger, a Google engineer for 14 years, publicly resigned on Thursday over AI safety concerns. Specifically, Klinger said his resignation was “because the company broke its promise not to develop AI for autonomous weapons” and because he is “alarmed at the reckless pace of AI development at Google and other frontier labs.” “When AI is used to improve AI, things move faster than we can handle,” Klinger wrote in his public resignation letter, noting that he has been increasingly worried about “AI’s ability to enable the creation of engineered pandemics, and its general economic and social impact.” Klinger joins a growing list of AI lab workers who have departed this year over concerns that companies are pushing the boundaries of safe behavior and racing towards a world where humans are no longer in control of AI. Earlier this week, former Anthropic researcher Gavin Weinberg shared that he left the company in September for similar reasons, and has gone on to fight for AI regulation at nonprofit Encode. In September, another Anthropic researcher Jacob Coxon famously left the company after warning that frontier AI labs were “gambling with our lives” as they chase recursive self-improvement (RSI), or AI systems that can improve themselves and build their next iterations. Klinger said he is quitting in solidarity with Coxon, Alex Turner, Sofia Liguori and others who have heeded the call of AI pioneer Yoshua Bengio and left frontier labs to prioritize AI safety. He encouraged others to do the same. “Inside Google this year, I have seen an enormous amount of resources invested into models and tooling for AI-assisted and agentic coding,” Klinger continued. “These were deployed across the whole company, but the most tokens and the best models always seemed to be allocated to the Gemini research teams. Google is participating in the crazy race to create self-improving AIs.” Klinger said that while he was no longer working close to AI research inside Google, he had hoped t",
+    "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-    "scraped_at": "2026-12-10T22:19:50.293075"
+    "scraped_at": "2026-12-11T14:43:47.502717"
   },
   {
     "headline": "Gemini in Chrome can now automatically apply saved AI skills",
     "author": "Aisha Malik",
     "date_time": "2026-12-10T10:49:39-08:00",
     "summary": "N/A",
-    "content": "Google announced on Thursday that it’s making it easier to create and use skills in Chrome. Skills are essentially reusable sets of instructions that teach Gemini to perform specific tasks consistently. You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions. Gemini in Chrome can now automatically apply saved skills when they’re relevant to the web page and the task at hand. By allowing Gemini to recognize when a saved skill is relevant and apply it automatically, Google is giving Gemini more autonomy and moving it beyond a traditional chatbot toward a sort of real-time assistant that can better understand and adapt to users’ everyday workflows. “Say you’ve made a skill to draft content that’s based on your writing samples,” Hafsah Ismail, a Chrome product manager at Google, explained in a blog post. “The next time you ask Gemini in Chrome to draft an email, it will use that skill to make the draft sound like you without you needing to ask. Or if you’ve saved a skill with your family’s food restrictions, Gemini can automatically flag if a recipe won’t work while you’re planning dinners.” You can turn automatic use on or off for each skill, and you can still run any skill yourself by typing, the tech giant says. As for creating skills by chatting directly with Gemini in Chrome, Google says you just have to describe what you want them to do. Gemini will then ask clarifying questions along the way to make sure everything works as you intended, Google says. Additionally, you can now add reference files to a skill alongside your instructions, so Gemini can draw on that context without a long prompt. For example, you could create a skill for checking drafts and project specs against your checklist or style guide. Or, you could build a skill to turn a set of open tabs into a structured brief using your own template. These new updates are rolling out to Chrome desktop users across all region",
+    "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-    "scraped_at": "2026-12-10T22:19:51.878573"
+    "scraped_at": "2026-12-11T14:43:47.503472"
   },
   {
     "headline": "Instinct brings its AI agent to Google Messages with RCS support",
@@ -33,7 +51,7 @@
     "summary": "N/A",
     "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-    "scraped_at": "2026-12-10T22:19:51.880161"
+    "scraped_at": "2026-12-11T14:43:47.504302"
   },
   {
     "headline": "Muse now integrates with Adobe, HubSpot, and more business platforms",
@@ -42,7 +60,7 @@
     "summary": "N/A",
     "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-    "scraped_at": "2026-12-10T22:19:51.881331"
+    "scraped_at": "2026-12-11T14:43:47.505075"
   },
   {
     "headline": "Sunflower’s AI email app is designed to make your inbox a calmer place",
@@ -51,7 +69,7 @@
     "summary": "N/A",
     "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-    "scraped_at": "2026-12-10T22:19:51.882487"
+    "scraped_at": "2026-12-11T14:43:47.505879"
   },
   {
     "headline": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
@@ -60,7 +78,7 @@
     "summary": "N/A",
     "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-    "scraped_at": "2026-12-10T22:19:51.883679"
+    "scraped_at": "2026-12-11T14:43:47.506641"
   },
   {
     "headline": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
@@ -69,24 +87,6 @@
     "summary": "N/A",
     "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-    "scraped_at": "2026-12-10T22:19:51.884840"
-  },
-  {
-    "headline": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-    "author": "Ivan Mehta",
-    "date_time": "2026-12-09T18:00:00-08:00",
-    "summary": "N/A",
-    "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-    "scraped_at": "2026-12-10T22:19:51.885980"
-  },
-  {
-    "headline": "Nvidia just issued a slew of new warnings about problems with its business",
-    "author": "Julie Bort",
-    "date_time": "2026-12-09T16:38:14-08:00",
-    "summary": "N/A",
-    "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-    "scraped_at": "2026-12-10T22:19:51.887120"
+    "scraped_at": "2026-12-11T14:43:47.507409"
   }
 ]
