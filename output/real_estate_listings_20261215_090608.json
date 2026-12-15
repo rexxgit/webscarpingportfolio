@@ -1,0 +1,202 @@
+[
+  {
+    "address": "13827 Cross Lake Road SE, Pine City, MN 55063",
+    "price_aud": "AUD $4,653,106",
+    "price_usd": "AUD $4,653,106",
+    "bedrooms": "4",
+    "bathrooms": "4",
+    "timestamp": "2026-12-15T09:06:08.473767"
+  },
+  {
+    "address": "506 Saint Charles Avenue, Saint Charles, MN 55972",
+    "price_aud": "AUD $434,135",
+    "price_usd": "AUD $434,135",
+    "bedrooms": "3",
+    "bathrooms": "2",
+    "timestamp": "2026-12-15T09:06:08.473860"
+  },
+  {
+    "address": "5220 Ranchview Lane N, Plymouth, MN 55446",
+    "price_aud": "AUD $2,148,185",
+    "price_usd": "AUD $2,148,185",
+    "bedrooms": "6",
+    "bathrooms": "5",
+    "timestamp": "2026-12-15T09:06:08.473941"
+  },
+  {
+    "address": "1165 Norton Street, Saint Paul, MN 55117",
+    "price_aud": "AUD $473,066",
+    "price_usd": "AUD $473,066",
+    "bedrooms": "5",
+    "bathrooms": "2",
+    "timestamp": "2026-12-15T09:06:08.474022"
+  },
+  {
+    "address": "917 193rd Lane NE, East Bethel, MN 55011",
+    "price_aud": "AUD $552,169",
+    "price_usd": "AUD $552,169",
+    "bedrooms": "3",
+    "bathrooms": "2",
+    "timestamp": "2026-12-15T09:06:08.474102"
+  },
+  {
+    "address": "97 1/2 Street, Zimmerman, MN 55398",
+    "price_aud": "AUD $68,246",
+    "price_usd": "AUD $68,246",
+    "bedrooms": "N/A",
+    "bathrooms": "N/A",
+    "timestamp": "2026-12-15T09:06:08.474186"
+  },
+  {
+    "address": "2690 Oxford Street N, Roseville, MN 55113",
+    "price_aud": "AUD $226,451",
+    "price_usd": "AUD $226,451",
+    "bedrooms": "2",
+    "bathrooms": "1",
+    "timestamp": "2026-12-15T09:06:08.474266"
+  },
+  {
+    "address": "1027 Meadow Street, Cologne, MN 55322",
+    "price_aud": "AUD $597,149",
+    "price_usd": "AUD $597,149",
+    "bedrooms": "4",
+    "bathrooms": "2",
+    "timestamp": "2026-12-15T09:06:08.474346"
+  },
+  {
+    "address": "2161 Colburn Drive, Shakopee, MN 55379",
+    "price_aud": "AUD $1,085,570",
+    "price_usd": "AUD $1,085,570",
+    "bedrooms": "5",
+    "bathrooms": "4",
+    "timestamp": "2026-12-15T09:06:08.474430"
+  },
+  {
+    "address": "395 Stinson Street W, North Saint Paul, MN 55117",
+    "price_aud": "AUD $310,207",
+    "price_usd": "AUD $310,207",
+    "bedrooms": "N/A",
+    "bathrooms": "N/A",
+    "timestamp": "2026-12-15T09:06:08.474514"
+  },
+  {
+    "address": "2840 Linden Drive, New Brighton, MN 55112",
+    "price_aud": "AUD $736,742",
+    "price_usd": "AUD $736,742",
+    "bedrooms": "2",
+    "bathrooms": "3",
+    "timestamp": "2026-12-15T09:06:08.474609"
+  },
+  {
+    "address": "1445 N Danube Road, Fridley, MN 55432",
+    "price_aud": "AUD $789,477",
+    "price_usd": "AUD $789,477",
+    "bedrooms": "4",
+    "bathrooms": "2",
+    "timestamp": "2026-12-15T09:06:08.474692"
+  },
+  {
+    "address": "1003 Montrose Boulevard, Buffalo, MN 55313",
+    "price_aud": "AUD $1,085,570",
+    "price_usd": "AUD $1,085,570",
+    "bedrooms": "5",
+    "bathrooms": "4",
+    "timestamp": "2026-12-15T09:06:08.474771"
+  },
+  {
+    "address": "131 Timberland Drive, Burnsville, MN 55337",
+    "price_aud": "AUD $691,607",
+    "price_usd": "AUD $691,607",
+    "bedrooms": "5",
+    "bathrooms": "3",
+    "timestamp": "2026-12-15T09:06:08.474850"
+  },
+  {
+    "address": "13745 102nd Court N, Maple Grove, MN 55369",
+    "price_aud": "AUD $1,039,039",
+    "price_usd": "AUD $1,039,039",
+    "bedrooms": "4",
+    "bathrooms": "3",
+    "timestamp": "2026-12-15T09:06:08.474928"
+  },
+  {
+    "address": "11940 Lever Street NE, Blaine, MN 55449",
+    "price_aud": "AUD $1,085,570",
+    "price_usd": "AUD $1,085,570",
+    "bedrooms": "5",
+    "bathrooms": "4",
+    "timestamp": "2026-12-15T09:06:08.475007"
+  },
+  {
+    "address": "2011 Nokomis Avenue, Saint Paul, MN 55119",
+    "price_aud": "AUD $255,921",
+    "price_usd": "AUD $255,921",
+    "bedrooms": "4",
+    "bathrooms": "3",
+    "timestamp": "2026-12-15T09:06:08.475086"
+  },
+  {
+    "address": "650 10th Street, Clearwater, MN 55320",
+    "price_aud": "AUD $542,707",
+    "price_usd": "AUD $542,707",
+    "bedrooms": "4",
+    "bathrooms": "2",
+    "timestamp": "2026-12-15T09:06:08.475167"
+  },
+  {
+    "address": "716 S 12th Street, Montevideo, MN 56265",
+    "price_aud": "AUD $310,052",
+    "price_usd": "AUD $310,052",
+    "bedrooms": "4",
+    "bathrooms": "2",
+    "timestamp": "2026-12-15T09:06:08.475247"
+  },
+  {
+    "address": "1421 Champion Drive NE, Isanti, MN 55040",
+    "price_aud": "AUD $798,628",
+    "price_usd": "AUD $798,628",
+    "bedrooms": "4",
+    "bathrooms": "3",
+    "timestamp": "2026-12-15T09:06:08.475329"
+  },
+  {
+    "address": "2015 28th Avenue S, Minneapolis, MN 55406",
+    "price_aud": "AUD $620,259",
+    "price_usd": "AUD $620,259",
+    "bedrooms": "5",
+    "bathrooms": "2",
+    "timestamp": "2026-12-15T09:06:08.475413"
+  },
+  {
+    "address": "3125 Winnetka Avenue N, Crystal, MN 55427",
+    "price_aud": "AUD $612,659",
+    "price_usd": "AUD $612,659",
+    "bedrooms": "4",
+    "bathrooms": "2",
+    "timestamp": "2026-12-15T09:06:08.475495"
+  },
+  {
+    "address": "1148 Mahtomedi Avenue, Mahtomedi, MN 55115",
+    "price_aud": "AUD $496,176",
+    "price_usd": "AUD $496,176",
+    "bedrooms": "3",
+    "bathrooms": "1",
+    "timestamp": "2026-12-15T09:06:08.475574"
+  },
+  {
+    "address": "104 3rd Street, Bellingham, MN 56212",
+    "price_aud": "AUD $30,866",
+    "price_usd": "AUD $30,866",
+    "bedrooms": "4",
+    "bathrooms": "1",
+    "timestamp": "2026-12-15T09:06:08.475666"
+  },
+  {
+    "address": "14630 50th Place N, Plymouth, MN 55446",
+    "price_aud": "AUD $1,357,157",
+    "price_usd": "AUD $1,357,157",
+    "bedrooms": "5",
+    "bathrooms": "4",
+    "timestamp": "2026-12-15T09:06:08.475745"
+  }
+]
