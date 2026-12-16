@@ -1,92 +1,92 @@
 [
   {
+    "headline": "State AGs say they don’t need new laws to rein in frontier AI",
+    "author": "Rebecca Bellan",
+    "date_time": "2026-12-16T12:48:54-08:00",
+    "summary": "N/A",
+    "content": "Last year, when I was interviewing groups lobbying Congress to prevent states from regulating AI, I kept hearing a version of the same argument: We already have laws on the books to address AI harms. We don’t need new ones. The AI industry may come to regret that argument. A bipartisan group of state attorneys general filed a lawsuit on Wednesday against Alphabet, Anthropic, Google, OpenAI, Meta, and SpaceX and Chinese companies, Alibaba, DeepSeek, Moonshot AI, and Z.ai., arguing that the laws needed to rein in frontier AI already exist. In the complaint, four state AGs — including Rhode Island, Kentucky, New Mexico, and New Hampshire — asked a federal judge to halt the development and release of new high-risk AI systems until their safety can be independently verified. Rather than waiting for new AI safety legislation to pass, the attorneys general are leaning on decades-old legal doctrines governing public nuisance, negligence, inherently dangerous activities, and the federal Children’s Online Privacy Protection Act. “We are using established legal principles to address a harm that’s presented by new technology, but we are not creating new law,” New Mexico Attorney General Raúl Torrez told reporters in a press briefing Wednesday afternoon. He said state AGs have the ability to enforce a number of actions against tech companies, including privacy protections for children and protecting the public from a “public nuisance or from a negligent company.” “The most novel argument that’s being made is that [AI companies] are engaged in an abnormally dangerous activity, an ultra hazardous activity,” Torrez said. “It effectively empowers us to go to a court and outline the potential harm, the catastrophic harm that a particular product or activity could lead to with respect to our own citizens or the public at large, and tell the court that we are not required to wait for the manifestation of that harm because the consequences are so severe.” The legal doctrine of abnormall",
+    "article_link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+    "scraped_at": "2026-12-16T20:57:52.099303"
+  },
+  {
+    "headline": "The unfolding Jensen Huang scandal: a timeline",
+    "author": "Amanda Silberling",
+    "date_time": "2026-12-16T12:40:00-08:00",
+    "summary": "N/A",
+    "content": "Nvidia co-founder and CEO Jensen Huang had never been as prone to controversy as AI leaders like OpenAI’s Sam Altman or SpaceXAI’s Elon Musk until recently. But the 63-year-old industry kingpin in 2026 admitted that he cheated on his wife of 40 years in affairs that could have ramifications for U.S. national security. U.S. officials believe that one of Huang’s affair partners, Megaspeed executive Alice Huang, is a Chinese spy who has been feeding information back to Beijing. (Alice Huang, a Chinese citizen, is of no relation to Jensen Huang.) Megaspeed is a Singapore-based AI infrastructure company that reportedly purchased $4.8 billion worth of Nvidia chips over the last two years. The U.S. and Singapore have both previously investigated Megaspeed over suspicions that the firm was illegally sharing chips with China. The Justice Department has since taken over the federal investigation into the company, The New York Times has reported. The story took a sudden turn when the Times reported — citing five people who worked at Nvidia — that Huang also had an extramarital relationship with Kimberly Powell, the company’s vice president of healthcare, who reports directly to him. Nvidia, Huang and Powell have not confirmed the report. Reached by a Times reporter, Huang reportedly said, “I don’t think you should be talking to me directly,” before hanging up. By the next morning, Huang was no longer CEO of the company he co-founded 33 years ago. Later that afternoon, Reuters dropped another bombshell, publishing a report alleging that Huang had yet another extramarital affair with another unnamed Nvidia employee. Less than two weeks later, Huang was reinstated as Nvidia’s CEO after President Donald Trump personally intervened to advocate for him. The U.S. and China are embroiled in a fierce technological arms race to build the most advanced AI infrastructure, which could shape each country’s economic future, military prowess, and capacity for innovation. Nvidia is valuable in",
+    "article_link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+    "scraped_at": "2026-12-16T20:57:53.292149"
+  },
+  {
+    "headline": "Muse arrives on Meta AI glasses in the US",
+    "author": "Sarah Perez",
+    "date_time": "2026-12-16T12:38:07-08:00",
+    "summary": "N/A",
+    "content": "As promised earlier this fall, Meta’s AI agent Muse is now rolling out to Meta glasses. The feature, which is initially available in beta for users in the U.S., will allow smart glasses wearers to interact with Muse much as they do on their other devices, through natural voice conversations. The agent will be activated by a wake word, which is whatever name users choose to call their Muse. It will also have access to users’ conversation histories on other devices and be aware of which connectors are already available to it. Before Muse, Meta’s glasses already offered AI assistance through multimodal and conversational capabilities. But Muse brings greater personalization, cross-device continuity for conversations, and the ability to connect to third-party services. When Meta announced Muse at its annual Connect conference in September, the company suggested that the agent could be used for tasks like guiding users through personalized workouts, helping them log their meals, booking appointments, or buying the products they’re currently viewing. While Muse can accomplish these tasks on other devices, its availability on smart eyewear makes it easier for users to interact with the world around them via AI, as they won’t have to pull out their phones to talk to the agent or snap a photo. Instead, Muse has access to the glasses’ camera and microphone and will be able to work on tasks in the background, then check in back in when it’s done. However, Meta notes that users will still need to unlock their phones for Muse to access sensitive information. While embedding Muse into an everyday accessory like glasses  arguably makes the agent more accessible, Meta’s smart glasses have been called “creepy” by critics who fault the devices for making it too easy to surreptitiously record strangers. Nicknamed “creep glasses” by some, the eyewear has been used to film people without consent for viral clout, pranks, and harassment. To address these concerns, Meta updated the glasses",
+    "article_link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+    "scraped_at": "2026-12-16T20:57:54.672910"
+  },
+  {
+    "headline": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+    "author": "Lucas Ropek",
+    "date_time": "2026-12-16T11:13:34-08:00",
+    "summary": "N/A",
+    "content": "N/A",
+    "article_link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+    "scraped_at": "2026-12-16T20:57:54.674142"
+  },
+  {
+    "headline": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+    "author": "Russell Brandom",
+    "date_time": "2026-12-16T10:00:00-08:00",
+    "summary": "N/A",
+    "content": "N/A",
+    "article_link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+    "scraped_at": "2026-12-16T20:57:54.674996"
+  },
+  {
+    "headline": "Google will let schools switch off AI in Search after $1B FTC settlement",
+    "author": "Sarah Perez",
+    "date_time": "2026-12-16T09:39:53-08:00",
+    "summary": "N/A",
+    "content": "N/A",
+    "article_link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+    "scraped_at": "2026-12-16T20:57:54.675849"
+  },
+  {
+    "headline": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+    "author": "Rebecca Bellan",
+    "date_time": "2026-12-16T07:54:58-08:00",
+    "summary": "N/A",
+    "content": "N/A",
+    "article_link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+    "scraped_at": "2026-12-16T20:57:54.676702"
+  },
+  {
+    "headline": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+    "author": "Ivan Mehta",
+    "date_time": "2026-12-16T07:34:04-08:00",
+    "summary": "N/A",
+    "content": "N/A",
+    "article_link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+    "scraped_at": "2026-12-16T20:57:54.677574"
+  },
+  {
+    "headline": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+    "author": "Ivan Mehta",
+    "date_time": "2026-12-16T06:00:00-08:00",
+    "summary": "N/A",
+    "content": "N/A",
+    "article_link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+    "scraped_at": "2026-12-16T20:57:54.678454"
+  },
+  {
     "headline": "Meta brings Muse to India after forcing Instinct off WhatsApp",
     "author": "Jagmeet Singh\nIvan Mehta",
     "date_time": "2026-12-15T19:42:00-08:00",
     "summary": "N/A",
-    "content": "Meta has launched its AI agent Muse in India, WhatsApp’s largest market with more than 500 million users, more than three months after its U.S. debut and just after cutting off rival AI agents, including Instinct and Twin, from the messaging platform. The agent will be available on iOS at first, and will later expand to Android, which has over 90% of the smartphone market share. The agent can help users with shopping, create daily and weekly briefings, manage schedules and emails, and save money. In addition to Meta’s own apps, it can also connect with various tools like Gmail, Drive, GitHub, Canva, Asana, Todoist, Calendly, and Spotify. For Indian users, the company is also integrating with food and grocery delivery platforms like Zomato, Swiggy, Blinkit, JioMart, and BigBasket; travel and entertainment platforms like MakeMyTrip, Ixigo, Paytm Travel, BookMyShow, and District; shopping platforms like  Tira, and Aditya Birla, and as well as retailers using technology from  and Woohoo by Pine Labs tech; service companies like Urban Company and Uber Parcel; and health apps like cult.fit, Ultrahuman, Practo, and Orange Health Labs. The company is supporting UPI as a payment method for purchases. In India, Muse is priced at ₹1,599 per month for its Power tier and ₹8,999 for its Maximum tier, with these plans unlocking higher usage. The pricing is broadly in line with that in the U.S., where the two subscriptions cost $20 and $100 per month, respectively. By comparison, OpenAI’s rival AI agent Dots is included in its ChatGPT Plus subscription, which costs ₹1,999 per month in India and $20 in the U.S. The India launch comes days after Meta expanded Muse’s availability to various markets globally, including a recent rollout across the European Union, Brazil, and multiple countries across the Gulf, as the Facebook parent accelerates the international expansion of its AI agent. Despite being one of Meta’s biggest markets, India is only now gaining access to the agent. This de",
+    "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-    "scraped_at": "2026-12-16T08:26:43.778343"
-  },
-  {
-    "headline": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-    "author": "Sarah Perez",
-    "date_time": "2026-12-15T15:48:41-08:00",
-    "summary": "N/A",
-    "content": "After telling employees its massive systems outage was “necessary,” Allstate on Tuesday finally admitted as to why: The company had experienced a cyberattack. In a new SEC filing, the company revealed that its systems had been hit by what it now believes to be AI-driven cyberattacks. This resulted in Allstate needing to take its applications offline and suspend access to other systems, the filing states. “Beginning November 18, 2026, The Allstate Corporation identified periods of suspicious activity in its technology environment,” the filing explained. The outages came to the public’s attention just ahead of the Thanksgiving holiday in the U.S., as the Allstate website was no longer able to serve its customers. The company says it’s still investigating the “full scope, nature, and impact of the incident,” which are not yet known. Despite this, Allstate says it does not believe the incident had or will have a “material impact” on its financial condition. Allstate agents may disagree with that assessment, having lost business due not only to the outages themselves but also to the customer frustrations and distrust arising from Allstate’s lack of transparency during the attacks. Customers were not informed as to whether Allstate was under attack or if their personal information was safe. Meanwhile, they couldn’t access their accounts and, when calling their agents, found their agents were in the dark as to what was going on as well. The insurer says that it will remediate any losses that impacted customers, but agencies are still dealing with the fallout. In a recent internal meeting, details of which were shared with TechCrunch by sources, Allstate leadership acknowledged that agencies incurred operating expenses during the outage and offered them financial assistance. This ranges from a minimum of $500 per agent to a maximum of $15,000, with it averaging out to around $2,000 per agent. By law, public companies are required to disclose material cybersecurity incidents",
-    "article_link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-    "scraped_at": "2026-12-16T08:26:44.879337"
-  },
-  {
-    "headline": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-    "author": "Lucas Ropek",
-    "date_time": "2026-12-15T15:35:00-08:00",
-    "summary": "N/A",
-    "content": "Goodfire, an AI safety startup that helps AI labs “interpret” AI behavior, has raised $200 million in a Series C round, it announced. The round was led by NEA. Investors valued the company at $2.1 billion, Semafor reports. Although major labs are the creators of powerful AI models, the behavior of these models isn’t always predictable (or desirable). This startup  was founded in June 2024 to help labs understand their models better. Goodfire embeds inside the labs and audits areas like model composition and behavior, with the hope of shedding light on why an AI behaves the ways that it does. The desired end result is better alignment, meaning models that execute human commands and guardrails more accurately. In November, Goodfire announced that it was one of a handful of such auditors that had been hired by OpenAI for its new safety procedures. (OpenAI is also working with safety organizations Apollo Research, METR, and Transluce, the AI lab said.) Both OpenAI and Anthropic, who have published report after report on AI safety incidents, have proposed embedded auditors as one part of their solutions. Other investors participating in the round include Zanbato, Battery Ventures, and Sound Ventures, as well as previous supporters like Lightspeed, Juniper Ventures, Menlo Park Ventures, and Salesforce. “Assuming our research continues to go well, solving interpretability will let us monitor for undesired behavior by reading a model’s internal signals, comprehensively debug misalignment at its source during training, and intentionally design models that are aligned with our values,” Eric Ho, the company’s co-founder and CEO, wrote Tuesday.",
-    "article_link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-    "scraped_at": "2026-12-16T08:26:45.994511"
-  },
-  {
-    "headline": "Nvidia is latest to challenge Jev with its first open weight decision model",
-    "author": "Julie Bort",
-    "date_time": "2026-12-15T13:34:10-08:00",
-    "summary": "N/A",
-    "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-    "scraped_at": "2026-12-16T08:26:45.995613"
-  },
-  {
-    "headline": "A new kind of cyberattack is targeting coding agents",
-    "author": "Russell Brandom",
-    "date_time": "2026-12-15T12:49:47-08:00",
-    "summary": "N/A",
-    "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-    "scraped_at": "2026-12-16T08:26:45.996461"
-  },
-  {
-    "headline": "Will a cuter robot get physical AI into homes faster?",
-    "author": "Tim Fernholz",
-    "date_time": "2026-12-15T12:28:45-08:00",
-    "summary": "N/A",
-    "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-    "scraped_at": "2026-12-16T08:26:45.997230"
-  },
-  {
-    "headline": "AI agents are running into a busywork problem",
-    "author": "Russell Brandom",
-    "date_time": "2026-12-15T11:48:51-08:00",
-    "summary": "N/A",
-    "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-    "scraped_at": "2026-12-16T08:26:45.998007"
-  },
-  {
-    "headline": "Nvidia reportedly pauses AI chip shipments to China",
-    "author": "Rebecca Bellan",
-    "date_time": "2026-12-15T07:11:14-08:00",
-    "summary": "N/A",
-    "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-    "scraped_at": "2026-12-16T08:26:45.998784"
-  },
-  {
-    "headline": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-    "author": "Sarah Perez",
-    "date_time": "2026-12-15T06:00:00-08:00",
-    "summary": "N/A",
-    "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-    "scraped_at": "2026-12-16T08:26:45.999556"
-  },
-  {
-    "headline": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-    "author": "Ivan Mehta",
-    "date_time": "2026-12-15T04:41:58-08:00",
-    "summary": "N/A",
-    "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-    "scraped_at": "2026-12-16T08:26:46.000307"
+    "scraped_at": "2026-12-16T20:57:54.679540"
   }
 ]
