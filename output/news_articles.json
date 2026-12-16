@@ -1,92 +1,92 @@
 [
   {
+    "headline": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+    "author": "Jagmeet Singh\nIvan Mehta",
+    "date_time": "2026-12-15T19:42:00-08:00",
+    "summary": "N/A",
+    "content": "Meta has launched its AI agent Muse in India, WhatsApp’s largest market with more than 500 million users, more than three months after its U.S. debut and just after cutting off rival AI agents, including Instinct and Twin, from the messaging platform. The agent will be available on iOS at first, and will later expand to Android, which has over 90% of the smartphone market share. The agent can help users with shopping, create daily and weekly briefings, manage schedules and emails, and save money. In addition to Meta’s own apps, it can also connect with various tools like Gmail, Drive, GitHub, Canva, Asana, Todoist, Calendly, and Spotify. For Indian users, the company is also integrating with food and grocery delivery platforms like Zomato, Swiggy, Blinkit, JioMart, and BigBasket; travel and entertainment platforms like MakeMyTrip, Ixigo, Paytm Travel, BookMyShow, and District; shopping platforms like  Tira, and Aditya Birla, and as well as retailers using technology from  and Woohoo by Pine Labs tech; service companies like Urban Company and Uber Parcel; and health apps like cult.fit, Ultrahuman, Practo, and Orange Health Labs. The company is supporting UPI as a payment method for purchases. In India, Muse is priced at ₹1,599 per month for its Power tier and ₹8,999 for its Maximum tier, with these plans unlocking higher usage. The pricing is broadly in line with that in the U.S., where the two subscriptions cost $20 and $100 per month, respectively. By comparison, OpenAI’s rival AI agent Dots is included in its ChatGPT Plus subscription, which costs ₹1,999 per month in India and $20 in the U.S. The India launch comes days after Meta expanded Muse’s availability to various markets globally, including a recent rollout across the European Union, Brazil, and multiple countries across the Gulf, as the Facebook parent accelerates the international expansion of its AI agent. Despite being one of Meta’s biggest markets, India is only now gaining access to the agent. This de",
+    "article_link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+    "scraped_at": "2026-12-16T08:26:43.778343"
+  },
+  {
+    "headline": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+    "author": "Sarah Perez",
+    "date_time": "2026-12-15T15:48:41-08:00",
+    "summary": "N/A",
+    "content": "After telling employees its massive systems outage was “necessary,” Allstate on Tuesday finally admitted as to why: The company had experienced a cyberattack. In a new SEC filing, the company revealed that its systems had been hit by what it now believes to be AI-driven cyberattacks. This resulted in Allstate needing to take its applications offline and suspend access to other systems, the filing states. “Beginning November 18, 2026, The Allstate Corporation identified periods of suspicious activity in its technology environment,” the filing explained. The outages came to the public’s attention just ahead of the Thanksgiving holiday in the U.S., as the Allstate website was no longer able to serve its customers. The company says it’s still investigating the “full scope, nature, and impact of the incident,” which are not yet known. Despite this, Allstate says it does not believe the incident had or will have a “material impact” on its financial condition. Allstate agents may disagree with that assessment, having lost business due not only to the outages themselves but also to the customer frustrations and distrust arising from Allstate’s lack of transparency during the attacks. Customers were not informed as to whether Allstate was under attack or if their personal information was safe. Meanwhile, they couldn’t access their accounts and, when calling their agents, found their agents were in the dark as to what was going on as well. The insurer says that it will remediate any losses that impacted customers, but agencies are still dealing with the fallout. In a recent internal meeting, details of which were shared with TechCrunch by sources, Allstate leadership acknowledged that agencies incurred operating expenses during the outage and offered them financial assistance. This ranges from a minimum of $500 per agent to a maximum of $15,000, with it averaging out to around $2,000 per agent. By law, public companies are required to disclose material cybersecurity incidents",
+    "article_link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+    "scraped_at": "2026-12-16T08:26:44.879337"
+  },
+  {
+    "headline": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+    "author": "Lucas Ropek",
+    "date_time": "2026-12-15T15:35:00-08:00",
+    "summary": "N/A",
+    "content": "Goodfire, an AI safety startup that helps AI labs “interpret” AI behavior, has raised $200 million in a Series C round, it announced. The round was led by NEA. Investors valued the company at $2.1 billion, Semafor reports. Although major labs are the creators of powerful AI models, the behavior of these models isn’t always predictable (or desirable). This startup  was founded in June 2024 to help labs understand their models better. Goodfire embeds inside the labs and audits areas like model composition and behavior, with the hope of shedding light on why an AI behaves the ways that it does. The desired end result is better alignment, meaning models that execute human commands and guardrails more accurately. In November, Goodfire announced that it was one of a handful of such auditors that had been hired by OpenAI for its new safety procedures. (OpenAI is also working with safety organizations Apollo Research, METR, and Transluce, the AI lab said.) Both OpenAI and Anthropic, who have published report after report on AI safety incidents, have proposed embedded auditors as one part of their solutions. Other investors participating in the round include Zanbato, Battery Ventures, and Sound Ventures, as well as previous supporters like Lightspeed, Juniper Ventures, Menlo Park Ventures, and Salesforce. “Assuming our research continues to go well, solving interpretability will let us monitor for undesired behavior by reading a model’s internal signals, comprehensively debug misalignment at its source during training, and intentionally design models that are aligned with our values,” Eric Ho, the company’s co-founder and CEO, wrote Tuesday.",
+    "article_link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+    "scraped_at": "2026-12-16T08:26:45.994511"
+  },
+  {
+    "headline": "Nvidia is latest to challenge Jev with its first open weight decision model",
+    "author": "Julie Bort",
+    "date_time": "2026-12-15T13:34:10-08:00",
+    "summary": "N/A",
+    "content": "N/A",
+    "article_link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+    "scraped_at": "2026-12-16T08:26:45.995613"
+  },
+  {
+    "headline": "A new kind of cyberattack is targeting coding agents",
+    "author": "Russell Brandom",
+    "date_time": "2026-12-15T12:49:47-08:00",
+    "summary": "N/A",
+    "content": "N/A",
+    "article_link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+    "scraped_at": "2026-12-16T08:26:45.996461"
+  },
+  {
+    "headline": "Will a cuter robot get physical AI into homes faster?",
+    "author": "Tim Fernholz",
+    "date_time": "2026-12-15T12:28:45-08:00",
+    "summary": "N/A",
+    "content": "N/A",
+    "article_link": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+    "scraped_at": "2026-12-16T08:26:45.997230"
+  },
+  {
+    "headline": "AI agents are running into a busywork problem",
+    "author": "Russell Brandom",
+    "date_time": "2026-12-15T11:48:51-08:00",
+    "summary": "N/A",
+    "content": "N/A",
+    "article_link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+    "scraped_at": "2026-12-16T08:26:45.998007"
+  },
+  {
+    "headline": "Nvidia reportedly pauses AI chip shipments to China",
+    "author": "Rebecca Bellan",
+    "date_time": "2026-12-15T07:11:14-08:00",
+    "summary": "N/A",
+    "content": "N/A",
+    "article_link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+    "scraped_at": "2026-12-16T08:26:45.998784"
+  },
+  {
+    "headline": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+    "author": "Sarah Perez",
+    "date_time": "2026-12-15T06:00:00-08:00",
+    "summary": "N/A",
+    "content": "N/A",
+    "article_link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+    "scraped_at": "2026-12-16T08:26:45.999556"
+  },
+  {
     "headline": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
     "author": "Ivan Mehta",
     "date_time": "2026-12-15T04:41:58-08:00",
     "summary": "N/A",
-    "content": "The UK’s competition regulator has told Meta to allow third-party AI agents on WhatsApp after Instinct said last week that its agent had to stop serving users on the messaging app after December 14. Meta last year unveiled a policy that bans companies from using WhatsApp’s Business API to serve general-purpose chatbots to their customers on the messaging app, and though the policy faced pushback and competition concerns from governments around the globe, several companies that provide agents, like Luzia and Zapia, were still impacted. More recently, French startup Twin was also impacted. Last week, personal AI assistant Instinct’s founder Noah Shinn said that Meta had restricted it from communicating with its users via WhatsApp, and that users will have an option to move to Signal, Telegram, iMessage, or its newly launched Android app. In response the U.K.’s Competition and Markets Authority (CMA) has told Meta to allow AI agents from other companies on WhatsApp while it continues an existing anti-competition probe into the company. On December 14, Meta is restricting how personal assistants can use WhatsApp. Instinct will remain available on WhatsApp in Europe, Brazil, and Turkey.Yesterday we launched Instinct on RCS in the United States, with more countries coming soon. That puts Instinct in the… CMA’s Chief Executive, Sarah Cardell, said that the competition commission is stepping in to prevent Meta from shutting out rival AI agents. “AI agents are evolving fast, with a range of products becoming available in the UK, including Meta’s Muse. We’re concerned that Meta may be preventing consumers from accessing competing AI agents through WhatsApp, reducing consumer choice and weakening competition at the critical moment these services first come to market,” Cardell said. In response, Meta criticized CMA’s move, repeating its old argument that people can still download and use AI assistants from app stores. A Meta spokesperson said its policy banning AI companies fro",
+    "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-    "scraped_at": "2026-12-15T13:48:25.296608"
-  },
-  {
-    "headline": "Claude now lets you create widgets on iOS and Android",
-    "author": "Ivan Mehta",
-    "date_time": "2026-12-15T04:24:20-08:00",
-    "summary": "N/A",
-    "content": "Anthropic on Tuesday rolled out a new feature for Claude that lets users create custom widgets for their iOS and Android devices — essentially mini-apps that run on your device that you don’t have to submit to an app store. The company says users can simply describe the widget to Claude, and it’ll put one together for you. Once you make the widget, it will show up as an option when you try to add a new widget to your phone’s homescreen. You can also add a widget to the home screen directly from the chat. Anthropic said a widget can use an app or website connected with Claude as a knowledge base along with the assistant itself. Multiple startups have set out to build dynamic interfaces that let users build apps on the fly, but Apple and Google’s app stores haven’t adopted that approach. Until that happens, widget creation might be the way to go: Nothing launched a widget creation feature last year; Google launched vibe-coded widget creation on Android with Gemini earlier this year; and Samsung is also reportedly prepping a similar update to its software. Claude’s widget creation feature will be available to subscribers of its Pro, Max, and Ultra plans. It works with devices running Android 12 and above, and on an iPhone or iPad with iOS 26.4 or iPadOS 26.4.",
-    "article_link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-    "scraped_at": "2026-12-15T13:48:26.517639"
-  },
-  {
-    "headline": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-    "author": "Tim De Chant",
-    "date_time": "2026-12-15T04:00:00-08:00",
-    "summary": "N/A",
-    "content": "Much of the AI boom has been a story of costly physical infrastructure: chips, data centers, and power plants. But a young startup called Neuralwatt thinks the right software could make much of that building unnecessary, sparing both the expense and the pollution that comes with it. Neuralwatt has spent the last two years building tools to help data centers squeeze more out of their existing hardware for AI inference, the process in which a trained AI model responds to requests, such as answering a chatbot user’s question. The goal is to do this without noticeably hurting the user experience. The startup estimates that installing its software on every data center running inference could double the computing capacity available without increasing the power that they need. “The full stack of inference has plenty of opportunity remaining for optimization,” Chad Gibson, co-founder and CEO of Neuralwatt, told TechCrunch. The secret is that most computer chips are far more efficient when running at only a fraction of their capacity than when they’re running flat out. Scott Chamberlain, the company’s co-founder and chief technology officer, explained that a computer’s performance doesn’t rise and fall in perfect step with the energy it uses. Neuralwatt uses that quirk of physics to make the specialized GPU chips that handle much of AI’s work as energy efficient as possible rather than simply as fast as possible. Because the volume of AI requests tends to be uneven, and because users don’t always need immediate results, Neuralwatt can slow down a GPU to save power and still keep response times within promised limits. The key is a product called Optimize, a set of custom “power governors” that adjust, every 100 milliseconds, how much electricity GPUs draw while working. “It controls the power-performance trade-offs of the piece of hardware,” Chamberlain said, referring to the balance between speed and electricity use. In a recent real-world trial, Neuralwatt worked with Mercu",
-    "article_link": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
-    "scraped_at": "2026-12-15T13:48:28.554730"
-  },
-  {
-    "headline": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
-    "author": "Julie Bort",
-    "date_time": "2026-12-14T16:46:47-08:00",
-    "summary": "N/A",
-    "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-    "scraped_at": "2026-12-15T13:48:28.555921"
-  },
-  {
-    "headline": "Perplexity raises at $35B valuation with participation from Nvidia",
-    "author": "Russell Brandom",
-    "date_time": "2026-12-14T12:41:52-08:00",
-    "summary": "N/A",
-    "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-    "scraped_at": "2026-12-15T13:48:28.556874"
-  },
-  {
-    "headline": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-    "author": "Tim Fernholz",
-    "date_time": "2026-12-14T11:38:11-08:00",
-    "summary": "N/A",
-    "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-    "scraped_at": "2026-12-15T13:48:28.557749"
-  },
-  {
-    "headline": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-    "author": "Sarah Perez",
-    "date_time": "2026-12-14T11:32:28-08:00",
-    "summary": "N/A",
-    "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-    "scraped_at": "2026-12-15T13:48:28.558595"
-  },
-  {
-    "headline": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-    "author": "Aditya Mehta",
-    "date_time": "2026-12-14T09:00:00-08:00",
-    "summary": "N/A",
-    "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-    "scraped_at": "2026-12-15T13:48:28.559431"
-  },
-  {
-    "headline": "Google’s new Gemini agent takes on Muse and Instinct",
-    "author": "Ivan Mehta",
-    "date_time": "2026-12-14T09:00:00-08:00",
-    "summary": "N/A",
-    "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-    "scraped_at": "2026-12-15T13:48:28.560272"
-  },
-  {
-    "headline": "In 2027, Apple could launch smart glasses and so many iPhones",
-    "author": "Anthony Ha",
-    "date_time": "2026-12-13T13:51:05-08:00",
-    "summary": "N/A",
-    "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-    "scraped_at": "2026-12-15T13:48:28.561149"
+    "scraped_at": "2026-12-16T08:26:46.000307"
   }
 ]
