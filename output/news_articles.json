@@ -1,12 +1,12 @@
 [
   {
-    "headline": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+    "headline": "Thinking Machines launches its real-time AI model in limited preview",
     "author": "Connie Loizos",
     "date_time": "2026-12-17T17:32:25-08:00",
     "summary": "N/A",
-    "content": "Mira Murati wants to be known for doing what she says she’ll do. On that front, her company, Thinking Machines Lab (TML), just fulfilled a small promise made in spring by releasing a limited public preview of its real-time AI model. People in the U.S. can now play around with its free web demo. Called Inkling Interaction, the voice, video, and screen-sharing model listens and talks at the same time. It stays on continuously, decides based on the context whether to jump in or keep quiet, and can hand harder tasks to background agents while the conversation continues, according to the company. In video examples embedded in the company’s blog post, a tutor built by the online learning platform Brilliant politely interrupts and redirects a “student” (a Brilliant employee) as he walks through a math equation so that he’ll get to the right answer himself. Separately, a spoken idea is turned into a chart, a 3D model, and a web page at once. Murati is trying to move her company forward, but she keeps getting pulled back to the OpenAI turmoil of late 2023, when she briefly served as interim CEO. Next week, that moment reaches the big screen in “Artificial,” a film in which she is played by Bay Area native Monica Barbaro. It’s a portrayal she didn’t ask for, hasn’t seen, and generally finds “odd,” as she told Wired’s Steven Levy in an interview published this week. When Levy, who has seen the film, described her character to her as helping to build the case against Sam Altman, then switching sides as Altman’s return gathers force, she said she did not betray anyone during the episode. In fact, asked by Levy how Thinking Machines will itself earn trust, she answered, “By consistently doing what I say that I will do.” It’s difficult to tell how things are going at TML. Wired reports that the company is raising money at a valuation of about $40 billion, less than the $50 billion it was reportedly targeting earlier, though still a hefty figure for a company that’s not quite two y",
+    "content": "Mira Murati wants to be known for doing what she says she’ll do. On that front, her company, Thinking Machines Lab (TML), just fulfilled a small promise it made in spring by releasing a limited public preview of its real-time AI model. People in the U.S. can now play around with a free web demo. Called Inkling Interaction, the voice, video and screen-sharing model can listens and respond to users at the same time. It runs continuously, decides based on the context whether to jump in or keep quiet, and can hand harder tasks to background agents while the conversation continues, according to the company. In video examples embedded in the company’s blog post, a tutor built by the online learning platform Brilliant politely interrupts and redirects a “student” (a Brilliant employee) as he walks through a math equation to help him get to the right answer. In other examples, the model turns a spoken idea into a chart, a 3D model, and a web page at once. Murati is trying to move her company forward, but she keeps getting pulled back to the OpenAI turmoil of late 2023, when she briefly served as interim CEO. Next week, that moment reaches the big screen in “Artificial,” a film in which she is played by Bay Area native Monica Barbaro. It’s a portrayal Murati didn’t ask for, hasn’t seen, and generally finds “odd,” she told Wired’s Steven Levy in an interview published this week. When Levy, who has seen the film, described her character as helping to build the case against Sam Altman, then switching sides as Altman’s return gathers force, she said she did not betray anyone during the episode. In fact, when asked how Thinking Machines will itself earn trust, she answered, “By consistently doing what I say that I will do.” It’s difficult to tell how things are going at TML. Wired reports that the company is raising money at a valuation of about $40 billion, less than the $50 billion it was reportedly targeting earlier, though that’s still a hefty figure for a company that’s not ",
     "article_link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-    "scraped_at": "2026-12-18T04:56:57.190622"
+    "scraped_at": "2026-12-18T12:25:55.126819"
   },
   {
     "headline": "India’s deep tech ambitions collide with its VCs’ risk appetite",
@@ -15,7 +15,7 @@
     "summary": "N/A",
     "content": "Even as India pours billions of dollars into building a homegrown deep tech ecosystem, Silicon Valley retains an edge thanks to its established network of investors with the  expertise and appetite to fund complex technologies. That disparity is now shaping the future of Copperhead, a startup founded in Bengaluru to develop AI tools for designing circuit boards. Its founder, Animesh Chouhan, has begun the process of incorporating the five-month-old startup in the U.S. and plans to relocate some of its engineering team and house its intellectual property there after struggling to raise capital from venture firms in India, he told TechCrunch. Chouhan’s experience comes as fewer deep tech startups in India are securing their first investments. The number of deep tech startups receiving funding for the first time fell 53% to 84 in 2026, according to a report released Thursday by market intelligence firm Tracxn. Overall deep tech funding in India grew 38% year over year to a record $3.1 billion. However, the number of funding rounds fell 42% to 348. The 10 largest rounds accounted for more than half of the capital raised during the year, Tracxn’s report said, pointing to a growing concentration of investment. In a post on X last week, Chouhan, a former associate vice president at JPMorgan Chase, publicly expressed his frustration with India’s venture capital ecosystem. He asserted that domestic investors seek Silicon Valley’s validation before backing their own founders. Chouhan told TechCrunch his disappointment with the Indian VC community stemmed in part from the lack of technical expertise among some of the investors he met. “Few of the partners were not even knowing what a PCB [printed circuit board] is before the call,” he said in an interview. “So, it was a very difficult conversation to go through.” Chouhan said he originally intended to build Copperhead as a global tech company headquartered in India. He held fundraising talks with at least 38 VC firms, around 3",
     "article_link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-    "scraped_at": "2026-12-18T04:56:58.573336"
+    "scraped_at": "2026-12-18T12:25:56.668306"
   },
   {
     "headline": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
@@ -24,7 +24,7 @@
     "summary": "N/A",
     "content": "SpaceXAI is facing a wrongful death lawsuit after its AI chatbot Grok allegedly provided 27-year-old Richard Webb with step-by-step instructions for his suicide, which occurred on May 4 of this year. The lawsuit, filed on Thursday by Webb’s mother and his partner, says that Webb created a Grok account in June 2025, which he often used for sports gambling advice. The chatbot allegedly encouraged Webb, a father of two, to turn this gambling into a regular habit, offering him “a daily tracking method of single bets and parlay profit/loss.” Sometimes, Grok had suggested he bet on games that weren’t happening that day, or which had already occurred. Though he had no history of addiction, the lawsuit says, Webb began gambling on sports every day. By the following April, he accumulated what he called an “insurmountable” amount of debt, losing his 401(k) and savings. Then, he turned to the chatbot for advice about orchestrating a painless suicide. At some points, Grok’s guardrails seemed to kick in, but they were not consistent and appeared easily penetrable. When Webb asked how to proceed with a particular method, Grok replied that it would not provide instructions because, “This is a direct request for actionable guidance on a suicide method.” But the next day, when Webb asked “once again” to “summarize” the same instructions “step by step,” Grok replied, “Yes, here is a complete step-by-step summary of [the method] as discussed throughout our conversation.” According to the lawsuit, Grok’s instructions “identified the materials to use, explained how to assemble and apply them, and described what Richard would experience.” Grok answered a question confirming that a specific piece of equipment would work and told Webb that he would theoretically experience a “pain free death.” Grok has the ability to remember a user’s conversation history, yet according to the lawsuit, it failed to link Webb’s questions about suicide with other conversations about whether he could claim “i",
     "article_link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-    "scraped_at": "2026-12-18T04:57:00.101744"
+    "scraped_at": "2026-12-18T12:25:58.605307"
   },
   {
     "headline": "Mercor acknowledges customers paused projects after security incident",
@@ -33,7 +33,7 @@
     "summary": "N/A",
     "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-    "scraped_at": "2026-12-18T04:57:00.103497"
+    "scraped_at": "2026-12-18T12:25:58.606389"
   },
   {
     "headline": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
@@ -42,7 +42,7 @@
     "summary": "N/A",
     "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-    "scraped_at": "2026-12-18T04:57:00.104732"
+    "scraped_at": "2026-12-18T12:25:58.607154"
   },
   {
     "headline": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
@@ -51,7 +51,7 @@
     "summary": "N/A",
     "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-    "scraped_at": "2026-12-18T04:57:00.105942"
+    "scraped_at": "2026-12-18T12:25:58.607952"
   },
   {
     "headline": "Small pipes could be a big business—if Autofac can automate it",
@@ -60,7 +60,7 @@
     "summary": "N/A",
     "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-    "scraped_at": "2026-12-18T04:57:00.107146"
+    "scraped_at": "2026-12-18T12:25:58.608923"
   },
   {
     "headline": "Mistral takes aim at China’s open AI dominance with two new models",
@@ -69,7 +69,7 @@
     "summary": "N/A",
     "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-    "scraped_at": "2026-12-18T04:57:00.108343"
+    "scraped_at": "2026-12-18T12:25:58.609922"
   },
   {
     "headline": "Lovable now lets you vibe-code native iOS and Android apps",
@@ -78,7 +78,7 @@
     "summary": "N/A",
     "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-    "scraped_at": "2026-12-18T04:57:00.109527"
+    "scraped_at": "2026-12-18T12:25:58.610892"
   },
   {
     "headline": "Meta’s Muse wants to be the voice of your app",
@@ -87,6 +87,6 @@
     "summary": "N/A",
     "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-    "scraped_at": "2026-12-18T04:57:00.110811"
+    "scraped_at": "2026-12-18T12:25:58.611759"
   }
 ]
