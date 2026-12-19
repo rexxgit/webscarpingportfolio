@@ -1,30 +1,48 @@
 [
   {
+    "headline": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+    "author": "Julie Bort",
+    "date_time": "2026-12-18T15:43:27-08:00",
+    "summary": "N/A",
+    "content": "It is an undeniable fact that the AI labs have spent their billions upon billions of dollars in development money to build, among other things, the world’s most dangerous hacker. We are currently in the midst of an AI cybersecurity apocalypse that is running corporate chief information security officers ragged over a rise in AI-powered attacks and has them terrified about what is yet to come. But Andreessen Horowitz’s star AI investor Martin Casado said that, of all the things that bother him about AI (and he has his list), cybersecurity doesn’t scare him. “Cybersecurity is generally a very real concern,” Casado told TechCrunch in a recent interview. “With AI, to your point, anybody can be the world’s best hacker, but anybody can also be the world’s best defender. And so I would say the following: cybersecurity is a very low risk. Cybersecurity is something we’re very well prepared to handle. We’re very well equipped as an industry.” Casado is in a unique position to know. Not only was he an early investor in some of the most successful AI startups to date, like Cursor, OpenRouter and World Labs, his background before becoming a VC was in distributed computing systems and cybersecurity for the DoD. His work as a computer scientist includes inventing software-defined computer networking as a new category, and he has earned an ACM Grace Murray Hopper Award and a place in Lawrence Livermore National Laboratory’s Entrepreneurs’ Hall of Fame. (That’s one of his former employers and the national lab that works on cybersecurity.) It’s that history that has given him this “it’s-all-going-to-be-OK” belief, at least as far as hackers are concerned. “I remember the early internet,” he said. “By this time [of development] in the early internet, there had been tens of billions of dollars of economic damage caused — tens of billions — and unlike with AI, the internet basically made every sociopath your next door neighbor, but it didn’t like make every defender your next door neig",
+    "article_link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+    "scraped_at": "2026-12-19T04:49:48.564220"
+  },
+  {
+    "headline": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+    "author": "Sarah Perez",
+    "date_time": "2026-12-18T14:19:44-08:00",
+    "summary": "N/A",
+    "content": "In a $1 billion settlement with the U.S. Federal Trade Commission, Google this week said it will allow schools to disable AI features without losing their access to Google Search. Now, the Electronic Frontier Foundation (EFF), the digital rights nonprofit, is pushing the tech giant to let everyone else make that same decision for themselves. In the meantime, it’s offering a new extension that removes AI overviews from Search. On Thursday, the EFF called Google’s push to integrate AI into Search an example of “self-preferencing from a monopolist,” meaning that it believes Google is leveraging its massive search engine to lock customers into its own ecosystem. With AI, people can get answers directly from Google itself, without having to visit the websites its search engine links to, the EFF notes. (Google was doing this before AI, too, with Knowledge Panels that scraped snippets of information from the web to answer users’ questions directly on its own site.) While there are alternatives to Google Search on the market — DuckDuckGo and Brave Search let users disable AI features — Google doesn’t offer a similar option. So the EFF built one. The organization has introduced Just the Links, a browser extension that lets users turn off AI summaries on both Google and Bing. It works across browsers, including Chrome, Safari, Firefox, Edge, and other Chrome-based browsers like Brave and Vivaldi. On mobile devices, it works on both Firefox and Safari. According to the EFF, the extension blocks the AI overviews entirely and does not collect or share user data. The group acknowledges, however, that this is only a stopgap. Only users frustrated enough with AI will seek out solutions, while built-in browser tools and settings would have much broader reach. Google previously said that AI and Search were so “deeply integrated” that it couldn’t disable AI while leaving Search accessible. But the EFF points out that the tech giant’s agreement with the FTC undermines that argument, si",
+    "article_link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+    "scraped_at": "2026-12-19T04:49:50.347481"
+  },
+  {
     "headline": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
     "author": "Rebecca Bellan",
     "date_time": "2026-12-18T12:48:26-08:00",
     "summary": "N/A",
     "content": "Two analyst reports published this week initiated coverage of Anthropic with overweight ratings, projecting that the Claude maker could generate more than $1 trillion in annual revenue by 2031. Their growth assumptions are largely dependent on the Claude maker sustaining its frontier AI leadership by pouring hundreds of billions of dollars into computing power for training and research and development and relying increasingly on AI to build more powerful versions of itself. It’s a strategy at odds with Anthropic’s own warnings — and promises — about pacing the frontier. And while Wall Street is busy projecting trillion-dollar revenues, researchers, lawmakers, and state attorneys general are pushing for enforceable limits on how quickly those capabilities can advance. The investment theses from JPMorgan and Wells Fargo, both of which worked on Anthropic’s IPO, rely on a self-reinforcing cycle in which Anthropic monetizes its models, reinvests the proceeds into training more capable models, uses those models to accelerate its own AI research, thus widening its competitive lead. It would be an attractive business proposition were the technology in question not something that its own creators warn might kill us all in a few years. Due to that inconvenient truth, Anthropic CEO Dario Amodei has called for regulation to pace AI development and recently announced steps to do so himself. The company recently delayed pre-training its next frontier model by at least six weeks and is experimenting with a 14-day waiting period before using newly trained frontier models to advance AI capabilities research. But Anthropic might soon find itself subject to constraints beyond the ones it voluntarily imposes. California’s recently introduced bill SB 27 would let regulators cap the computing resources devoted to frontier AI development, restrict the internal use of models to accelerate AI, and require companies to dedicate a share of their compute to safety. On Wednesday, a bipartisan ",
     "article_link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-    "scraped_at": "2026-12-18T21:48:37.260518"
+    "scraped_at": "2026-12-19T04:49:52.362835"
   },
   {
     "headline": "OpenAI adds live video chat to ChatGPT",
     "author": "Ivan Mehta",
     "date_time": "2026-12-18T08:00:00-08:00",
     "summary": "N/A",
-    "content": "OpenAI today launched a new version of its full-duplex model, called GPT-Live-1.2, that can understand video. This means users can show ChatGPT what’s around them through their phone camera to get answers based on what they’re seeing. The company noted that this is particularly useful for translating a menu, understanding a spare part’s function in an appliance, or getting a step-by-step guide to assembling furniture. Users can also share their phone screen with ChatGPT to get answers. The company said the new models, GPT-Live-1.2 and GPT-Live-1.2-Quip, come with improved intelligence, audio perception, and the ability to follow instructions better. GPT-Live-1.2 is now the default model for voice mode for ChatGPT Plus, Pro, Business, and Enterprise users, with the ability to share video and screen. The Quip variant is the default for voice mode for Free and Go users. The company is also launching 15 new voices in English (U.K., India, Australia, Ireland), Egyptian Arabic, Mandarin, Spanish (Spain), and Turkish. The new model is available to developers through an API and is being tested by organizations like Be My Eyes, a visual-assistant app. This puts ChatGPT in competition with Google’s Gemini Live, which rolled out the ability to take action like updating a list earlier this month. Models like these can be beneficial for OpenAI’s upcoming hardware if it ends up having a camera to feed visual context to the device.",
+    "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-    "scraped_at": "2026-12-18T21:48:39.143321"
+    "scraped_at": "2026-12-19T04:49:52.363816"
   },
   {
     "headline": "Thinking Machines launches its real-time AI model in limited preview",
     "author": "Connie Loizos",
     "date_time": "2026-12-17T17:32:25-08:00",
     "summary": "N/A",
-    "content": "Mira Murati wants to be known for doing what she says she’ll do. On that front, her company, Thinking Machines Lab (TML), just fulfilled a small promise it made in spring by releasing a limited public preview of its real-time AI model. People in the U.S. can now play around with a free web demo. Called Inkling Interaction, the voice, video, and screen-sharing model can listen and respond to users at the same time. It runs continuously, decides based on the context whether to jump in or keep quiet, and can hand harder tasks to background agents while the conversation continues, according to the company. In video examples embedded in the company’s blog post, a tutor built by the online learning platform Brilliant politely interrupts and redirects a “student” (a Brilliant employee) as he walks through a math equation to help him get to the right answer. In other examples, the model turns a spoken idea into a chart, a 3D model, and a web page at once. Murati is trying to move her company forward, but she keeps getting pulled back to the OpenAI turmoil of late 2023, when she briefly served as interim CEO. Next week, that moment reaches the big screen in “Artificial,” a film in which she is played by Bay Area native Monica Barbaro. It’s a portrayal Murati didn’t ask for, hasn’t seen, and generally finds “odd,” she told Wired’s Steven Levy in an interview published this week. When Levy, who has seen the film, described her character as helping to build the case against Sam Altman, then switching sides as Altman’s return gathers force, she said she did not betray anyone during the episode. In fact, when asked how Thinking Machines will itself earn trust, she answered, “By consistently doing what I say that I will do.” It’s difficult to tell how things are going at TML. Wired reports that the company is raising money at a valuation of about $40 billion, less than the $50 billion it was reportedly targeting earlier, though that’s still a hefty figure for a company that’s not ",
+    "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-    "scraped_at": "2026-12-18T21:48:40.888733"
+    "scraped_at": "2026-12-19T04:49:52.364441"
   },
   {
     "headline": "India’s deep tech ambitions collide with its VCs’ risk appetite",
@@ -33,7 +51,7 @@
     "summary": "N/A",
     "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-    "scraped_at": "2026-12-18T21:48:40.889922"
+    "scraped_at": "2026-12-19T04:49:52.365058"
   },
   {
     "headline": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
@@ -42,7 +60,7 @@
     "summary": "N/A",
     "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-    "scraped_at": "2026-12-18T21:48:40.890919"
+    "scraped_at": "2026-12-19T04:49:52.365672"
   },
   {
     "headline": "Mercor acknowledges customers paused projects after security incident",
@@ -51,7 +69,7 @@
     "summary": "N/A",
     "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-    "scraped_at": "2026-12-18T21:48:40.891748"
+    "scraped_at": "2026-12-19T04:49:52.366292"
   },
   {
     "headline": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
@@ -60,7 +78,7 @@
     "summary": "N/A",
     "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-    "scraped_at": "2026-12-18T21:48:40.892811"
+    "scraped_at": "2026-12-19T04:49:52.366890"
   },
   {
     "headline": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
@@ -69,24 +87,6 @@
     "summary": "N/A",
     "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-    "scraped_at": "2026-12-18T21:48:40.893664"
-  },
-  {
-    "headline": "Small pipes could be a big business — if Autofac can automate it",
-    "author": "Tim Fernholz",
-    "date_time": "2026-12-17T11:30:32-08:00",
-    "summary": "N/A",
-    "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-    "scraped_at": "2026-12-18T21:48:40.894612"
-  },
-  {
-    "headline": "Mistral takes aim at China’s open AI dominance with 2 new models",
-    "author": "Rebecca Bellan",
-    "date_time": "2026-12-17T10:29:37-08:00",
-    "summary": "N/A",
-    "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-    "scraped_at": "2026-12-18T21:48:40.895452"
+    "scraped_at": "2026-12-19T04:49:52.367525"
   }
 ]
