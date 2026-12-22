@@ -1,11 +1,27 @@
 [
   {
+    "business_name": "B West Builders | General Contractors",
+    "phone": "(213) 320-0553",
+    "email": "N/A",
+    "website": "https://www.thryv.com/privacy/",
+    "industry": "Auto Body Shops",
+    "scraped_at": "2026-12-22T18:29:42.615469"
+  },
+  {
+    "business_name": "B West Builders | General Contractors",
+    "phone": "(213) 320-0553",
+    "email": "N/A",
+    "website": "https://www.thryv.com/privacy/",
+    "industry": "Auto Body Shops",
+    "scraped_at": "2026-12-22T18:29:44.020185"
+  },
+  {
     "business_name": "GWG Construction Company",
     "phone": "(213) 461-0081",
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Auto Body Shops",
-    "scraped_at": "2026-12-16T05:23:20.443302"
+    "scraped_at": "2026-12-22T18:29:45.664559"
   },
   {
     "business_name": "UDC Corporation",
@@ -13,7 +29,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Auto Body Shops",
-    "scraped_at": "2026-12-16T05:23:23.611293"
+    "scraped_at": "2026-12-22T18:29:47.664406"
   },
   {
     "business_name": "Rapid Plumbing",
@@ -21,7 +37,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Auto Body Shops",
-    "scraped_at": "2026-12-16T05:23:27.551927"
+    "scraped_at": "2026-12-22T18:29:50.621386"
   },
   {
     "business_name": "American Vision Windows and Bath",
@@ -29,7 +45,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Auto Body Shops",
-    "scraped_at": "2026-12-16T05:23:31.207085"
+    "scraped_at": "2026-12-22T18:29:52.322659"
   },
   {
     "business_name": "Plans and Permits Express",
@@ -37,7 +53,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Auto Body Shops",
-    "scraped_at": "2026-12-16T05:23:32.614713"
+    "scraped_at": "2026-12-22T18:29:53.852536"
   },
   {
     "business_name": "Martins Construction",
@@ -45,7 +61,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Bathroom Remodeling",
-    "scraped_at": "2026-12-16T05:23:34.826915"
+    "scraped_at": "2026-12-22T18:29:56.318421"
   },
   {
     "business_name": "Best Contractor Los Angeles",
@@ -53,7 +69,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Bathroom Remodeling",
-    "scraped_at": "2026-12-16T05:23:36.277699"
+    "scraped_at": "2026-12-22T18:29:58.308131"
   },
   {
     "business_name": "C T Roofing Inc",
@@ -61,7 +77,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Auto Body Shops",
-    "scraped_at": "2026-12-16T05:23:37.699691"
+    "scraped_at": "2026-12-22T18:30:02.342714"
   },
   {
     "business_name": "Bobcat Carpet & Fabric Care",
@@ -69,7 +85,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Auto Body Shops",
-    "scraped_at": "2026-12-16T05:23:39.497061"
+    "scraped_at": "2026-12-22T18:30:03.937272"
   },
   {
     "business_name": "Hye Electric & Son",
@@ -77,7 +93,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Auto Body Shops",
-    "scraped_at": "2026-12-16T05:23:42.392404"
+    "scraped_at": "2026-12-22T18:30:05.742869"
   },
   {
     "business_name": "Joel & Co. Construction",
@@ -85,7 +101,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Bathroom Remodeling",
-    "scraped_at": "2026-12-16T05:23:44.127376"
+    "scraped_at": "2026-12-22T18:30:10.810252"
   },
   {
     "business_name": "Prime Builders",
@@ -93,7 +109,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Auto Body Shops",
-    "scraped_at": "2026-12-16T05:23:46.057764"
+    "scraped_at": "2026-12-22T18:30:12.799359"
   },
   {
     "business_name": "Promenade West Owner Assn",
@@ -101,7 +117,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Auto Body Shops",
-    "scraped_at": "2026-12-16T05:23:48.554399"
+    "scraped_at": "2026-12-22T18:30:17.666772"
   },
   {
     "business_name": "Torkian Construction",
@@ -109,7 +125,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Auto Body Shops",
-    "scraped_at": "2026-12-16T05:23:50.811982"
+    "scraped_at": "2026-12-22T18:30:19.228871"
   },
   {
     "business_name": "Archisys Inc.",
@@ -117,7 +133,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Auto Body Shops",
-    "scraped_at": "2026-12-16T05:23:54.650457"
+    "scraped_at": "2026-12-22T18:30:24.548103"
   },
   {
     "business_name": "C&Z Design Construction Grp",
@@ -125,7 +141,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Auto Body Shops",
-    "scraped_at": "2026-12-16T05:23:57.034956"
+    "scraped_at": "2026-12-22T18:30:26.557876"
   },
   {
     "business_name": "Everland Property Services",
@@ -133,7 +149,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Auto Body Shops",
-    "scraped_at": "2026-12-16T05:24:01.500074"
+    "scraped_at": "2026-12-22T18:30:29.561334"
   },
   {
     "business_name": "Contemporary Living Images",
@@ -141,7 +157,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Auto Body Shops",
-    "scraped_at": "2026-12-16T05:24:05.807568"
+    "scraped_at": "2026-12-22T18:30:32.360658"
   },
   {
     "business_name": "Dtk Builders",
@@ -149,7 +165,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Auto Body Shops",
-    "scraped_at": "2026-12-16T05:24:08.638782"
+    "scraped_at": "2026-12-22T18:30:41.520050"
   },
   {
     "business_name": "Avenue 35 Construction",
@@ -157,7 +173,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Auto Body Shops",
-    "scraped_at": "2026-12-16T05:24:14.468652"
+    "scraped_at": "2026-12-22T18:30:44.570539"
   },
   {
     "business_name": "Scharff Construction Inc",
@@ -165,7 +181,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Auto Body Shops",
-    "scraped_at": "2026-12-16T05:24:18.052366"
+    "scraped_at": "2026-12-22T18:30:48.458907"
   },
   {
     "business_name": "Simgel Co",
@@ -173,7 +189,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Auto Body Shops",
-    "scraped_at": "2026-12-16T05:24:19.744997"
+    "scraped_at": "2026-12-22T18:30:55.010508"
   },
   {
     "business_name": "Richard Holz Inc",
@@ -181,7 +197,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Auto Body Shops",
-    "scraped_at": "2026-12-16T05:24:21.799074"
+    "scraped_at": "2026-12-22T18:31:05.852577"
   },
   {
     "business_name": "Gw + Associates",
@@ -189,15 +205,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Auto Body Shops",
-    "scraped_at": "2026-12-16T05:24:24.872255"
-  },
-  {
-    "business_name": "Life Construction Co Inc",
-    "phone": "(213) 381-1331",
-    "email": "N/A",
-    "website": "https://www.thryv.com/privacy/",
-    "industry": "Auto Body Shops",
-    "scraped_at": "2026-12-16T05:24:26.681651"
+    "scraped_at": "2026-12-22T18:31:08.339126"
   },
   {
     "business_name": "Schaber Construction Co.",
@@ -205,7 +213,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Auto Body Shops",
-    "scraped_at": "2026-12-16T05:24:29.045546"
+    "scraped_at": "2026-12-22T18:31:16.202544"
   },
   {
     "business_name": "Dexterous Construction",
@@ -213,7 +221,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Auto Body Shops",
-    "scraped_at": "2026-12-16T05:24:33.304503"
+    "scraped_at": "2026-12-22T18:31:17.786761"
   },
   {
     "business_name": "ARREDONDO CONSTRUCTION",
@@ -221,7 +229,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Auto Body Shops",
-    "scraped_at": "2026-12-16T05:24:35.337048"
+    "scraped_at": "2026-12-22T18:31:21.824990"
   },
   {
     "business_name": "Ford Ec Inc",
@@ -229,7 +237,31 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Auto Body Shops",
-    "scraped_at": "2026-12-16T05:24:40.124832"
+    "scraped_at": "2026-12-22T18:31:23.564546"
+  },
+  {
+    "business_name": "B West Builders | General Contractors",
+    "phone": "(213) 320-0553",
+    "email": "N/A",
+    "website": "https://www.thryv.com/privacy/",
+    "industry": "Auto Body Shops",
+    "scraped_at": "2026-12-22T18:31:25.713762"
+  },
+  {
+    "business_name": "UDC Corporation",
+    "phone": "(657) 999-7972",
+    "email": "N/A",
+    "website": "https://www.thryv.com/privacy/",
+    "industry": "Auto Body Shops",
+    "scraped_at": "2026-12-22T18:31:30.671276"
+  },
+  {
+    "business_name": "GWG Construction Company",
+    "phone": "(213) 461-0081",
+    "email": "N/A",
+    "website": "https://www.thryv.com/privacy/",
+    "industry": "Auto Body Shops",
+    "scraped_at": "2026-12-22T18:31:35.858002"
   },
   {
     "business_name": "Ebrulegio Construction, Inc.",
@@ -237,7 +269,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Auto Body Shops",
-    "scraped_at": "2026-12-16T05:24:45.611960"
+    "scraped_at": "2026-12-22T18:31:43.060219"
   },
   {
     "business_name": "Asbesto Instant Response Inc",
@@ -245,7 +277,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Auto Body Shops",
-    "scraped_at": "2026-12-16T05:24:49.928722"
+    "scraped_at": "2026-12-22T18:31:47.716466"
   },
   {
     "business_name": "Richard Davis Decorative Paint",
@@ -253,7 +285,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Auto Body Shops",
-    "scraped_at": "2026-12-16T05:24:54.344253"
+    "scraped_at": "2026-12-22T18:31:49.583789"
   },
   {
     "business_name": "Steven Crane & Co Inc",
@@ -261,7 +293,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Auto Body Shops",
-    "scraped_at": "2026-12-16T05:24:56.172981"
+    "scraped_at": "2026-12-22T18:31:53.020835"
   },
   {
     "business_name": "Larry Brown Construction",
@@ -269,7 +301,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Auto Body Shops",
-    "scraped_at": "2026-12-16T05:25:03.129970"
+    "scraped_at": "2026-12-22T18:31:55.163621"
   },
   {
     "business_name": "Emcon",
@@ -277,7 +309,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Auto Body Shops",
-    "scraped_at": "2026-12-16T05:25:05.065434"
+    "scraped_at": "2026-12-22T18:31:58.294707"
   },
   {
     "business_name": "La Builders Hardware",
@@ -285,7 +317,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Auto Body Shops",
-    "scraped_at": "2026-12-16T05:25:07.088673"
+    "scraped_at": "2026-12-22T18:32:00.179255"
   },
   {
     "business_name": "Mancini Contracting",
@@ -293,7 +325,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Auto Body Shops",
-    "scraped_at": "2026-12-16T05:25:09.407111"
+    "scraped_at": "2026-12-22T18:32:02.296649"
   },
   {
     "business_name": "Alpha3 Residential Builders",
@@ -301,7 +333,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Bathroom Remodeling",
-    "scraped_at": "2026-12-16T05:25:13.390868"
+    "scraped_at": "2026-12-22T18:32:05.633164"
   },
   {
     "business_name": "GreenTech Builders Inc.",
@@ -309,7 +341,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Auto Body Shops",
-    "scraped_at": "2026-12-16T05:25:15.174363"
+    "scraped_at": "2026-12-22T18:32:14.162230"
   },
   {
     "business_name": "ACCURATE CONSTRUCTION & DESIGN, INC.",
@@ -317,7 +349,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Auto Body Shops",
-    "scraped_at": "2026-12-16T05:25:20.467129"
+    "scraped_at": "2026-12-22T18:32:17.582901"
   },
   {
     "business_name": "Seo Service Los Angeles",
@@ -325,7 +357,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Auto Body Shops",
-    "scraped_at": "2026-12-16T05:25:23.635883"
+    "scraped_at": "2026-12-22T18:32:24.718548"
   },
   {
     "business_name": "Caldion Construction",
@@ -333,7 +365,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Auto Body Shops",
-    "scraped_at": "2026-12-16T05:25:27.247712"
+    "scraped_at": "2026-12-22T18:32:33.059279"
   },
   {
     "business_name": "Roc Design Inc",
@@ -341,7 +373,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Auto Body Shops",
-    "scraped_at": "2026-12-16T05:25:30.116233"
+    "scraped_at": "2026-12-22T18:32:36.948939"
   },
   {
     "business_name": "L&R Construction Inc",
@@ -349,7 +381,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Auto Body Shops",
-    "scraped_at": "2026-12-16T05:25:33.588220"
+    "scraped_at": "2026-12-22T18:32:39.296882"
   },
   {
     "business_name": "MEL'S BUILDERS & DESIGN",
@@ -357,7 +389,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Auto Body Shops",
-    "scraped_at": "2026-12-16T05:25:38.796500"
+    "scraped_at": "2026-12-22T18:32:41.782147"
   },
   {
     "business_name": "Ted Street Construction Services",
@@ -365,7 +397,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Auto Body Shops",
-    "scraped_at": "2026-12-16T05:25:41.197940"
+    "scraped_at": "2026-12-22T18:32:43.835349"
   },
   {
     "business_name": "D C Keeton Home Improvements",
@@ -373,7 +405,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Bathroom Remodeling",
-    "scraped_at": "2026-12-16T05:25:44.753831"
+    "scraped_at": "2026-12-22T18:32:46.296302"
   },
   {
     "business_name": "Los Angeles Elite Garage Conversion Adu",
@@ -381,7 +413,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Auto Body Shops",
-    "scraped_at": "2026-12-16T05:25:47.074674"
+    "scraped_at": "2026-12-22T18:32:47.766388"
   },
   {
     "business_name": "Sam's Construction Company",
@@ -389,7 +421,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Auto Body Shops",
-    "scraped_at": "2026-12-16T05:25:48.667789"
+    "scraped_at": "2026-12-22T18:32:49.899371"
   },
   {
     "business_name": "Art General Contractors Inc",
@@ -397,7 +429,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Auto Body Shops",
-    "scraped_at": "2026-12-16T05:25:51.185199"
+    "scraped_at": "2026-12-22T18:32:51.402930"
   },
   {
     "business_name": "Dynamic Builders",
@@ -405,7 +437,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Auto Body Shops",
-    "scraped_at": "2026-12-16T05:25:55.717736"
+    "scraped_at": "2026-12-22T18:32:58.538258"
   },
   {
     "business_name": "Max Repair Service",
@@ -413,7 +445,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Auto Body Shops",
-    "scraped_at": "2026-12-16T05:25:58.763514"
+    "scraped_at": "2026-12-22T18:33:01.630674"
   },
   {
     "business_name": "Concrete Contractor",
@@ -421,7 +453,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Auto Body Shops",
-    "scraped_at": "2026-12-16T05:26:03.995490"
+    "scraped_at": "2026-12-22T18:33:03.210945"
   },
   {
     "business_name": "A.B.E. Anthony Construction",
@@ -429,7 +461,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Auto Body Shops",
-    "scraped_at": "2026-12-16T05:26:11.953135"
+    "scraped_at": "2026-12-22T18:33:10.371295"
   },
   {
     "business_name": "Unix Construction, Inc",
@@ -437,7 +469,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Auto Body Shops",
-    "scraped_at": "2026-12-16T05:26:13.236932"
+    "scraped_at": "2026-12-22T18:33:12.595627"
   },
   {
     "business_name": "Evolve Contractors",
@@ -445,7 +477,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Auto Body Shops",
-    "scraped_at": "2026-12-16T05:26:15.274178"
+    "scraped_at": "2026-12-22T18:33:17.855623"
   },
   {
     "business_name": "Invent Contractor, Inc.",
@@ -453,7 +485,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Bathroom Remodeling",
-    "scraped_at": "2026-12-16T05:26:19.349021"
+    "scraped_at": "2026-12-22T18:33:19.390885"
   },
   {
     "business_name": "All About Construction",
@@ -461,7 +493,7 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Auto Body Shops",
-    "scraped_at": "2026-12-16T05:26:20.991288"
+    "scraped_at": "2026-12-22T18:33:23.069711"
   },
   {
     "business_name": "Asb Construction & Technical",
@@ -469,14 +501,6 @@
     "email": "N/A",
     "website": "https://www.thryv.com/privacy/",
     "industry": "Auto Body Shops",
-    "scraped_at": "2026-12-16T05:26:23.311234"
-  },
-  {
-    "business_name": "No Limit Design and Build",
-    "phone": "(310) 400-6482",
-    "email": "N/A",
-    "website": "https://www.thryv.com/privacy/",
-    "industry": "Auto Body Shops",
-    "scraped_at": "2026-12-16T05:26:25.265439"
+    "scraped_at": "2026-12-22T18:33:26.237572"
   }
 ]
