@@ -1,92 +1,92 @@
 [
   {
-    "headline": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
-    "author": "Aditya Mehta",
-    "date_time": "2026-12-21T06:34:10-08:00",
-    "summary": "N/A",
-    "content": "When OpenAI released o1 in 2024, the model was noticeably better than GPT-4o at working through complex math and coding problems. Yet the two models looked identical by one measure OpenAI now wants to use to pace AI development. That measure, known as perplexity, tracks how well an AI model predicts what comes next in a passage of text. According to a preliminary analysis by the AI evaluation group METR, the base models behind GPT-4o and o1 finished their first stage of training with the exact same perplexity score, despite their marked difference in reasoning capabilities. It’s a baffling result, and just one of the odd blind spots that has emerged as researchers start to take the concept seriously as an AI safety tool. Since OpenAI chief scientist Jakub Pachocki proposed using it to pace AI development in November, perplexity has already become one of the most exciting and misunderstood ideas in AI safety. At its best, perplexity offers a way to accurately measure the capabilities of frontier AI models – and maybe limit them enough to keep humans in control. But as researchers explore how that might work in practice, they’re grappling with serious weaknesses in the measure itself. Under Pachocki’s proposal, AI companies could agree on shared limits based on perplexity, effectively binding them to a collective limit on the pace of research. It’s the kind of thing both OpenAI and Anthropic have been hoping for, as the companies look for a way to pace the frontier without giving up their own position at the cutting edge. Alongside the proposal, OpenAI released years of internal measurements. CEO Sam Altman called Pachocki’s post “the most important thing OpenAI has published in a while.” Less than two weeks later, Anthropic published its own figures. Taken together, the disclosures offer one of the most detailed looks yet at how quickly AI is advancing inside two of the world’s leading labs. But they also illustrate just how difficult it would be to get both companie",
-    "article_link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-    "scraped_at": "2026-12-21T14:50:48.914072"
-  },
-  {
-    "headline": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-    "author": "Jagmeet Singh",
-    "date_time": "2026-12-20T17:00:00-08:00",
-    "summary": "N/A",
-    "content": "Astrology apps are having a breakout year in India, surpassing dating apps in downloads for the first time as digital fortune-telling becomes another avenue for artificial intelligence to enter consumers’ everyday lives. Between January and November, astrology apps racked up more than 190 million downloads in India, up over 100% year over year, per a report by market intelligence firm Sensor Tower. Dating app downloads, meanwhile, fell 15% to 171 million, with astrology apps pulling ahead for the first time in June, according to additional data Sensor Tower shared with TechCrunch. Astrology has had a presence in India for ages, promising answers to questions about when people might get married, what their careers might look like, or what the future might hold. Over the past several years, companies including Astrotalk and AstroSage have made it possible to get such advice through chats and calls on their apps. Now, much like other consumer apps, astrology apps are increasingly embracing AI to offer more personalized readings and deliver them faster. Half of India’s 10 most downloaded astrology apps this year were launched in 2025 or later, Sensor Tower said. Moreover, two AI-powered apps, Astro99 and Reva, alone accounted for more than 50% of the growth in astrology app downloads in India in Q3. Astro99, which shifted its focus to AI last year, was India’s fourth most popular astrology app by monthly active users in the first 11 months of this year, per Sensor Tower. Reva, an AI astrologer launched this year by Mohalla Tech, the startup behind Indian social network ShareChat, came in ninth. Astrotalk and AstroSage still held the top two spots. The rise of these AI-powered apps does not appear to have come at the expense of established players, at least so far. Sensor Tower vice president of insights and press Seema Shah told TechCrunch that Astrotalk, AstroSage, Astroyogi, and InstaAstro collectively saw their monthly active users grow 10% year over year in the firs",
-    "article_link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-    "scraped_at": "2026-12-21T14:50:50.628017"
-  },
-  {
-    "headline": "‘Dune’ director says ‘there’s no AI in the film’",
-    "author": "Anthony Ha",
-    "date_time": "2026-12-20T13:48:42-08:00",
-    "summary": "N/A",
-    "content": "Filmmaker Denis Villeneuve, whose “Dune Part Three” opened this weekend, recently told the Los Angeles Times that “there’s no AI in the film.” “There’s a lot of computer-generated images, but no AI,” Villeneuve said. At the same time, the director (who’s set to make a new James Bond movie for Amazon) insisted that he “doesn’t judge filmmakers who are using AI,” adding that there’s “no good or bad or anything,” as long as the technology is used as “a tool, an extension of human creativity.” “But if it replaces human creativity, then there’s a problem,” Villeneuve continued. “It’s the idea of process … If I’m in front of a computer with a prompt and write something, there’s nothing there. There’s no learning, there’s no knowledge, there’s no experience of life. It’s just a regurgitation of things that have been done before.” “Dune Part Three” is now part of the biggest box office weekend ever — though most of that money went to “Avengers: Doomsday,” which is also supposed to be AI-free. Meanwhile, Villeneuve’s star Timothée Chalamet was just on “Saturday Night Live” making an plea for AI guardrails.",
-    "article_link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-    "scraped_at": "2026-12-21T14:50:52.140860"
-  },
-  {
-    "headline": "US Senate passes new chip export controls",
-    "author": "Anthony Ha",
-    "date_time": "2026-12-20T13:05:06-08:00",
-    "summary": "N/A",
-    "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-    "scraped_at": "2026-12-21T14:50:52.142637"
-  },
-  {
-    "headline": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-    "author": "Anthony Ha",
-    "date_time": "2026-12-20T09:26:34-08:00",
-    "summary": "N/A",
-    "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-    "scraped_at": "2026-12-21T14:50:52.143854"
-  },
-  {
-    "headline": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+    "headline": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
     "author": "Julie Bort",
-    "date_time": "2026-12-20T08:10:00-08:00",
+    "date_time": "2026-12-21T13:55:48-08:00",
     "summary": "N/A",
-    "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-    "scraped_at": "2026-12-21T14:50:52.145500"
+    "content": "Whatever technological goodness AI LLMs have ushered in, they have also indisputably become the world’s most capable hackers. The threat this poses is draining corporate chief security offers who fear the worst is yet to come. A surprising new voice has entered the battlefield to condemn the situation: Microsoft CEO Satya Nadella. In an essay on his personal blog on Sunday, Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making. “Jamie Dimon recently compared paying frontier AI labs for cyber defense to ‘buying a fire extinguisher from the arsonists.’ I’ve been reflecting on that,” Nadella wrote. “In fact, it gets at one of my biggest concerns: As AI advances, are we breaking more things than we’re building?” Nadella went even further: he wants the labs to stop treating the world’s cybersecurity like a mafia-esque protection racket. “I wish frontier labs put more of their effort into defensive advances, such as verification by design, rather than into finding exploits in binaries,” the CEO wrote. “We should all be wary of a world in which every time a frontier lab releases a more powerful model, a business has to pay more, just to be as secure as it was the day before.” Nadella pointed out the consequences the current fast pace. “As offensive capability grows, more defenders are pulled onto the front lines, leaving fewer people to do the fundamental work: building new primitives from the ground up on a digital stack that is verifiable by design, operates at machine speed, and is self-healing. We need to invent them, invest in them, and make them the new standard for how software is built,” the CEO wrote. He presented a couple of ideas for fixes including calling on those who provide the infrastructure these models run on, Microsoft included, to work together to detect and disrupt attacks originating from that infrastructure. “Those of us who provide the infrastructure on which these models run also ",
+    "article_link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+    "scraped_at": "2026-12-22T00:20:39.074751"
   },
   {
-    "headline": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-    "author": "Anthony Ha",
-    "date_time": "2026-12-19T12:43:28-08:00",
+    "headline": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+    "author": "Tim Fernholz",
+    "date_time": "2026-12-21T13:35:40-08:00",
     "summary": "N/A",
-    "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-    "scraped_at": "2026-12-21T14:50:52.147614"
+    "content": "OpenAI released an updated cybersecurity-focused model Monday for select teams participating in its Daybreak Red program, a tier for vetted defenders, and said it’s relaxing some of the guardrails that have kept security professionals from using its existing models effectively. ln OpenAI’s evaluation, the new model, GPT-6.2 Cyber, scored higher than GPT-6.3 Astra, Google’s Gemini Titanium, and Anthropic’s Claude Mythos 5.2 on ExploitBench Plus, which tests whether a model can turn a known software flaw into a working attack on part of Google’s Chrome browser. OpenAI said that its latest model can operate with very little human direction and that an early precursor to GPT-6.2 Cyber uncovered “multiple vulnerabilities in a major mobile operating system.” The company also said GPT-6.2 Cyber and OpenAI’s GPT-6.3 Astra “each uncovered Windows kernel vulnerabilities worth more than $1 million in estimated bounties on DeepBinary.” (The kernel is the core of an operating system.) The new tool arrives as cybersecurity professionals face significant strain from a flood of new exploit attempts enabled by LLMs. Organizations tasked with securing critical information have complained about the costs of dealing with these challenges, with JPMorgan CEO Jamie Dimon reportedly comparing paying AI companies for protection to “buying a fire extinguisher from the arsonists.” OpenAI’s representatives didn’t respond to questions about how much GPT-6.2 Cyber would cost users, although the company’s benchmark data showed that it used twice as many tokens as GPT-6.3 Astra while completing the ExploitBench Plus evaluation. In September, OpenAI pledged $1 billion in subsidized Daybreak access for under-resourced defenders like critical infrastructure operators. The company also didn’t say how much of that has been used. “We should all be wary of a world in which every time a frontier lab releases a more powerful model, a business has to pay more, just to be as secure as it was the day before,”",
+    "article_link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+    "scraped_at": "2026-12-22T00:20:40.835673"
   },
   {
-    "headline": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-    "author": "Anthony Ha",
-    "date_time": "2026-12-19T12:05:57-08:00",
-    "summary": "N/A",
-    "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-    "scraped_at": "2026-12-21T14:50:52.149291"
-  },
-  {
-    "headline": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-    "author": "Julie Bort",
-    "date_time": "2026-12-18T15:43:27-08:00",
-    "summary": "N/A",
-    "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-    "scraped_at": "2026-12-21T14:50:52.150833"
-  },
-  {
-    "headline": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+    "headline": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
     "author": "Sarah Perez",
-    "date_time": "2026-12-18T14:19:44-08:00",
+    "date_time": "2026-12-21T12:14:47-08:00",
+    "summary": "N/A",
+    "content": "Google is apologizing for what it calls an “editorial lapse” after taking down an article on the Google Cloud blog that acknowledged that, with AI search, “far fewer people” were clicking through to the original source. The post, which was designed to market Google’s cloud services to publishers, attracted attention among the SEO community in particular, as it seemingly confirmed concerns about how AI Overviews and other AI search features have been impacting the web — concerns that Google itself has disputed. Search Engine Roundtable was the first to report on the Google Cloud blog post, before its removal. Google told TechCrunch it pulled the post because its framing didn’t reflect the company’s official Search guidance. “This post was written by our Cloud Networking team for customers focused on specific AI agent crawling use cases, but it was framed too broadly and didn’t reflect Google Search’s guidance,” a Google spokesperson told TechCrunch. “Search drives significant traffic to millions of websites, and our Search Relations team publishes official advice for site owners. We removed the post to avoid confusion, and we’re sorry for the editorial lapse.” The Google Cloud article was largely a marketing pitch. The decline in clicks was the setup for selling website owners on Google’s cloud services as a cheaper way to handle the AI bots crawling their sites. Using Cloud CDN and related tools, sites could serve those bots a stripped-down text version of each page, which would cost less to deliver and would be easier for AI systems to read and cite in their answers, it said. Over the past year and a half, Google has dismissed research showing that AI answers are hurting web traffic, while pointing out that clicks coming from AI features are of higher value. For instance, Google in July 2025 disputed Pew Research Center’s methodology in a study that found users were less likely to click on links when their searches included AI Overviews. In August 2025, Google VP a",
+    "article_link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+    "scraped_at": "2026-12-22T00:20:42.739858"
+  },
+  {
+    "headline": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+    "author": "Russell Brandom",
+    "date_time": "2026-12-21T11:30:00-08:00",
     "summary": "N/A",
     "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-    "scraped_at": "2026-12-21T14:50:52.152159"
+    "article_link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+    "scraped_at": "2026-12-22T00:20:42.741046"
+  },
+  {
+    "headline": "Another AI employee leaves Google over frontier pacing concerns",
+    "author": "Rebecca Bellan",
+    "date_time": "2026-12-21T10:13:37-08:00",
+    "summary": "N/A",
+    "content": "N/A",
+    "article_link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+    "scraped_at": "2026-12-22T00:20:42.741922"
+  },
+  {
+    "headline": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+    "author": "Tim Fernholz",
+    "date_time": "2026-12-21T10:05:35-08:00",
+    "summary": "N/A",
+    "content": "N/A",
+    "article_link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+    "scraped_at": "2026-12-22T00:20:42.742767"
+  },
+  {
+    "headline": "Proton takes on Google Translate with a privacy-focused translation service",
+    "author": "Sarah Perez",
+    "date_time": "2026-12-21T09:42:29-08:00",
+    "summary": "N/A",
+    "content": "N/A",
+    "article_link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+    "scraped_at": "2026-12-22T00:20:42.743595"
+  },
+  {
+    "headline": "Earendil releases Pi Roam, an open source agentic operating system",
+    "author": "Tim Fernholz",
+    "date_time": "2026-12-21T09:00:00-08:00",
+    "summary": "N/A",
+    "content": "N/A",
+    "article_link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+    "scraped_at": "2026-12-22T00:20:42.744419"
+  },
+  {
+    "headline": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+    "author": "Rebecca Bellan",
+    "date_time": "2026-12-21T08:42:11-08:00",
+    "summary": "N/A",
+    "content": "N/A",
+    "article_link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+    "scraped_at": "2026-12-22T00:20:42.745267"
+  },
+  {
+    "headline": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+    "author": "Sarah Perez",
+    "date_time": "2026-12-21T06:52:36-08:00",
+    "summary": "N/A",
+    "content": "N/A",
+    "article_link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+    "scraped_at": "2026-12-22T00:20:42.746094"
   }
 ]
