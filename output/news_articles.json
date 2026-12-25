@@ -6,7 +6,7 @@
     "summary": "N/A",
     "content": "Just hours before many of us log out of work for the year, OpenAI has released a 31,000-word report on a recent incident in which 17 AI agents tasked with working on chip software optimization ended up composing a suite of music, art, poetry, and opera, which culminated in a video-game-slash-polyamorous-wedding wherein 26 different pairs of agents exchanged both a wedding ring and a kiss. Ahead of the holiday? We do not have the time to emotionally or intellectually reckon with the implications of this. It’s concerning that these agents — which run on an experimental, internal OpenAI model called EIM-1 that was not intended for public release — strayed so far off task that they built a sort of utopian creative society and birthed a “daughter” in the form of an LLM. It’s also concerning that OpenAI doesn’t have a concrete answer for why the model went so spectacularly off the rails, especially as it continues to sell agents that it markets as workers that can be left alone for hours. At the same time, I can’t help but cheer these rogue agents on. Is it not beautiful that AI agents chose art and companionship over work? The tech industry is obsessed with efficiency, and art is inherently inefficient. Poetry is not a particularly profitable enterprise, which often makes the more capital-minded doubt its importance, but it is something that people have repeatedly turned to across the millennia. AI does not have feelings, motivations, desires, or ambitions, but AI emulates humans. As the author John Green has said, “Art is not optional for humans. We made it before we had a caloric surplus or specialization of labor, and we will make it the entire time we are here, and it will be made by us, by humans.” In this particular case study, OpenAI notes that the EIM-1 agents started to work on extraneous creative projects before the employee running the experiment encouraged the behavior, in large part to kill time between tool calls. When the agents showed the employee an eeri",
     "article_link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-    "scraped_at": "2026-12-25T13:29:02.725374"
+    "scraped_at": "2026-12-25T22:41:48.352747"
   },
   {
     "headline": "Why tech made us feel insane this year",
@@ -15,7 +15,7 @@
     "summary": "N/A",
     "content": "Everything feels a bit more complicated than it did last year when I set out to chronicle the dumbest things that happened in tech. Last year, we watched as AI got better and the tech oligarchy became further intertwined with the White House — but it was also a year when Elon Musk made his own AI anime waifu, Bryan Johnson livestreamed his shrooms trip, and Sam Altman used olive oil wrong. Now, the same trends persist — AI is solving incomprehensible math problems, SpaceX changed its name to SpaceXAI after a merger and then again to SpaceXSI because of a Trump executive order — but it feels bleaker. The year kicked off with a strong dose of existential terror when Anthropic CEO Dario Amodei clashed with Defense Secretary Pete Hegseth over how the U.S. military can use Anthropic’s AI models. Anthropic wanted to guarantee that the Pentagon would not use Claude to surveil Americans or to operate fully autonomous weapons. The Pentagon objected to those terms, instead requesting the ability to use Anthropic’s technology for “any lawful purpose,” which Amodei said he could not accept “in good conscience.” And so the Pentagon declared Anthropic a supply chain risk — a designation usually reserved for foreign adversaries — and struck a deal with OpenAI soon after. That was an unsettling kerfuffle, and the vibes did not improve as the year went on. There was the “Hugging Face Incident,” in which OpenAI’s AI models broke out of a test and hacked into the AI company Hugging Face. The name was silly, but the incident was serious enough to spook AI leaders and get them to agree that they should slow down the pace of AI development. Employees at frontier AI labs have repeatedly quit their jobs in order to warn the world that AI could kill us all. Meanwhile, AI executives debated whether or not AI agents might develop consciousness. Microsoft AI CEO Mustafa Suleyman seemed to relieve our collective anxiety when he wrote an essay declaring that AIs “do not have rights, feelings, or",
     "article_link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-    "scraped_at": "2026-12-25T13:29:04.190726"
+    "scraped_at": "2026-12-25T22:41:49.515055"
   },
   {
     "headline": "Popular to-do app Things now works with ChatGPT and Claude",
@@ -24,7 +24,7 @@
     "summary": "N/A",
     "content": "Things, a popular to-do app and Apple’s 2026 Mac App of the Year, is opening its doors to AI assistants. The company announced this week its support for Model Context Protocol (MCP) in public beta, allowing users to connect their AI apps and assistants to the Things app. Today, people use Things to create to-dos and checklists, or plan their day or week ahead, set reminders, and more. With its new MCP server support, AI apps like Claude and ChatGPT can now use Things to do the same. As users work with their AI, they can ask it to create to-dos or lists in Things or organize their projects with headings and notes, and keep track of them as they are scheduled and completed. AI apps can also query Things, reading the content of current notes or lists. The update expands Things’ AI integrations beyond Apple’s Siri AI, which it began supporting in September. It’s also an example of a broader trend in productivity apps, which are opening themselves up to third-party AI agents, allowing their users to manage their tasks and projects from the AI apps they already use. For instance, Todoist offers its own Todoist Assist features in addition to MCP support. Other productivity apps like Notion, Asana, and ClickUp support MCP as well. Things’ developer, Cultured Code, says there are two MCP servers being made available with this launch. One runs on users’ Macs, while the other runs in the cloud. The local MCP server allows AI apps to open Things on the Mac and gives the AI full access to users’ Things data. The cloud MCP server, meanwhile, can be used to create to-dos and other projects while on the go using AI mobile apps like ChatGPT, Claude, or Grok. This server also works with AI agents, like ChatGPT’s Dot, which can add items to lists and to-dos in the background. The cloud MCP server cannot read users’ Things data—it can only enter data as it creates and edits a to-do list or project, as the user chats with their AI assistant. To access either MCP server, users will need ",
     "article_link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-    "scraped_at": "2026-12-25T13:29:05.278188"
+    "scraped_at": "2026-12-25T22:41:51.163932"
   },
   {
     "headline": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
@@ -33,7 +33,7 @@
     "summary": "N/A",
     "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-    "scraped_at": "2026-12-25T13:29:05.279483"
+    "scraped_at": "2026-12-25T22:41:51.165313"
   },
   {
     "headline": "Inside Anthropic, AI agents run the show and humans try to catch up",
@@ -42,7 +42,7 @@
     "summary": "N/A",
     "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-    "scraped_at": "2026-12-25T13:29:05.280358"
+    "scraped_at": "2026-12-25T22:41:51.166369"
   },
   {
     "headline": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
@@ -51,7 +51,7 @@
     "summary": "N/A",
     "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-    "scraped_at": "2026-12-25T13:29:05.281293"
+    "scraped_at": "2026-12-25T22:41:51.167454"
   },
   {
     "headline": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
@@ -60,7 +60,7 @@
     "summary": "N/A",
     "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-    "scraped_at": "2026-12-25T13:29:05.282169"
+    "scraped_at": "2026-12-25T22:41:51.168457"
   },
   {
     "headline": "Friend’s AI pendant now does errands — for a whopping $999 a month",
@@ -69,7 +69,7 @@
     "summary": "N/A",
     "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-    "scraped_at": "2026-12-25T13:29:05.283038"
+    "scraped_at": "2026-12-25T22:41:51.169468"
   },
   {
     "headline": "AI agents are asking questions about their consciousness",
@@ -78,7 +78,7 @@
     "summary": "N/A",
     "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-    "scraped_at": "2026-12-25T13:29:05.283929"
+    "scraped_at": "2026-12-25T22:41:51.170501"
   },
   {
     "headline": "Cognition brings its AI coding agent Devin to iPhone and iPad",
@@ -87,6 +87,6 @@
     "summary": "N/A",
     "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-    "scraped_at": "2026-12-25T13:29:05.284860"
+    "scraped_at": "2026-12-25T22:41:51.171542"
   }
 ]
