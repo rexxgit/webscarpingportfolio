@@ -1,30 +1,57 @@
 [
   {
+    "headline": "XPeng CEO says humanoid robots could become more profitable than its cars",
+    "author": "Kate Park",
+    "date_time": "2026-12-29T12:15:00-08:00",
+    "summary": "N/A",
+    "content": "Chinese electric vehicle maker XPeng is betting that humanoid robots will be bigger than its car business — and sooner than some might expect. XPeng founder and CEO He Xiaopeng told TechCrunch in an exclusive interview that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years. It’s an ambitious aim for the automaker as it enters the humanoid robotics market, a nascent industry that has become increasingly crowded with startups and larger companies, including Chinese rivals, that are already producing robots. XPeng plans to begin mass production of its IRON humanoid robot in January 2027. XPeng’s push into robotics isn’t a recent pivot. The company began investing in the field in 2018 and has developed several generations of robots, including quadruped and bipedal machines, He said. Over the past three to four years, XPeng has developed its autonomous driving technology alongside its physical AI architecture, which is shared by its vehicles and humanoid robots, the CEO told TechCrunch. While its experience in autonomous driving will give it an edge in humanoid robotics, the founder expects that relationship to reverse in the next few years as humanoid robotics advances. The two share underlying technologies, including vision-language-action (VLA) systems and computing infrastructure, although the data needed to train them differs, according to He. “Actually, 75% of the auto technologies can be used in humanoid robots,” including capabilities in navigation, obstacle avoidance, and AI computing, He told TechCrunch. Humanoid robots require a broader range of capabilities than cars, from walking and handling objects to interacting with people. Advances in robotics could eventually find their way back into XPeng’s vehicles, He added. When asked about XPeng’s in-house AI chips, He said the company develops chips tailored to the computing needs of vehicles and humanoid robots, an approach intende",
+    "article_link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+    "scraped_at": "2026-12-29T23:22:47.581711"
+  },
+  {
+    "headline": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+    "author": "Amanda Silberling\nMarina Temkin",
+    "date_time": "2026-12-29T08:05:00-08:00",
+    "summary": "N/A",
+    "content": "No company has capitalized on the AI revolution more dramatically than Nvidia. Its revenue, profitability, and cash reserves have skyrocketed since the introduction of ChatGPT over four years ago — and the many competitive generative AI services that have launched since. That’s why when Nvidia found itself embroiled in crisis at the end of 2026, the reverberations extended far beyond the company itself. Nvidia’s high-performance GPUs power the most influential technology companies in the world, but its ballooning fortunes have also supplied AI startups with hefty investments that accelerate the industry’s momentum. After news broke of CEO Jensen Huang’s affair with a woman who the U.S. government believes is a Chinese spy, Nvidia’s seemingly invincible stock took a nose dive, declining about 40% from its peak in October to the end of 2026. But even as Huang testified in Congress this month about potentially endangering U.S. national security, Nvidia still has about a $3.4 trillion market cap. Nvidia is among the busiest investors in the AI industry. According to PitchBook data, Nvidia participated in 139 investment deals in 2026, 67 venture capital deals in 2025, and 54 deals in 2024. Note that these investments exclude those made by its formal corporate VC fund, NVentures, which has also significantly increased its investment pace. (PitchBook says NVentures engaged in 30 deals in 2025, compared to just one in 2022.) We don’t know how Nvidia’s investment strategies might change in 2027, given the tumult the company now finds itself in. Nvidia was so wildly active as an investor in 2026 that it’s hard to imagine how it could outpace itself anyway, so it’s more likely the company will slow down, at least a little bit. During the brief period when Colette Kress was CEO of Nvidia, she said on a quarterly earnings call that Nvidia is “rigorously evaluating future investments, commitments, and guarantees.” In the past, the company had stated that the goal of its corporate",
+    "article_link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+    "scraped_at": "2026-12-29T23:22:48.907270"
+  },
+  {
+    "headline": "AI will get cheaper to use, and pricier to build, in 2027",
+    "author": "Rebecca Bellan",
+    "date_time": "2026-12-29T07:45:00-08:00",
+    "summary": "N/A",
+    "content": "Frontier labs and infrastructure providers are betting enormous amounts of capital on future demand for AI, yet increasingly capable open-weight models and more efficient inference could make intelligence itself increasingly cheap. The question in 2027 will be whether AI companies can keep growing usage without eroding the economics that justified their investments in the first place. We’re already seeing signs that the Jevons paradox that has underpinned the entire AI boom — the idea that as a resource (e.g., AI) gets cheaper and more efficient to use, it will drive increased consumption — is starting to lose steam since that usage bump isn’t leading to a corresponding revenue bump. Since the summer, token consumption has surged 89%, but overall token spending has remained flat, due in large part to the very affordability and efficiencies that investors thought would send token spending soaring. At the same time, the AI buildout is getting more expensive amid increased GPU prices, supply shortages, and rising interest rates from banks that are getting choosier about who they lend to. That could spell trouble for a host of neoclouds that have no other revenue to float their massive capital expenditures. With all that as the backdrop for 2026, let’s take a look at what to expect in 2027. In a recent report, JPMorgan analysts wrote: “Despite observed productivity benefits for most Enterprises, the discussion around quantifying the returns remains largely elusive in customer conversations at this time.” They cite several studies, including a November report from HFS and Rackspace that found only 58% of senior decision-makers reported productivity gains and 42% reported cost reductions, with only 21% reporting revenue growth. Businesses are beginning to question whether the marginal performance gains they get from AI deployments justify paying for the most expensive models. Prashanth Vijay, CEO and co-founder of GPU infrastructure company Flume Fabric, predicts a cooldo",
+    "article_link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+    "scraped_at": "2026-12-29T23:22:50.730313"
+  },
+  {
     "headline": "AI’s gift to workers in 2027 could be more security holes to patch",
     "author": "Connie Loizos",
     "date_time": "2026-12-28T14:30:28-08:00",
     "summary": "N/A",
-    "content": "The year started off awash in tech layoffs, including Amazon’s January announcement that it would cut about 16,000 corporate jobs. But looking back, the picture doesn’t scream job apocalypse, at least not yet. It’s true that plenty of jobs were cut. U.S. tech employers announced 178,450 job cuts through November, up 16%, according to Challenger, Gray & Christmas. But not all were pinned on AI. (At least, some companies appeared to grow savvier about not blaming it as anger over AI layoffs ballooned.) The clearest squeeze is on new programmers, The Wall Street Journal reports in a look back at 2026. Research from MIT and Microsoft found that tech companies using AI tools hired far fewer junior programmers. Senior hiring held up, though, particularly for people with more experience and education. Not every entry-level tech job suffered, either, per the same research, which found that hiring was unaffected in less coding-heavy roles like maintaining the servers and networks that keep websites running. Someone has to battle the bots, right? As for 2027, it could bring more opportunities in cybersecurity. As the Journal notes, nearly 19,000 security flaws have been identified so far this month alone, up from about 5,400 a year earlier, according to Epoch AI, a nonprofit research group that tracks AI trends. The surge isn’t just a December thing. The federal government’s National Vulnerability Database published records of more than 107,000 software flaws from January through November, more than double its total for all of 2025, and finding them is only the start, of course.  Security teams still have to decide which ones are urgent and fix them, while attackers use AI to move quickly, too. The result is so-called panic patching. While it’s depressing for the rest of us, who are right now nervous about everything from our online privacy to our bank accounts, the longer-range outlook for cybersecurity jobs is bright. In projections released in August, the Bureau of Labor S",
+    "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-    "scraped_at": "2026-12-29T14:51:15.546328"
+    "scraped_at": "2026-12-29T23:22:50.731755"
   },
   {
     "headline": "Can a word-guessing game keep AI under control?",
     "author": "Aditya Mehta",
     "date_time": "2026-12-28T13:27:00-08:00",
     "summary": "N/A",
-    "content": "When OpenAI released o1 in 2024, the model was noticeably better than GPT-4o at working through complex math and coding problems. Yet the two models looked identical by one measure OpenAI now wants to use to pace AI development. That measure, known as perplexity, tracks how well an AI model predicts what comes next in a passage of text. According to a preliminary analysis by the AI evaluation group METR, the base models behind GPT-4o and o1 finished their first stage of training with the exact same perplexity score, despite their marked difference in reasoning capabilities. It’s a baffling result, and just one of the odd blind spots that has emerged as researchers start to take the concept seriously as an AI safety tool. Since OpenAI chief scientist Jakub Pachocki proposed using it to pace AI development in November, perplexity has already become one of the most exciting and misunderstood ideas in AI safety. At its best, perplexity offers a way to accurately measure the capabilities of frontier AI models — and maybe limit them enough to keep humans in control. But as researchers explore how that might work in practice, they’re grappling with serious weaknesses in the measure itself. Under Pachocki’s proposal, AI companies could agree on shared limits based on perplexity, effectively binding them to a collective limit on the pace of research. It’s the kind of thing both OpenAI and Anthropic have been hoping for, as the companies look for a way to pace the frontier without giving up their own position at the cutting edge. Alongside the proposal, OpenAI released years of internal measurements. CEO Sam Altman called Pachocki’s post “the most important thing OpenAI has published in a while.” Less than two weeks later, Anthropic published its own figures. Taken together, the disclosures offer one of the most detailed looks yet at how quickly AI is advancing inside two of the world’s leading labs. But they also illustrate just how difficult it would be to get both companie",
+    "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-    "scraped_at": "2026-12-29T14:51:16.911320"
+    "scraped_at": "2026-12-29T23:22:50.732864"
   },
   {
     "headline": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
     "author": "Rebecca Bellan",
     "date_time": "2026-12-28T12:33:01-08:00",
     "summary": "N/A",
-    "content": "As AI giants move beyond their core businesses and increasingly “up the stack” into the apps and services built on top of their technology, many AI startup founders are building products they’re at least a little worried OpenAI or Anthropic could wipe out tomorrow. Those fears are valid, yet some of 2026’s most successful AI startups operated squarely in territory claimed by the companies building the most advanced AI models. As we head into 2027, the question for founders is less about how to stay out of the labs’ way and more about how to build a business that can thrive even if Anthropic jumps into their market. At TechCrunch Disrupt in October, Rob Toews, a partner at the venture capital firm Radical Ventures; Linda Tong, CEO of the website platform Webflow; and Michel Tricot, CEO and co-founder of the data company Airbyte, shared their perspectives on what makes an AI startup defensible, when to compete with the labs or partner with them, and why founders should continually disrupt their own businesses. Here are five lessons from that conversation. Competing with a big AI lab doesn’t have to be fatal for a startup. Toews admitted onstage that he passed on several investment opportunities because he overestimated the threat from OpenAI and has since seen startups take on the big labs and win. He pointed to coding companies such as Cursor (which SpaceX officially acquired in August), Cognition, and Factory. Coding is one of OpenAI’s and Anthropic’s biggest commercial priorities, yet these startups have succeeded. He also pointed to AI startup ElevenLabs, which Toews said “arguably has no right to be so successful” because it started building generative voice models at the same time as OpenAI. “But ElevenLabs just executed really well,” Toews said. “They recruited a top-tier team. They’re amazing at go-to-market, and now they’re a $20 billion juggernaut that’s the go-to for voice.” “I think if you have the right team and the right strategy, it’s absolutely possibl",
+    "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-    "scraped_at": "2026-12-29T14:51:18.687337"
+    "scraped_at": "2026-12-29T23:22:50.733957"
   },
   {
     "headline": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
@@ -33,7 +60,7 @@
     "summary": "N/A",
     "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-    "scraped_at": "2026-12-29T14:51:18.688357"
+    "scraped_at": "2026-12-29T23:22:50.735126"
   },
   {
     "headline": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
@@ -42,7 +69,7 @@
     "summary": "N/A",
     "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-    "scraped_at": "2026-12-29T14:51:18.689045"
+    "scraped_at": "2026-12-29T23:22:50.736204"
   },
   {
     "headline": "Asia-Pacific ends 2026 on high cyber alert",
@@ -51,7 +78,7 @@
     "summary": "N/A",
     "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-    "scraped_at": "2026-12-29T14:51:18.689687"
+    "scraped_at": "2026-12-29T23:22:50.737275"
   },
   {
     "headline": "North Korean crypto hacks are reportedly powered by AI and social engineering",
@@ -60,33 +87,6 @@
     "summary": "N/A",
     "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-    "scraped_at": "2026-12-29T14:51:18.690354"
-  },
-  {
-    "headline": "Study finds AI chatbots abandon safe medical advice when users push back",
-    "author": "Anthony Ha",
-    "date_time": "2026-12-26T10:25:12-08:00",
-    "summary": "N/A",
-    "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-    "scraped_at": "2026-12-29T14:51:18.690969"
-  },
-  {
-    "headline": "2026 was the year AI pace-quitting became a thing",
-    "author": "Rebecca Bellan",
-    "date_time": "2026-12-25T15:25:29-08:00",
-    "summary": "N/A",
-    "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-    "scraped_at": "2026-12-29T14:51:18.691582"
-  },
-  {
-    "headline": "In defense of OpenAI’s anti-capitalist poet AI agents",
-    "author": "Amanda Silberling",
-    "date_time": "2026-12-24T14:32:42-08:00",
-    "summary": "N/A",
-    "content": "N/A",
-    "article_link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-    "scraped_at": "2026-12-29T14:51:18.692196"
+    "scraped_at": "2026-12-29T23:22:50.738429"
   }
 ]
