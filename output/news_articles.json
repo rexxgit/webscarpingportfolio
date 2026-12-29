@@ -6,7 +6,7 @@
     "summary": "N/A",
     "content": "The year started off awash in tech layoffs, including Amazon’s January announcement that it would cut about 16,000 corporate jobs. But looking back, the picture doesn’t scream job apocalypse, at least not yet. It’s true that plenty of jobs were cut. U.S. tech employers announced 178,450 job cuts through November, up 16%, according to Challenger, Gray & Christmas. But not all were pinned on AI. (At least, some companies appeared to grow savvier about not blaming it as anger over AI layoffs ballooned.) The clearest squeeze is on new programmers, The Wall Street Journal reports in a look back at 2026. Research from MIT and Microsoft found that tech companies using AI tools hired far fewer junior programmers. Senior hiring held up, though, particularly for people with more experience and education. Not every entry-level tech job suffered, either, per the same research, which found that hiring was unaffected in less coding-heavy roles like maintaining the servers and networks that keep websites running. Someone has to battle the bots, right? As for 2027, it could bring more opportunities in cybersecurity. As the Journal notes, nearly 19,000 security flaws have been identified so far this month alone, up from about 5,400 a year earlier, according to Epoch AI, a nonprofit research group that tracks AI trends. The surge isn’t just a December thing. The federal government’s National Vulnerability Database published records of more than 107,000 software flaws from January through November, more than double its total for all of 2025, and finding them is only the start, of course.  Security teams still have to decide which ones are urgent and fix them, while attackers use AI to move quickly, too. The result is so-called panic patching. While it’s depressing for the rest of us, who are right now nervous about everything from our online privacy to our bank accounts, the longer-range outlook for cybersecurity jobs is bright. In projections released in August, the Bureau of Labor S",
     "article_link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-    "scraped_at": "2026-12-29T01:42:51.522048"
+    "scraped_at": "2026-12-29T14:51:15.546328"
   },
   {
     "headline": "Can a word-guessing game keep AI under control?",
@@ -15,7 +15,7 @@
     "summary": "N/A",
     "content": "When OpenAI released o1 in 2024, the model was noticeably better than GPT-4o at working through complex math and coding problems. Yet the two models looked identical by one measure OpenAI now wants to use to pace AI development. That measure, known as perplexity, tracks how well an AI model predicts what comes next in a passage of text. According to a preliminary analysis by the AI evaluation group METR, the base models behind GPT-4o and o1 finished their first stage of training with the exact same perplexity score, despite their marked difference in reasoning capabilities. It’s a baffling result, and just one of the odd blind spots that has emerged as researchers start to take the concept seriously as an AI safety tool. Since OpenAI chief scientist Jakub Pachocki proposed using it to pace AI development in November, perplexity has already become one of the most exciting and misunderstood ideas in AI safety. At its best, perplexity offers a way to accurately measure the capabilities of frontier AI models — and maybe limit them enough to keep humans in control. But as researchers explore how that might work in practice, they’re grappling with serious weaknesses in the measure itself. Under Pachocki’s proposal, AI companies could agree on shared limits based on perplexity, effectively binding them to a collective limit on the pace of research. It’s the kind of thing both OpenAI and Anthropic have been hoping for, as the companies look for a way to pace the frontier without giving up their own position at the cutting edge. Alongside the proposal, OpenAI released years of internal measurements. CEO Sam Altman called Pachocki’s post “the most important thing OpenAI has published in a while.” Less than two weeks later, Anthropic published its own figures. Taken together, the disclosures offer one of the most detailed looks yet at how quickly AI is advancing inside two of the world’s leading labs. But they also illustrate just how difficult it would be to get both companie",
     "article_link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-    "scraped_at": "2026-12-29T01:42:53.417740"
+    "scraped_at": "2026-12-29T14:51:16.911320"
   },
   {
     "headline": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
@@ -24,7 +24,7 @@
     "summary": "N/A",
     "content": "As AI giants move beyond their core businesses and increasingly “up the stack” into the apps and services built on top of their technology, many AI startup founders are building products they’re at least a little worried OpenAI or Anthropic could wipe out tomorrow. Those fears are valid, yet some of 2026’s most successful AI startups operated squarely in territory claimed by the companies building the most advanced AI models. As we head into 2027, the question for founders is less about how to stay out of the labs’ way and more about how to build a business that can thrive even if Anthropic jumps into their market. At TechCrunch Disrupt in October, Rob Toews, a partner at the venture capital firm Radical Ventures; Linda Tong, CEO of the website platform Webflow; and Michel Tricot, CEO and co-founder of the data company Airbyte, shared their perspectives on what makes an AI startup defensible, when to compete with the labs or partner with them, and why founders should continually disrupt their own businesses. Here are five lessons from that conversation. Competing with a big AI lab doesn’t have to be fatal for a startup. Toews admitted onstage that he passed on several investment opportunities because he overestimated the threat from OpenAI and has since seen startups take on the big labs and win. He pointed to coding companies such as Cursor (which SpaceX officially acquired in August), Cognition, and Factory. Coding is one of OpenAI’s and Anthropic’s biggest commercial priorities, yet these startups have succeeded. He also pointed to AI startup ElevenLabs, which Toews said “arguably has no right to be so successful” because it started building generative voice models at the same time as OpenAI. “But ElevenLabs just executed really well,” Toews said. “They recruited a top-tier team. They’re amazing at go-to-market, and now they’re a $20 billion juggernaut that’s the go-to for voice.” “I think if you have the right team and the right strategy, it’s absolutely possibl",
     "article_link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-    "scraped_at": "2026-12-29T01:42:54.893717"
+    "scraped_at": "2026-12-29T14:51:18.687337"
   },
   {
     "headline": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
@@ -33,7 +33,7 @@
     "summary": "N/A",
     "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-    "scraped_at": "2026-12-29T01:42:54.894877"
+    "scraped_at": "2026-12-29T14:51:18.688357"
   },
   {
     "headline": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
@@ -42,7 +42,7 @@
     "summary": "N/A",
     "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-    "scraped_at": "2026-12-29T01:42:54.895741"
+    "scraped_at": "2026-12-29T14:51:18.689045"
   },
   {
     "headline": "Asia-Pacific ends 2026 on high cyber alert",
@@ -51,7 +51,7 @@
     "summary": "N/A",
     "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-    "scraped_at": "2026-12-29T01:42:54.896506"
+    "scraped_at": "2026-12-29T14:51:18.689687"
   },
   {
     "headline": "North Korean crypto hacks are reportedly powered by AI and social engineering",
@@ -60,7 +60,7 @@
     "summary": "N/A",
     "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-    "scraped_at": "2026-12-29T01:42:54.897332"
+    "scraped_at": "2026-12-29T14:51:18.690354"
   },
   {
     "headline": "Study finds AI chatbots abandon safe medical advice when users push back",
@@ -69,7 +69,7 @@
     "summary": "N/A",
     "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-    "scraped_at": "2026-12-29T01:42:54.898104"
+    "scraped_at": "2026-12-29T14:51:18.690969"
   },
   {
     "headline": "2026 was the year AI pace-quitting became a thing",
@@ -78,7 +78,7 @@
     "summary": "N/A",
     "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-    "scraped_at": "2026-12-29T01:42:54.898872"
+    "scraped_at": "2026-12-29T14:51:18.691582"
   },
   {
     "headline": "In defense of OpenAI’s anti-capitalist poet AI agents",
@@ -87,6 +87,6 @@
     "summary": "N/A",
     "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-    "scraped_at": "2026-12-29T01:42:54.899678"
+    "scraped_at": "2026-12-29T14:51:18.692196"
   }
 ]
