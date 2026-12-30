@@ -1,402 +1,402 @@
 [
   {
-    "job_title": "Director of Government Affairs",
-    "company": "New",
-    "location": "Washington, DC, USA",
+    "job_title": "Senior Manager, Policy Communications",
+    "company": "American Society for the Prevention of Cruelty to Animals",
+    "location": "Washington, USA",
     "salary": "Not Listed",
-    "posted_time": "2 hours ago",
-    "is_new": true,
-    "job_url": null,
-    "scraped_at": "2026-12-23T18:36:01.691665"
-  },
-  {
-    "job_title": "Special Assistant - Staff Assistant",
-    "company": "New",
-    "location": "Washington, DC",
-    "salary": "Not Listed",
-    "posted_time": "21 hours ago",
-    "is_new": true,
-    "job_url": null,
-    "scraped_at": "2026-12-23T18:36:01.691918"
-  },
-  {
-    "job_title": "Communications Press Manager",
-    "company": "New",
-    "location": "Washington, DC, USA",
-    "salary": "Not Listed",
-    "posted_time": "a day ago",
-    "is_new": true,
-    "job_url": null,
-    "scraped_at": "2026-12-23T18:36:01.692151"
-  },
-  {
-    "job_title": "Senior Operations Specialist",
-    "company": "U.S.-China Economics and Security Review Commission",
-    "location": "Washington, DC, USA",
-    "salary": "Not Listed",
-    "posted_time": "Dec 22, 2026",
+    "posted_time": "Dec 29, 2026",
     "is_new": false,
     "job_url": null,
-    "scraped_at": "2026-12-23T18:36:01.692422"
-  },
-  {
-    "job_title": "Policy Analyst for the Economics and Trade Team",
-    "company": "U.S.-China Economics and Security Review Commission",
-    "location": "Washington, DC, USA",
-    "salary": "Not Listed",
-    "posted_time": "Dec 22, 2026",
-    "is_new": false,
-    "job_url": null,
-    "scraped_at": "2026-12-23T18:36:01.692675"
-  },
-  {
-    "job_title": "Government Relations Assistant",
-    "company": "U.S. Global Leadership Coalition",
-    "location": "Washington, DC, USA",
-    "salary": "Not Listed",
-    "posted_time": "Dec 21, 2026",
-    "is_new": false,
-    "job_url": null,
-    "scraped_at": "2026-12-23T18:36:01.692924"
-  },
-  {
-    "job_title": "Deputy Director of Government Relations",
-    "company": "U.S. Global Leadership Coalition",
-    "location": "Washington, DC, USA",
-    "salary": "Not Listed",
-    "posted_time": "Dec 21, 2026",
-    "is_new": false,
-    "job_url": null,
-    "scraped_at": "2026-12-23T18:36:01.693170"
-  },
-  {
-    "job_title": "Campaign Manager",
-    "company": "Washington D.C., DC, USA",
-    "location": "Washington D.C., DC, USA",
-    "salary": "Not Listed",
-    "posted_time": "Dec 21, 2026",
-    "is_new": false,
-    "job_url": null,
-    "scraped_at": "2026-12-23T18:36:01.693486"
+    "scraped_at": "2026-12-30T18:58:37.789690"
   },
   {
     "job_title": "Director of Advocacy and Public Policy",
     "company": "Lewy Body Dementia Association",
     "location": "Washington, DC, USA",
     "salary": "Not Listed",
-    "posted_time": "Dec 21, 2026",
+    "posted_time": "Dec 29, 2026",
     "is_new": false,
     "job_url": null,
-    "scraped_at": "2026-12-23T18:36:01.693734"
+    "scraped_at": "2026-12-30T18:58:37.789824"
   },
   {
-    "job_title": "Vice President, International Tax Policy",
-    "company": "National Foreign Trade Council",
+    "job_title": "Strategy & Operations Manager",
+    "company": "Impact Research",
     "location": "Washington, DC, USA",
     "salary": "Not Listed",
-    "posted_time": "Dec 21, 2026",
+    "posted_time": "Dec 29, 2026",
     "is_new": false,
     "job_url": null,
-    "scraped_at": "2026-12-23T18:36:01.693979"
+    "scraped_at": "2026-12-30T18:58:37.789939"
   },
   {
-    "job_title": "Legislative Assistant",
+    "job_title": "(Senior) Data Engineer",
+    "company": "Impact Research",
+    "location": "Washington, DC, USA",
+    "salary": "Not Listed",
+    "posted_time": "Dec 29, 2026",
+    "is_new": false,
+    "job_url": null,
+    "scraped_at": "2026-12-30T18:58:37.790054"
+  },
+  {
+    "job_title": "Senior Litigation Attorney / Fellowship Supervisor",
+    "company": "Lichten & Liss-Riordan, P.C.",
+    "location": "Washington, DC, USA",
+    "salary": "Not Listed",
+    "posted_time": "Dec 28, 2026",
+    "is_new": false,
+    "job_url": null,
+    "scraped_at": "2026-12-30T18:58:37.790166"
+  },
+  {
+    "job_title": "Legislative Associate",
+    "company": "Committee for a Responsible Federal Budget",
+    "location": "Washington, DC, USA",
+    "salary": "Not Listed",
+    "posted_time": "Dec 23, 2026",
+    "is_new": false,
+    "job_url": null,
+    "scraped_at": "2026-12-30T18:58:37.790276"
+  },
+  {
+    "job_title": "Biosecurity Public Policy Lead",
     "company": "New",
     "location": "Washington, DC, USA",
     "salary": "Not Listed",
-    "posted_time": "2 hours ago",
+    "posted_time": "an hour ago",
     "is_new": true,
     "job_url": null,
-    "scraped_at": "2026-12-23T18:36:01.694204"
+    "scraped_at": "2026-12-30T18:58:37.790379"
   },
   {
-    "job_title": "Legislative Assistant",
+    "job_title": "Government Relations",
     "company": "New",
     "location": "Washington, District of Columbia, United States",
     "salary": "Not Listed",
-    "posted_time": "2 hours ago",
+    "posted_time": "5 hours ago",
     "is_new": true,
     "job_url": null,
-    "scraped_at": "2026-12-23T18:36:01.694446"
+    "scraped_at": "2026-12-30T18:58:37.790475"
   },
   {
-    "job_title": "Energy Freedom Lobbyist",
+    "job_title": "Federal Affairs Director",
+    "company": "New",
+    "location": "Washington, DC, US",
+    "salary": "Not Listed",
+    "posted_time": "5 hours ago",
+    "is_new": true,
+    "job_url": null,
+    "scraped_at": "2026-12-30T18:58:37.790566"
+  },
+  {
+    "job_title": "Director of Government Relations",
     "company": "New",
     "location": "Washington, DC",
     "salary": "Not Listed",
-    "posted_time": "2 hours ago",
+    "posted_time": "5 hours ago",
     "is_new": true,
     "job_url": null,
-    "scraped_at": "2026-12-23T18:36:01.694672"
+    "scraped_at": "2026-12-30T18:58:37.790665"
   },
   {
-    "job_title": "Federal Legislative Intern",
+    "job_title": "Government Affairs Intern",
+    "company": "New",
+    "location": "Washington, DC (Remote)",
+    "salary": "Not Listed",
+    "posted_time": "5 hours ago",
+    "is_new": true,
+    "job_url": null,
+    "scraped_at": "2026-12-30T18:58:37.790756"
+  },
+  {
+    "job_title": "Government Affairs or Communications Intern (Spring 2027)",
+    "company": "New",
+    "location": "Washington, DC",
+    "salary": "Not Listed",
+    "posted_time": "5 hours ago",
+    "is_new": true,
+    "job_url": null,
+    "scraped_at": "2026-12-30T18:58:37.790848"
+  },
+  {
+    "job_title": "Senior Governmental Affairs Advisor",
+    "company": "New",
+    "location": "Washington, DC",
+    "salary": "Not Listed",
+    "posted_time": "5 hours ago",
+    "is_new": true,
+    "job_url": null,
+    "scraped_at": "2026-12-30T18:58:37.790939"
+  },
+  {
+    "job_title": "Senior Legislative Assistant",
+    "company": "New",
+    "location": "Washington, DC, USA",
+    "salary": "Not Listed",
+    "posted_time": "5 hours ago",
+    "is_new": true,
+    "job_url": null,
+    "scraped_at": "2026-12-30T18:58:37.791031"
+  },
+  {
+    "job_title": "Judiciary Legislative Assistant/Counsel",
+    "company": "New",
+    "location": "Washington, DC, USA",
+    "salary": "Not Listed",
+    "posted_time": "5 hours ago",
+    "is_new": true,
+    "job_url": null,
+    "scraped_at": "2026-12-30T18:58:37.791122"
+  },
+  {
+    "job_title": "Legislative Correspondent",
+    "company": "New",
+    "location": "Washington, DC, USA",
+    "salary": "Not Listed",
+    "posted_time": "5 hours ago",
+    "is_new": true,
+    "job_url": null,
+    "scraped_at": "2026-12-30T18:58:37.791214"
+  },
+  {
+    "job_title": "Government Affairs Director",
+    "company": "New",
+    "location": "Washington, DC, US",
+    "salary": "Not Listed",
+    "posted_time": "5 hours ago",
+    "is_new": true,
+    "job_url": null,
+    "scraped_at": "2026-12-30T18:58:37.791304"
+  },
+  {
+    "job_title": "Government Affairs Manager",
+    "company": "New",
+    "location": "Washington D.C., District of Columbia, United States",
+    "salary": "Not Listed",
+    "posted_time": "5 hours ago",
+    "is_new": true,
+    "job_url": null,
+    "scraped_at": "2026-12-30T18:58:37.791395"
+  },
+  {
+    "job_title": "Government Affairs Intern",
     "company": "New",
     "location": "Washington, District of Columbia, United States",
     "salary": "Not Listed",
     "posted_time": "5 hours ago",
     "is_new": true,
     "job_url": null,
-    "scraped_at": "2026-12-23T18:36:01.694888"
+    "scraped_at": "2026-12-30T18:58:37.791485"
   },
   {
-    "job_title": "Director, Federal Government Affairs & Trade Association Engagement",
+    "job_title": "Senior Director, Federal Government Affairs",
     "company": "New",
     "location": "Washington, District of Columbia, United States",
     "salary": "Not Listed",
     "posted_time": "5 hours ago",
     "is_new": true,
     "job_url": null,
-    "scraped_at": "2026-12-23T18:36:01.695097"
+    "scraped_at": "2026-12-30T18:58:37.791575"
   },
   {
-    "job_title": "Senior Vice President, Government Affairs",
-    "company": "New",
-    "location": "Washington, District of Columbia, United States",
-    "salary": "Not Listed",
-    "posted_time": "5 hours ago",
-    "is_new": true,
-    "job_url": null,
-    "scraped_at": "2026-12-23T18:36:01.695322"
-  },
-  {
-    "job_title": "Head of Federal Government Affairs",
-    "company": "New",
-    "location": "Washington, District of Columbia, United States",
-    "salary": "Not Listed",
-    "posted_time": "5 hours ago",
-    "is_new": true,
-    "job_url": null,
-    "scraped_at": "2026-12-23T18:36:01.695533"
-  },
-  {
-    "job_title": "Head of Government Affairs",
-    "company": "New",
+    "job_title": "General Counsel",
+    "company": "Republican United States Senator",
     "location": "Washington",
     "salary": "Not Listed",
-    "posted_time": "5 hours ago",
-    "is_new": true,
-    "job_url": null,
-    "scraped_at": "2026-12-23T18:36:01.695743"
-  },
-  {
-    "job_title": "Government Affairs Spring Internship",
-    "company": "New",
-    "location": "Washington, District of Columbia, United States",
-    "salary": "Not Listed",
-    "posted_time": "5 hours ago",
-    "is_new": true,
-    "job_url": null,
-    "scraped_at": "2026-12-23T18:36:01.695953"
-  },
-  {
-    "job_title": "Director of Government Affairs / Government Affairs Lead",
-    "company": "New",
-    "location": "Washington, District of Columbia, United States",
-    "salary": "Not Listed",
-    "posted_time": "5 hours ago",
-    "is_new": true,
-    "job_url": null,
-    "scraped_at": "2026-12-23T18:36:01.696163"
-  },
-  {
-    "job_title": "Supervisory Public Affairs Specialist",
-    "company": "Washington, DC",
-    "location": "Washington, DC",
-    "salary": "Not Listed",
-    "posted_time": "Dec 2, 2026",
+    "posted_time": "Dec 1, 2026",
     "is_new": false,
     "job_url": null,
-    "scraped_at": "2026-12-23T18:36:05.131834"
+    "scraped_at": "2026-12-30T18:58:41.563341"
   },
   {
-    "job_title": "Public Policy Manager",
-    "company": "Washington, DC",
-    "location": "Washington, DC",
-    "salary": "Not Listed",
-    "posted_time": "Dec 2, 2026",
-    "is_new": false,
-    "job_url": null,
-    "scraped_at": "2026-12-23T18:36:05.132138"
-  },
-  {
-    "job_title": "Principal, State and Local Government Consulting",
-    "company": "Attain Partners",
-    "location": "Lean, VA",
-    "salary": "Not Listed",
-    "posted_time": "Dec 2, 2026",
-    "is_new": false,
-    "job_url": null,
-    "scraped_at": "2026-12-23T18:36:05.132703"
-  },
-  {
-    "job_title": "Deputy Director, Economic Development",
-    "company": "RevUp HR",
-    "location": "Rockville, MD",
-    "salary": "Not Listed",
-    "posted_time": "Dec 2, 2026",
-    "is_new": false,
-    "job_url": null,
-    "scraped_at": "2026-12-23T18:36:05.133027"
-  },
-  {
-    "job_title": "Supervisory Intelligence Research Specialist (TERM)",
-    "company": "Office of the Secretary",
-    "location": "Washington, District of Columbia, United States",
-    "salary": "Not Listed",
-    "posted_time": "Dec 2, 2026",
-    "is_new": false,
-    "job_url": null,
-    "scraped_at": "2026-12-23T18:36:05.133305"
-  },
-  {
-    "job_title": "Policy Analyst Intern - Washington D.C.",
-    "company": "Clark Hill Public Strategies",
-    "location": "Washington, District of Columbia, United States",
-    "salary": "Not Listed",
-    "posted_time": "Dec 2, 2026",
-    "is_new": false,
-    "job_url": null,
-    "scraped_at": "2026-12-23T18:36:05.133561"
-  },
-  {
-    "job_title": "Intelligence Research Specialist",
-    "company": "Treasury, Financial Crimes Enforcement Network",
-    "location": "N/A",
-    "salary": "Not Listed",
-    "posted_time": "Dec 2, 2026",
-    "is_new": false,
-    "job_url": null,
-    "scraped_at": "2026-12-23T18:36:05.134022"
-  },
-  {
-    "job_title": "Federal Financial Policy Senior Consultant",
-    "company": "Guidehouse",
-    "location": "Washington, District of Columbia, United States",
-    "salary": "Not Listed",
-    "posted_time": "Dec 2, 2026",
-    "is_new": false,
-    "job_url": null,
-    "scraped_at": "2026-12-23T18:36:05.134291"
-  },
-  {
-    "job_title": "SUPERVISORY PUBLIC AFFAIRS SPECIALIST",
-    "company": "Air Force District of Washington",
-    "location": "Air Force District of Washington",
-    "salary": "Not Listed",
-    "posted_time": "Dec 2, 2026",
-    "is_new": false,
-    "job_url": null,
-    "scraped_at": "2026-12-23T18:36:05.134531"
-  },
-  {
-    "job_title": "Public Affairs Specialist IS-1035-09",
-    "company": "Washington, District of Columbia, United States",
-    "location": "Washington, District of Columbia, United States",
-    "salary": "Not Listed",
-    "posted_time": "Dec 2, 2026",
-    "is_new": false,
-    "job_url": null,
-    "scraped_at": "2026-12-23T18:36:05.134819"
-  },
-  {
-    "job_title": "Public Affairs Specialist",
-    "company": "Washington, District of Columbia, United States",
-    "location": "Washington, District of Columbia, United States",
-    "salary": "Not Listed",
-    "posted_time": "Dec 2, 2026",
-    "is_new": false,
-    "job_url": null,
-    "scraped_at": "2026-12-23T18:36:05.135123"
-  },
-  {
-    "job_title": "Public Affairs Specialist (Remote)",
-    "company": "Maryland or District of Columbia",
-    "location": "N/A",
-    "salary": "Not Listed",
-    "posted_time": "Dec 2, 2026",
-    "is_new": false,
-    "job_url": null,
-    "scraped_at": "2026-12-23T18:36:05.135489"
-  },
-  {
-    "job_title": "Commerce, Manufacturing, and Trade Subcommittee Counsel",
-    "company": "House Energy and Commerce Committee",
+    "job_title": "Director of Data Center and Energy Policy",
+    "company": "Chamber of Progress",
     "location": "Washington, DC, USA",
     "salary": "Not Listed",
-    "posted_time": "Dec 2, 2026",
+    "posted_time": "Dec 1, 2026",
     "is_new": false,
     "job_url": null,
-    "scraped_at": "2026-12-23T18:36:05.135735"
-  },
-  {
-    "job_title": "Grassroots Advocacy Manager",
-    "company": "Washington, DC (Hybrid)",
-    "location": "Washington, DC (Hybrid)",
-    "salary": "Not Listed",
-    "posted_time": "Dec 2, 2026",
-    "is_new": false,
-    "job_url": null,
-    "scraped_at": "2026-12-23T18:36:05.136024"
-  },
-  {
-    "job_title": "Supervisory Public Affairs Specialist",
-    "company": "Washington, District of Columbia, United States",
-    "location": "Washington, District of Columbia, United States",
-    "salary": "Not Listed",
-    "posted_time": "Dec 2, 2026",
-    "is_new": false,
-    "job_url": null,
-    "scraped_at": "2026-12-23T18:36:05.136321"
-  },
-  {
-    "job_title": "Director, Chinese Technology and Economics / Trustee Chair",
-    "company": "Center for Strategic and International Studies",
-    "location": "Washington, District of Columbia, United States",
-    "salary": "Not Listed",
-    "posted_time": "Dec 2, 2026",
-    "is_new": false,
-    "job_url": null,
-    "scraped_at": "2026-12-23T18:36:05.136573"
-  },
-  {
-    "job_title": "Director, Public Relations",
-    "company": "American Clean Power Association",
-    "location": "Washington, District of Columbia, United States",
-    "salary": "Not Listed",
-    "posted_time": "Dec 2, 2026",
-    "is_new": false,
-    "job_url": null,
-    "scraped_at": "2026-12-23T18:36:05.136829"
-  },
-  {
-    "job_title": "Federal Government Relations Director",
-    "company": "American Flood Coalition",
-    "location": "Washington, DC, USA",
-    "salary": "Not Listed",
-    "posted_time": "Nov 4, 2026",
-    "is_new": false,
-    "job_url": null,
-    "scraped_at": "2026-12-23T18:36:05.137078"
+    "scraped_at": "2026-12-30T18:58:41.563464"
   },
   {
     "job_title": "Legislative Director",
-    "company": "Representative Brad Lander (NY10)",
+    "company": "U.S. Senator Bernie Sanders (I-VT)",
     "location": "Washington, DC, USA",
     "salary": "Not Listed",
-    "posted_time": "Nov 24, 2026",
+    "posted_time": "Dec 4, 2026",
     "is_new": false,
     "job_url": null,
-    "scraped_at": "2026-12-23T18:36:05.137342"
+    "scraped_at": "2026-12-30T18:58:41.563578"
   },
   {
-    "job_title": "Vice President/Senior Vice President, Government Relations and External Engagement",
-    "company": "Israel Policy Forum",
+    "job_title": "Legislative Director",
+    "company": "Washington, DC, USA",
     "location": "Washington, DC, USA",
     "salary": "Not Listed",
-    "posted_time": "Nov 24, 2026",
+    "posted_time": "Dec 4, 2026",
     "is_new": false,
     "job_url": null,
-    "scraped_at": "2026-12-23T18:36:05.137590"
+    "scraped_at": "2026-12-30T18:58:41.563723"
+  },
+  {
+    "job_title": "Legislative Director",
+    "company": "Washington, District of Columbia, United States",
+    "location": "Washington, District of Columbia, United States",
+    "salary": "Not Listed",
+    "posted_time": "Dec 4, 2026",
+    "is_new": false,
+    "job_url": null,
+    "scraped_at": "2026-12-30T18:58:41.563856"
+  },
+  {
+    "job_title": "Legislative Director",
+    "company": "Washington, DC, USA",
+    "location": "Washington, DC, USA",
+    "salary": "Not Listed",
+    "posted_time": "Dec 4, 2026",
+    "is_new": false,
+    "job_url": null,
+    "scraped_at": "2026-12-30T18:58:41.563985"
+  },
+  {
+    "job_title": "Legislative Assistant",
+    "company": "Washington, DC, USA",
+    "location": "Washington, DC, USA",
+    "salary": "Not Listed",
+    "posted_time": "Dec 4, 2026",
+    "is_new": false,
+    "job_url": null,
+    "scraped_at": "2026-12-30T18:58:41.564112"
+  },
+  {
+    "job_title": "Legislative Assistant",
+    "company": "Washington, DC, USA",
+    "location": "Washington, DC, USA",
+    "salary": "Not Listed",
+    "posted_time": "Dec 4, 2026",
+    "is_new": false,
+    "job_url": null,
+    "scraped_at": "2026-12-30T18:58:41.564237"
+  },
+  {
+    "job_title": "Legislative Director",
+    "company": "Washington, DC, USA",
+    "location": "Washington, DC, USA",
+    "salary": "Not Listed",
+    "posted_time": "Dec 4, 2026",
+    "is_new": false,
+    "job_url": null,
+    "scraped_at": "2026-12-30T18:58:41.564361"
+  },
+  {
+    "job_title": "Legislative Assistant",
+    "company": "Washington, DC, USA",
+    "location": "Washington, DC, USA",
+    "salary": "Not Listed",
+    "posted_time": "Dec 4, 2026",
+    "is_new": false,
+    "job_url": null,
+    "scraped_at": "2026-12-30T18:58:41.564488"
+  },
+  {
+    "job_title": "Legislative Correspondent",
+    "company": "Washington, DC, USA",
+    "location": "Washington, DC, USA",
+    "salary": "Not Listed",
+    "posted_time": "Dec 4, 2026",
+    "is_new": false,
+    "job_url": null,
+    "scraped_at": "2026-12-30T18:58:41.564612"
+  },
+  {
+    "job_title": "Lobbyist",
+    "company": "Washington, District of Columbia, United States",
+    "location": "Washington, District of Columbia, United States",
+    "salary": "Not Listed",
+    "posted_time": "Dec 4, 2026",
+    "is_new": false,
+    "job_url": null,
+    "scraped_at": "2026-12-30T18:58:41.564743"
+  },
+  {
+    "job_title": "State & Local Government Affairs Director",
+    "company": "Washington, DC, USA",
+    "location": "Washington, DC, USA",
+    "salary": "Not Listed",
+    "posted_time": "Dec 4, 2026",
+    "is_new": false,
+    "job_url": null,
+    "scraped_at": "2026-12-30T18:58:41.564866"
+  },
+  {
+    "job_title": "Global Affairs Intern Summer 2027",
+    "company": "Washington, District of Columbia, United States",
+    "location": "Washington, District of Columbia, United States",
+    "salary": "Not Listed",
+    "posted_time": "Dec 4, 2026",
+    "is_new": false,
+    "job_url": null,
+    "scraped_at": "2026-12-30T18:58:41.564989"
+  },
+  {
+    "job_title": "Director, Public Policy & Regulatory Affairs",
+    "company": "Washington, DC",
+    "location": "Washington, DC",
+    "salary": "Not Listed",
+    "posted_time": "Dec 4, 2026",
+    "is_new": false,
+    "job_url": null,
+    "scraped_at": "2026-12-30T18:58:41.565113"
+  },
+  {
+    "job_title": "Director, Federal Government Affairs",
+    "company": "Washington, DC",
+    "location": "Washington, DC",
+    "salary": "Not Listed",
+    "posted_time": "Dec 4, 2026",
+    "is_new": false,
+    "job_url": null,
+    "scraped_at": "2026-12-30T18:58:41.565236"
+  },
+  {
+    "job_title": "Policy & Advocacy Intern - Summer 2027",
+    "company": "Arlington, VA",
+    "location": "Arlington, VA",
+    "salary": "Not Listed",
+    "posted_time": "Dec 4, 2026",
+    "is_new": false,
+    "job_url": null,
+    "scraped_at": "2026-12-30T18:58:41.565556"
+  },
+  {
+    "job_title": "Senior Manager, Federal Affairs",
+    "company": "Washington, DC",
+    "location": "Washington, DC",
+    "salary": "Not Listed",
+    "posted_time": "Dec 4, 2026",
+    "is_new": false,
+    "job_url": null,
+    "scraped_at": "2026-12-30T18:58:41.565703"
+  },
+  {
+    "job_title": "Vice President, Global Public Affairs",
+    "company": "Washington, DC",
+    "location": "Washington, DC",
+    "salary": "Not Listed",
+    "posted_time": "Dec 4, 2026",
+    "is_new": false,
+    "job_url": null,
+    "scraped_at": "2026-12-30T18:58:41.565834"
+  },
+  {
+    "job_title": "Government Relations Research Intern",
+    "company": "Washington, DC",
+    "location": "Washington, DC",
+    "salary": "Not Listed",
+    "posted_time": "Dec 4, 2026",
+    "is_new": false,
+    "job_url": null,
+    "scraped_at": "2026-12-30T18:58:41.565963"
   }
 ]
