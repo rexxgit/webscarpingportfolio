@@ -6,7 +6,7 @@
     "summary": "N/A",
     "content": "AI might actually be coming up with new ideas now. As a new New York Times piece notes, OpenAI turned its AI agents loose this fall to go hunting for breakthroughs in math and computer science. Using a blend of the two that’s now being called “tensor geometry,” they cracked the Riemann hypothesis, often described as the biggest unsolved problem in math. The method grew out of the AI’s work on a problem about the logic circuits inside computer chips. It then applied much the same technique to a major algebra problem and, finally, to the Riemann hypothesis. (They weren’t first; an Anthropic researcher announced a proof three weeks earlier, taking a very different route with the company’s Claude software, and there’s been some verbal sparring over who can take credit for what. Adding to the drama, on the same day as that announcement, a proof by Stanford researcher Alessandro Masullo appeared that a professor there described as entirely AI-free.) What the Times leans into is the fact that even top mathematicians say they don’t yet fully understand the new approach. James Maynard, an Oxford number theorist and former skeptic, says these systems are starting to build real theories and that the math looks totally strange to him. It all underscores just how fast things are moving. As recently as January, the renowned UCLA mathematician Terence Tao, who two years ago suggested that AI might never beat its human teachers, likened the latest AI models to a clever student who’d memorized everything for a test without really understanding the concepts. Credit where it’s due, though: Humans still came up with the big questions. And if it’s any consolation, physics and biology will be tougher for AI because new ideas there have to be tested in the real world. As for whether AI is really coming up with new ideas, writer Steven Johnson, who now works on Gemini Notebook, Google’s AI research tool (formerly called NotebookLM), points out to the Times that most ideas are remixes of ol",
     "article_link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-    "scraped_at": "2026-12-31T23:23:07.670458"
+    "scraped_at": "2027-01-01T06:22:29.383343"
   },
   {
     "headline": "The AI graveyard: a running list of projects and startups that didn’t make it",
@@ -15,7 +15,7 @@
     "summary": "N/A",
     "content": "It’s been a rough year for some AI startups. In October, chatbot platform Character.ai filed for bankruptcy just five years after its founding. Since then, OpenAI-backed note-taking app Mem has announced it will close in January. Vibe-coding startup Rocket set its shutdown for Dec. 31, rival Anything is dropping its AI app builder, and AI dating app Sitch plans to close at year’s end. Even tech giants like Google, Microsoft, and OpenAI have had to abandon or rethink some of their ambitious AI bets. According to a 2025 report from S&P Global Market Intelligence, 42% of companies abandon most of their AI initiatives before they reach production. The reasons vary: insufficient funding, technical challenges, competition, difficulty scaling, or just weak user demand. The result is a growing AI graveyard. Below is a look at some of the most notable AI products, startups, launches, and bets that have shut down, pivoted, or significantly missed expectations. Think of it less as a scorecard of flops than as a record of what these attempts can (hopefully) teach the rest of the industry. Vibe-coding startup Anything announced in December 2026 that it would discontinue its AI-powered app builder, just over a year after raising $11 million at a $100 million valuation. (The startup had also spent $2 million acquiring the Anything.com domain in 2025.) The company is also winding down the current version of Skydive, an AI agent-building platform it launched in August 2026. (This is not to be confused with OpenAI’s new AI computer interface, also called Skydive.) Both of Anything’s services are scheduled to go offline on January 4, 2027. Anything hasn’t disclosed the reasons behind its decision or detailed its future plans. The Indian vibe-coding startup Rocket, which competed with Lovable and Replit, announced in November 2026 that it would shut down at the end of December 2026. The decision came after investors backed out of a planned funding round after co-founder and CEO Vishal ",
     "article_link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-    "scraped_at": "2026-12-31T23:23:08.959449"
+    "scraped_at": "2027-01-01T06:22:31.118726"
   },
   {
     "headline": "How to get the AI pop-ups in your Google Docs to go away",
@@ -24,7 +24,7 @@
     "summary": "N/A",
     "content": "It happened to me: I opened a Google Doc to write an article, and I was immediately confronted with a text box inviting me to “write with Gemini.” I looked for some button to swipe away the garish AI display, but I could not find it. It made me mad. Now, instead of writing the article I’m supposed to be working on, I am writing about how to get the AI pop-ups off your Google Docs screen. You’re welcome. The first fix is pretty straightforward: That’s one annoying AI pop-up out of your way, but while you’re at it, why not turn off some other potentially bothersome AI features that are embedded across the Google ecosystem? As Benjamin Franklin once said, “An ounce of prevention is worth a pound of cure.” He was talking about fire safety. I am talking about product design. Instead of turning off each individual AI feature like a game of Whac-A-Mole, we can disable “smart features” across our Google workspace via Gmail. Yes, for some reason this menu — which applies to other apps across the platform — exists specifically within the Gmail app. Google is always testing new features, so before the next time we update this article, you might encounter some other pesky AI features that you don’t need. If you want to get proactive about keeping your Google products (sort of) AI-free, or if the above fixes aren’t cutting it, you might want to try a browser extension. In the Google Chrome web browser, you can download an extension called Bye Bye Gemini, which uses CSS to hide AI elements in products like Google Search, Gmail, YouTube, Drive, Docs, Sheets, Meet, Maps, and more. The app is free, but you can upgrade to the pro version to toggle specific features within these apps on and off.",
     "article_link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-    "scraped_at": "2026-12-31T23:23:10.128099"
+    "scraped_at": "2027-01-01T06:22:32.415771"
   },
   {
     "headline": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
@@ -33,7 +33,7 @@
     "summary": "N/A",
     "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-    "scraped_at": "2026-12-31T23:23:10.129859"
+    "scraped_at": "2027-01-01T06:22:32.417321"
   },
   {
     "headline": "We dug, we pestered, we published: our favorite scoops of 2026",
@@ -42,7 +42,7 @@
     "summary": "N/A",
     "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-    "scraped_at": "2026-12-31T23:23:10.131267"
+    "scraped_at": "2027-01-01T06:22:32.418728"
   },
   {
     "headline": "XPeng CEO says humanoid robots could become more profitable than its cars",
@@ -51,7 +51,7 @@
     "summary": "N/A",
     "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-    "scraped_at": "2026-12-31T23:23:10.132399"
+    "scraped_at": "2027-01-01T06:22:32.419946"
   },
   {
     "headline": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
@@ -60,7 +60,7 @@
     "summary": "N/A",
     "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-    "scraped_at": "2026-12-31T23:23:10.133725"
+    "scraped_at": "2027-01-01T06:22:32.421344"
   },
   {
     "headline": "AI will get cheaper to use, and pricier to build, in 2027",
@@ -69,7 +69,7 @@
     "summary": "N/A",
     "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-    "scraped_at": "2026-12-31T23:23:10.135145"
+    "scraped_at": "2027-01-01T06:22:32.422564"
   },
   {
     "headline": "AI’s gift to workers in 2027 could be more security holes to patch",
@@ -78,7 +78,7 @@
     "summary": "N/A",
     "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-    "scraped_at": "2026-12-31T23:23:10.136094"
+    "scraped_at": "2027-01-01T06:22:32.423786"
   },
   {
     "headline": "Can a word-guessing game keep AI under control?",
@@ -87,6 +87,6 @@
     "summary": "N/A",
     "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-    "scraped_at": "2026-12-31T23:23:10.137320"
+    "scraped_at": "2027-01-01T06:22:32.425005"
   }
 ]
