@@ -6,7 +6,7 @@
     "summary": "N/A",
     "content": "Quitting social media is easier said than done. But, if you’re tired of your feeds and aren’t ready to give up social media altogether, you can take steps to reclaim your feed across your favorite platforms. For years, social media giants controlled what users saw in their feeds. While people could follow accounts, like posts or hide content they didn’t enjoy, recommendation algorithms controlled what was shown to them. Now, social platforms are handing over some of their power by allowing users to personalize their algorithms with the help of AI. Beyond traditional “Not Interested” buttons, apps like Threads, Instagram, Bluesky, and TikTok have introduced tools that let people train their own algorithms and influence what appears in their feeds. The shift reflects an evolution in how recommendation systems work. Social media feeds are moving away from a one-size-fits-all TV channel and toward something more like a streaming service, where users can tune recommendations to their interests and have more control over what they see. For users, customizable algorithms mean feeds that better reflect their interests. For social media companies, they offer another way to boost engagement by showing people more of the content they’re likely to consume. Here’s a look at how social media platforms are giving users more say over their recommendation algorithms and how you can use these tools to reclaim your feed. In June 2026, Threads launched a new “Your Algo” feature that builds on the platform’s “Dear Algo” tool, which debuted in February. The “Dear Algo” tool lets you influence your feed by publishing a public post, such as “Dear Algo, show me more posts about podcasts,” to indicate the types of content you want to see more or less of in your feed. With the new “Your Algo” feature, you can make those preferences privately, without having to post publicly. You can tell Threads you want to see more or less of certain topics and choose how long the request lasts: one, three, ",
     "article_link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
-    "scraped_at": "2027-01-02T05:46:10.918554"
+    "scraped_at": "2027-01-02T13:25:53.442543"
   },
   {
     "headline": "AI is coming up with math that even experts find strange",
@@ -15,7 +15,7 @@
     "summary": "N/A",
     "content": "AI might actually be coming up with new ideas now. As a new New York Times piece notes, OpenAI turned its AI agents loose this fall to go hunting for breakthroughs in math and computer science. Using a blend of the two that’s now being called “tensor geometry,” they cracked the Riemann hypothesis, often described as the biggest unsolved problem in math. The method grew out of the AI’s work on a problem about the logic circuits inside computer chips. It then applied much the same technique to a major algebra problem and, finally, to the Riemann hypothesis. (They weren’t first; an Anthropic researcher announced a proof three weeks earlier, taking a very different route with the company’s Claude software, and there’s been some verbal sparring over who can take credit for what. Adding to the drama, on the same day as that announcement, a proof by Stanford researcher Alessandro Masullo appeared that a professor there described as entirely AI-free.) What the Times leans into is the fact that even top mathematicians say they don’t yet fully understand the new approach. James Maynard, an Oxford number theorist and former skeptic, says these systems are starting to build real theories and that the math looks totally strange to him. It all underscores just how fast things are moving. As recently as January, the renowned UCLA mathematician Terence Tao, who two years ago suggested that AI might never beat its human teachers, likened the latest AI models to a clever student who’d memorized everything for a test without really understanding the concepts. Credit where it’s due, though: Humans still came up with the big questions. And if it’s any consolation, physics and biology will be tougher for AI because new ideas there have to be tested in the real world. As for whether AI is really coming up with new ideas, writer Steven Johnson, who now works on Gemini Notebook, Google’s AI research tool (formerly called NotebookLM), points out to the Times that most ideas are remixes of ol",
     "article_link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-    "scraped_at": "2027-01-02T05:46:12.498565"
+    "scraped_at": "2027-01-02T13:25:54.962431"
   },
   {
     "headline": "The AI graveyard: a running list of projects and startups that didn’t make it",
@@ -24,7 +24,7 @@
     "summary": "N/A",
     "content": "It’s been a rough year for some AI startups. In October, chatbot platform Character.ai filed for bankruptcy just five years after its founding. Since then, OpenAI-backed note-taking app Mem has announced it will close in January. Vibe-coding startup Rocket set its shutdown for Dec. 31, rival Anything is dropping its AI app builder, and AI dating app Sitch plans to close at year’s end. Even tech giants like Google, Microsoft, and OpenAI have had to abandon or rethink some of their ambitious AI bets. According to a 2025 report from S&P Global Market Intelligence, 42% of companies abandon most of their AI initiatives before they reach production. The reasons vary: insufficient funding, technical challenges, competition, difficulty scaling, or just weak user demand. The result is a growing AI graveyard. Below is a look at some of the most notable AI products, startups, launches, and bets that have shut down, pivoted, or significantly missed expectations. Think of it less as a scorecard of flops than as a record of what these attempts can (hopefully) teach the rest of the industry. Vibe-coding startup Anything announced in December 2026 that it would discontinue its AI-powered app builder, just over a year after raising $11 million at a $100 million valuation. (The startup had also spent $2 million acquiring the Anything.com domain in 2025.) The company is also winding down the current version of Skydive, an AI agent-building platform it launched in August 2026. (This is not to be confused with OpenAI’s new AI computer interface, also called Skydive.) Both of Anything’s services are scheduled to go offline on January 4, 2027. Anything hasn’t disclosed the reasons behind its decision or detailed its future plans. The Indian vibe-coding startup Rocket, which competed with Lovable and Replit, announced in November 2026 that it would shut down at the end of December 2026. The decision came after investors backed out of a planned funding round after co-founder and CEO Vishal ",
     "article_link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-    "scraped_at": "2027-01-02T05:46:14.401445"
+    "scraped_at": "2027-01-02T13:25:56.510174"
   },
   {
     "headline": "How to get the AI pop-ups in your Google Docs to go away",
@@ -33,7 +33,7 @@
     "summary": "N/A",
     "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-    "scraped_at": "2027-01-02T05:46:14.402985"
+    "scraped_at": "2027-01-02T13:25:56.511397"
   },
   {
     "headline": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
@@ -42,7 +42,7 @@
     "summary": "N/A",
     "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-    "scraped_at": "2027-01-02T05:46:14.404206"
+    "scraped_at": "2027-01-02T13:25:56.512259"
   },
   {
     "headline": "We dug, we pestered, we published: our favorite scoops of 2026",
@@ -51,7 +51,7 @@
     "summary": "N/A",
     "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-    "scraped_at": "2027-01-02T05:46:14.405617"
+    "scraped_at": "2027-01-02T13:25:56.513247"
   },
   {
     "headline": "XPeng CEO says humanoid robots could become more profitable than its cars",
@@ -60,7 +60,7 @@
     "summary": "N/A",
     "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-    "scraped_at": "2027-01-02T05:46:14.406901"
+    "scraped_at": "2027-01-02T13:25:56.514116"
   },
   {
     "headline": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
@@ -69,7 +69,7 @@
     "summary": "N/A",
     "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-    "scraped_at": "2027-01-02T05:46:14.408319"
+    "scraped_at": "2027-01-02T13:25:56.515102"
   },
   {
     "headline": "AI will get cheaper to use, and pricier to build, in 2027",
@@ -78,7 +78,7 @@
     "summary": "N/A",
     "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-    "scraped_at": "2027-01-02T05:46:14.409556"
+    "scraped_at": "2027-01-02T13:25:56.516005"
   },
   {
     "headline": "AI’s gift to workers in 2027 could be more security holes to patch",
@@ -87,6 +87,6 @@
     "summary": "N/A",
     "content": "N/A",
     "article_link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-    "scraped_at": "2027-01-02T05:46:14.410765"
+    "scraped_at": "2027-01-02T13:25:56.516838"
   }
 ]
